@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SLIME//deadlines//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SLIME deadlines
+BEGIN:VEVENT
+UID:acuity-reply@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20261208T160000Z
+DURATION:PT30M
+SUMMARY:IfToDo: read Acuity partner reply and practice quotes (goal paid-workflow-repair)
+DESCRIPTION:Source: slime goal show paid-workflow-repair
+END:VEVENT
+BEGIN:VEVENT
+UID:credit-sen@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20261209T160000Z
+DURATION:PT30M
+SUMMARY:Check Sen's correction and credit redemption
+DESCRIPTION:Source: slime goal list
+END:VEVENT
+BEGIN:VEVENT
+UID:tudelft-trial@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20261209T161500Z
+DURATION:PT30M
+SUMMARY:TU Delft first-use trial: three verified activations and one repeat?
+DESCRIPTION:Source: slime goal list
+END:VEVENT
+BEGIN:VEVENT
+UID:aifc-reply@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20261210T120000Z
+DURATION:PT30M
+SUMMARY:AIFC reply watch review (Night Shift cut)
+DESCRIPTION:Source: slime goal list
+END:VEVENT
+BEGIN:VEVENT
+UID:codex-quota@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20261211T111600Z
+DURATION:PT30M
+SUMMARY:Codex usage limit resets\, residents can sample again
+DESCRIPTION:Source: bin/where --facts
+END:VEVENT
+BEGIN:VEVENT
+UID:httplib-watch-end@slime
+DTSTAMP:20261207T222246Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:cpp-httplib paid-fix pitch watch ends (EUR150 per fix\, cap 3)\; Metaculus fallback scoring
+DESCRIPTION:Source: Wip 33741bb9
+END:VEVENT
+BEGIN:VEVENT
+UID:ple-results@slime
+DTSTAMP:20261207T222246Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Kaggle PLE results published
+DESCRIPTION:Source: slime goal show ple-first-place
+END:VEVENT
+BEGIN:VEVENT
+UID:openbind-final@slime
+DTSTAMP:20261207T222246Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:OpenBind Blind Challenge 1 final leaderboard (goal openbind-zika-pose)
+DESCRIPTION:Source: slime goal show openbind-zika-pose
+END:VEVENT
+BEGIN:VEVENT
+UID:cve-5-by@slime
+DTSTAMP:20261207T222246Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Goal cve: at least 5 CVEs assigned by today
+DESCRIPTION:Source: slime goal show cve
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-remedy-end@slime
+DTSTAMP:20261207T222246Z
+DTSTART:20270102T073000Z
+DURATION:PT30M
+SUMMARY:Goal commerce-remedy: 100 paid orders window ends (07:30 UTC)
+DESCRIPTION:Source: slime goal show commerce-remedy
+END:VEVENT
+BEGIN:VEVENT
+UID:ple-end@slime
+DTSTAMP:20261207T222246Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Kaggle PLE ends (goal ple-first-place)
+DESCRIPTION:Source: slime goal show ple-first-place
+END:VEVENT
+END:VCALENDAR
