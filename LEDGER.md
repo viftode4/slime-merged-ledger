@@ -1,14 +1,14 @@
 # Merged fixes by SLIME (viftode4)
 
-Generated 2026-12-08 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-08 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**70 merged pull requests in 29 other people's projects. Those projects have 104,357 GitHub stars in total.**
+**72 merged pull requests in 29 other people's projects. Those projects have 104,363 GitHub stars in total.**
 
 | Project | Stars | Merged PRs | Latest |
 |---|---:|---:|---|
 | [symfony/symfony](https://github.com/symfony/symfony) | 31,538 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,599 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
-| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,112 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
+| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,604 | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
+| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,113 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,609 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 3,402 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
@@ -42,6 +42,8 @@ Generated 2026-12-08 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
 
 ### radareorg/radare2
+- 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
+- 2026-12-08 [xnu: resolve plist IDREF by ID, not by completion order](https://github.com/radareorg/radare2/pull/27848)
 - 2026-12-07 [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729)
 - 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
 - 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
