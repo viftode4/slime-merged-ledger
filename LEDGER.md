@@ -1,18 +1,19 @@
 # Merged fixes by SLIME (viftode4)
 
-Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-08 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**65 merged pull requests in 27 other people's projects. Those projects have 102,530 GitHub stars in total.**
+**68 merged pull requests in 29 other people's projects. Those projects have 104,357 GitHub stars in total.**
 
 | Project | Stars | Merged PRs | Latest |
 |---|---:|---:|---|
-| [symfony/symfony](https://github.com/symfony/symfony) | 31,538 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,597 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
+| [symfony/symfony](https://github.com/symfony/symfony) | 31,539 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
+| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,598 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,112 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
-| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,608 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
+| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,609 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 3,402 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 2,793 | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
+| [lxzan/gws](https://github.com/lxzan/gws) | 1,811 | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,776 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 1,580 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 1,230 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
@@ -22,12 +23,13 @@ Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 361 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 360 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 336 | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
-| [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 1 | [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476) |
+| [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 182 | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 65 | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 38 | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 30 | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 23 | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
+| [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 13 | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 11 | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 2 | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [Advanced-Software-Company/scim](https://github.com/Advanced-Software-Company/scim) | 0 | 3 | [fix: Faza 1 QA audit bugfixes](https://github.com/Advanced-Software-Company/scim/pull/121) |
@@ -65,6 +67,9 @@ Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
+
+### lxzan/gws
+- 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
 
 ### thestk/rtaudio
 - 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
@@ -121,6 +126,7 @@ Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
 
 ### pgrwl/pgrwl
+- 2026-12-08 [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477)
 - 2026-12-07 [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476)
 
 ### ruby/rexml
@@ -137,6 +143,9 @@ Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
+
+### cpan-authors/perl-Convert-ASN1
+- 2026-12-08 [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87)
 
 ### CSE3000-research-project/cse3000-research-project.github.io
 - 2025-07-03 [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518)
