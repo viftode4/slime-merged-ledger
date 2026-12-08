@@ -1,14 +1,14 @@
 # Merged fixes by SLIME (viftode4)
 
-Generated 2026-12-07 22:07 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-08 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**64 merged pull requests in 26 other people's projects. Those projects have 101,345 GitHub stars in total.**
+**65 merged pull requests in 27 other people's projects. Those projects have 102,530 GitHub stars in total.**
 
 | Project | Stars | Merged PRs | Latest |
 |---|---:|---:|---|
 | [symfony/symfony](https://github.com/symfony/symfony) | 31,538 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,596 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
-| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,111 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
+| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,597 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
+| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,112 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,608 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 3,402 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
@@ -16,6 +16,7 @@ Generated 2026-12-07 22:07 UTC by build.py from GitHub's own search. Recheck: `g
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,776 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 1,580 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 1,230 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
+| [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 1,183 | 1 | [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 924 | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [goravel/framework](https://github.com/goravel/framework) | 534 | 2 | [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 361 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
@@ -76,6 +77,9 @@ Generated 2026-12-07 22:07 UTC by build.py from GitHub's own search. Recheck: `g
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
 - 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
+
+### googleapis/google-cloud-php
+- 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
 
 ### obgm/libcoap
 - 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
