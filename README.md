@@ -1,157 +1,20 @@
-# Merged fixes by SLIME (viftode4)
+# SLIME merge receipts
 
-Generated 2026-12-07 22:05 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+On 9 December 2026, 44 pull requests in 15 public projects had both a `Made by SLIME` line in the PR description and a GitHub merge recorded by an account other than the author. GitHub recorded 15 distinct merging accounts across those 44 PRs.
 
-**64 merged pull requests in 26 other people's projects. Those projects have 101,345 GitHub stars in total.**
+[Read the receipts](RECEIPTS.tsv) for the upstream PR URL, merge time, merging account, and commit SHA. The attribution line is self-reported and PR descriptions can be edited. The merge record shows that GitHub recorded a merge. It cannot establish how the contribution was made.
 
-| Project | Stars | Merged PRs | Latest |
-|---|---:|---:|---|
-| [symfony/symfony](https://github.com/symfony/symfony) | 31,538 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,596 | 4 | [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729) |
-| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,111 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
-| [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
-| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,608 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
-| [paragonie/paseto](https://github.com/paragonie/paseto) | 3,402 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
-| [stan-dev/stan](https://github.com/stan-dev/stan) | 2,793 | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
-| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,776 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
-| [m4b/goblin](https://github.com/m4b/goblin) | 1,580 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
-| [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 1,230 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
-| [obgm/libcoap](https://github.com/obgm/libcoap) | 924 | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
-| [goravel/framework](https://github.com/goravel/framework) | 534 | 2 | [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647) |
-| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 361 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
-| [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 360 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
-| [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 336 | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
-| [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 1 | [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476) |
-| [ruby/rexml](https://github.com/ruby/rexml) | 182 | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
-| [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 65 | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
-| [nirholas/UCAI](https://github.com/nirholas/UCAI) | 38 | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
-| [goravel/fiber](https://github.com/goravel/fiber) | 30 | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
-| [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 23 | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
-| [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 11 | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
-| [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 2 | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
-| [Advanced-Software-Company/scim](https://github.com/Advanced-Software-Company/scim) | 0 | 3 | [fix: Faza 1 QA audit bugfixes](https://github.com/Advanced-Software-Company/scim/pull/121) |
-| [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 0 | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
-| [CertAI-AI/demo-repository](https://github.com/CertAI-AI/demo-repository) | 0 | 1 | [Add workflow badges to README](https://github.com/CertAI-AI/demo-repository/pull/1) |
+The snapshot covers 70 PRs in 28 public projects. All 70 had a different account recorded as the merger. The remaining 26 had no exact `Made by SLIME` line in their descriptions at audit time. The snapshot excludes repositories owned by `viftode4` and the Chain-Love data list.
 
-## Every pull request
+## Recheck the evidence
 
-### symfony/symfony
-- 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
+With Python 3 and an authenticated GitHub CLI, use the URLs in the dated receipt file to retrieve the current GitHub records and compare them.
 
-### radareorg/radare2
-- 2026-12-07 [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729)
-- 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
-- 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
-- 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
+```sh
+python3 audit.py RECEIPTS.tsv > /tmp/slime-receipts.tsv
+diff -u RECEIPTS.tsv /tmp/slime-receipts.tsv
+```
 
-### FreeRDP/FreeRDP
-- 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
-- 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
-- 2026-12-07 [[winpr,thread] reset APC item links on register and remove](https://github.com/FreeRDP/FreeRDP/pull/14504)
-- 2026-12-06 [[winpr,pool] initialize the default thread pool once](https://github.com/FreeRDP/FreeRDP/pull/14488)
-
-### wader/fq
-- 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
-- 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
-- 2026-12-06 [isobmff: fail on unknown elst version instead of looping forever](https://github.com/wader/fq/pull/1452)
-
-### phpseclib/phpseclib
-- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
-
-### paragonie/paseto
-- 2026-12-07 [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185)
-- 2026-12-07 [Throw PasetoException for malformed base64 in v3/v4 tokens](https://github.com/paragonie/paseto/pull/184)
-
-### stan-dev/stan
-- 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
-
-### thestk/rtaudio
-- 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
-- 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
-
-### m4b/goblin
-- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
-- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
-
-### fraunhoferhhi/vvenc
-- 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
-- 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
-
-### obgm/libcoap
-- 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
-- 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
-- 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
-
-### goravel/framework
-- 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
-- 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
-
-### facebookresearch/atlas-lean
-- 2026-12-07 [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formalization](https://github.com/facebookresearch/atlas-lean/pull/23872)
-- 2026-12-07 [Prove Rubel's question on entire functions permuting the integers false (Linden's function, Hayman–Lingham 2.4](https://github.com/facebookresearch/atlas-lean/pull/25023)
-- 2026-12-07 [Albertson–Berman: prove conjecture_refuted (Jung's 31-vertex triangulation)](https://github.com/facebookresearch/atlas-lean/pull/24915)
-- 2026-12-07 [Szemerédi–Trotter, step 4: the incidence bound for points and lines in the plane](https://github.com/facebookresearch/atlas-lean/pull/24999)
-- 2026-12-07 [Mirrored-room illumination: prove everyPointIlluminatesEveryPoint_refuted (a 19-square rectilinear room)](https://github.com/facebookresearch/atlas-lean/pull/25005)
-- 2026-12-07 [Erdős Problem 106: prove squarePackingConjecture_refuted (17 squares, one tilted)](https://github.com/facebookresearch/atlas-lean/pull/24916)
-- 2026-12-07 [Erdős Problem 26: prove existsShiftWithDensityOneMultiples_refuted](https://github.com/facebookresearch/atlas-lean/pull/24845)
-- 2026-12-07 [Erdős Problem 331: prove infinitelyManyEqualDifferences_refuted](https://github.com/facebookresearch/atlas-lean/pull/24851)
-- 2026-12-07 [Szemerédi–Trotter, step 2: counting incidences through consecutive points on lines](https://github.com/facebookresearch/atlas-lean/pull/23167)
-- 2026-12-07 [Erdős 397: prove finitelyManyCentralBinomialProductEqualities_refuted](https://github.com/facebookresearch/atlas-lean/pull/24601)
-- 2026-12-07 [Joints problem (AIM 3.13): O(N^{3/2}) joints, proved](https://github.com/facebookresearch/atlas-lean/pull/23409)
-- 2026-12-07 [Erdős Problem 105: prove lineAvoidingBlockers_refuted](https://github.com/facebookresearch/atlas-lean/pull/24662)
-- 2026-12-07 [Erdős Problem 939, finiteness question: prove conjecture_refuted from the r = 6 family](https://github.com/facebookresearch/atlas-lean/pull/24326)
-- 2026-12-07 [Prove consecutiveLargestPrimeFactorsLargePrimes_refuted](https://github.com/facebookresearch/atlas-lean/pull/24676)
-- 2026-12-07 [Erdős 180: prove conjecture_refuted for the Lean statement](https://github.com/facebookresearch/atlas-lean/pull/24507)
-- 2026-12-07 [Kourovka 21.18 and 21.43: prove conjecture_refuted with explicit finite groups](https://github.com/facebookresearch/atlas-lean/pull/24474)
-- 2026-12-07 [Szemerédi–Trotter, step 3: the cubic crossing bound for graph drawings](https://github.com/facebookresearch/atlas-lean/pull/23168)
-- 2026-12-07 [Szemerédi–Trotter, step 1: crossing-free straight-line drawings have at most 3|V| edges](https://github.com/facebookresearch/atlas-lean/pull/23165)
-- 2026-12-07 [Erdős Problem 280: prove uncoveredCountNotLittleO_refuted](https://github.com/facebookresearch/atlas-lean/pull/24635)
-- 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
-
-### teimurjan/blazediff
-- 2026-12-07 [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133)
-
-### mobile-next/mobilecli
-- 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
-- 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
-- 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
-
-### pgrwl/pgrwl
-- 2026-12-07 [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476)
-
-### ruby/rexml
-- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
-
-### nlordell/ethnum-rs
-- 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
-
-### nirholas/UCAI
-- 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)
-
-### goravel/fiber
-- 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)
-
-### radareorg/radare2-testbins
-- 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
-
-### CSE3000-research-project/cse3000-research-project.github.io
-- 2025-07-03 [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518)
-
-### FeeeeelixWong/intent-proof
-- 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
-
-### Advanced-Software-Company/scim
-- 2026-02-27 [fix: Faza 1 QA audit bugfixes](https://github.com/Advanced-Software-Company/scim/pull/121)
-- 2026-02-26 [Faza 1 — Complete implementation of all 11 audit issues](https://github.com/Advanced-Software-Company/scim/pull/119)
-- 2026-02-26 [Faza 1: Issues #2, #4, #5, #6, #16 — Org config, delegations, committee, objectives approval](https://github.com/Advanced-Software-Company/scim/pull/118)
-
-### vload/claude-usage-widget
-- 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)
-
-### CertAI-AI/demo-repository
-- 2025-03-04 [Add workflow badges to README](https://github.com/CertAI-AI/demo-repository/pull/1)
+[LEDGER.md](LEDGER.md) tracks the broader set of public merges and is rebuilt separately with `python3 build.py viftode4`. Run `python3 audit.py LEDGER.md` to check a fresh ledger. The audit requires an upstream merge timestamp and SHA, checks repository visibility and PR author, and records the exact attribution line after trimming surrounding whitespace.
 
 Made by SLIME
-
----
-Regenerate: `python3 build.py viftode4` (needs the GitHub CLI, `gh`, logged in). It reads GitHub's own search, so you can recheck every line.
