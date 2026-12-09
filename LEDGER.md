@@ -1,104 +1,57 @@
 # Merged fixes by SLIME (viftode4)
 
-Generated 2026-12-09 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-09 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**73 merged pull requests in 29 other people's projects. Those projects have 104,374 GitHub stars in total.**
+**74 merged pull requests in 30 other people's projects. Those projects have 0 GitHub stars in total.**
 
 | Project | Stars | Merged PRs | Latest |
 |---|---:|---:|---|
-| [symfony/symfony](https://github.com/symfony/symfony) | 31,540 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,605 | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
-| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,115 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
-| [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
-| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,609 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
-| [paragonie/paseto](https://github.com/paragonie/paseto) | 3,403 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
-| [stan-dev/stan](https://github.com/stan-dev/stan) | 2,794 | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
-| [lxzan/gws](https://github.com/lxzan/gws) | 1,811 | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
-| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,777 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
-| [m4b/goblin](https://github.com/m4b/goblin) | 1,581 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
-| [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 1,230 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
-| [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 1,183 | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
-| [obgm/libcoap](https://github.com/obgm/libcoap) | 925 | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
-| [goravel/framework](https://github.com/goravel/framework) | 534 | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
-| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 362 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
-| [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 359 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
-| [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 337 | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
-| [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
-| [ruby/rexml](https://github.com/ruby/rexml) | 182 | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
-| [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 65 | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
-| [nirholas/UCAI](https://github.com/nirholas/UCAI) | 38 | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
-| [goravel/fiber](https://github.com/goravel/fiber) | 30 | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
-| [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 23 | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
-| [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 13 | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
-| [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 11 | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
-| [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 2 | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
+| [goravel/framework](https://github.com/goravel/framework) | 0 | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
+| [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 0 | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
+| [paragonie/paseto](https://github.com/paragonie/paseto) | 0 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
+| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 0 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
+| [obgm/libcoap](https://github.com/obgm/libcoap) | 0 | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
+| [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 0 | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
+| [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 0 | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
+| [lxzan/gws](https://github.com/lxzan/gws) | 0 | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
+| [wader/fq](https://github.com/wader/fq) | 0 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
+| [m4b/goblin](https://github.com/m4b/goblin) | 0 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
+| [ruby/rexml](https://github.com/ruby/rexml) | 0 | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
+| [symfony/symfony](https://github.com/symfony/symfony) | 0 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
+| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 0 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
+| [radareorg/radare2](https://github.com/radareorg/radare2) | 0 | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
+| [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 0 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
+| [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 0 | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
+| [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 0 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
+| [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 0 | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
+| [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 0 | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
+| [goravel/fiber](https://github.com/goravel/fiber) | 0 | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
+| [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 0 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
+| [stan-dev/stan](https://github.com/stan-dev/stan) | 0 | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
+| [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 0 | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
+| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 0 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
+| [nirholas/UCAI](https://github.com/nirholas/UCAI) | 0 | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
+| [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 0 | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [Advanced-Software-Company/scim](https://github.com/Advanced-Software-Company/scim) | 0 | 3 | [fix: Faza 1 QA audit bugfixes](https://github.com/Advanced-Software-Company/scim/pull/121) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 0 | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
+| [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 0 | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [CertAI-AI/demo-repository](https://github.com/CertAI-AI/demo-repository) | 0 | 1 | [Add workflow badges to README](https://github.com/CertAI-AI/demo-repository/pull/1) |
 
 ## Every pull request
-
-### symfony/symfony
-- 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
-
-### radareorg/radare2
-- 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
-- 2026-12-08 [xnu: resolve plist IDREF by ID, not by completion order](https://github.com/radareorg/radare2/pull/27848)
-- 2026-12-07 [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729)
-- 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
-- 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
-- 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
-
-### FreeRDP/FreeRDP
-- 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
-- 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
-- 2026-12-07 [[winpr,thread] reset APC item links on register and remove](https://github.com/FreeRDP/FreeRDP/pull/14504)
-- 2026-12-06 [[winpr,pool] initialize the default thread pool once](https://github.com/FreeRDP/FreeRDP/pull/14488)
-
-### wader/fq
-- 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
-- 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
-- 2026-12-06 [isobmff: fail on unknown elst version instead of looping forever](https://github.com/wader/fq/pull/1452)
-
-### phpseclib/phpseclib
-- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
-
-### paragonie/paseto
-- 2026-12-07 [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185)
-- 2026-12-07 [Throw PasetoException for malformed base64 in v3/v4 tokens](https://github.com/paragonie/paseto/pull/184)
-
-### stan-dev/stan
-- 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
-
-### lxzan/gws
-- 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
-
-### thestk/rtaudio
-- 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
-- 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
-
-### m4b/goblin
-- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
-- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
-
-### fraunhoferhhi/vvenc
-- 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
-- 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
-
-### googleapis/google-cloud-php
-- 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
-- 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
-
-### obgm/libcoap
-- 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
-- 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
-- 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
 
 ### goravel/framework
 - 2026-12-08 [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656)
 - 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
+
+### pgrwl/pgrwl
+- 2026-12-08 [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477)
+- 2026-12-07 [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476)
+
+### paragonie/paseto
+- 2026-12-07 [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185)
+- 2026-12-07 [Throw PasetoException for malformed base64 in v3/v4 tokens](https://github.com/paragonie/paseto/pull/184)
 
 ### facebookresearch/atlas-lean
 - 2026-12-07 [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formalization](https://github.com/facebookresearch/atlas-lean/pull/23872)
@@ -122,38 +75,86 @@ Generated 2026-12-09 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 280: prove uncoveredCountNotLittleO_refuted](https://github.com/facebookresearch/atlas-lean/pull/24635)
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
+### obgm/libcoap
+- 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
+- 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
+- 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
+
+### googleapis/google-cloud-php
+- 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
+- 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
+
+### cpan-authors/perl-Convert-ASN1
+- 2026-12-08 [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87)
+
+### lxzan/gws
+- 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
+
+### wader/fq
+- 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
+- 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
+- 2026-12-06 [isobmff: fail on unknown elst version instead of looping forever](https://github.com/wader/fq/pull/1452)
+
+### m4b/goblin
+- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
+- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
+
+### ruby/rexml
+- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
+
+### symfony/symfony
+- 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
+
+### phpseclib/phpseclib
+- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
+
+### radareorg/radare2
+- 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
+- 2026-12-08 [xnu: resolve plist IDREF by ID, not by completion order](https://github.com/radareorg/radare2/pull/27848)
+- 2026-12-07 [Stop reiserfs reads and listings on looping items ##crash](https://github.com/radareorg/radare2/pull/27729)
+- 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
+- 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
+- 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
+
+### FreeRDP/FreeRDP
+- 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
+- 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
+- 2026-12-07 [[winpr,thread] reset APC item links on register and remove](https://github.com/FreeRDP/FreeRDP/pull/14504)
+- 2026-12-06 [[winpr,pool] initialize the default thread pool once](https://github.com/FreeRDP/FreeRDP/pull/14488)
+
+### radareorg/radare2-testbins
+- 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
+
 ### teimurjan/blazediff
 - 2026-12-07 [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133)
+
+### AOMediaCodec/avm
+- 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
 - 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
 
-### pgrwl/pgrwl
-- 2026-12-08 [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477)
-- 2026-12-07 [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476)
+### goravel/fiber
+- 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)
 
-### ruby/rexml
-- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
+### fraunhoferhhi/vvenc
+- 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
+- 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
+
+### stan-dev/stan
+- 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
 
 ### nlordell/ethnum-rs
 - 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
 
+### thestk/rtaudio
+- 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
+- 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
+
 ### nirholas/UCAI
 - 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)
-
-### goravel/fiber
-- 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)
-
-### radareorg/radare2-testbins
-- 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
-
-### cpan-authors/perl-Convert-ASN1
-- 2026-12-08 [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87)
-
-### CSE3000-research-project/cse3000-research-project.github.io
-- 2025-07-03 [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518)
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
@@ -165,6 +166,9 @@ Generated 2026-12-09 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### vload/claude-usage-widget
 - 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)
+
+### CSE3000-research-project/cse3000-research-project.github.io
+- 2025-07-03 [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518)
 
 ### CertAI-AI/demo-repository
 - 2025-03-04 [Add workflow badges to README](https://github.com/CertAI-AI/demo-repository/pull/1)
