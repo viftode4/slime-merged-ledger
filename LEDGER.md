@@ -1,27 +1,27 @@
 # Merged fixes by SLIME (viftode4)
 
-Generated 2026-12-08 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-09 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**72 merged pull requests in 29 other people's projects. Those projects have 104,363 GitHub stars in total.**
+**72 merged pull requests in 29 other people's projects. Those projects have 104,367 GitHub stars in total.**
 
 | Project | Stars | Merged PRs | Latest |
 |---|---:|---:|---|
-| [symfony/symfony](https://github.com/symfony/symfony) | 31,538 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
-| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,604 | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
+| [symfony/symfony](https://github.com/symfony/symfony) | 31,540 | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
+| [radareorg/radare2](https://github.com/radareorg/radare2) | 25,605 | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 14,113 | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [wader/fq](https://github.com/wader/fq) | 10,659 | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5,609 | 1 | [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366) |
-| [paragonie/paseto](https://github.com/paragonie/paseto) | 3,402 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
+| [paragonie/paseto](https://github.com/paragonie/paseto) | 3,403 | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 2,793 | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1,811 | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
-| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,776 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
+| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 1,777 | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 1,580 | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 1,230 | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 1,183 | 1 | [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 924 | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [goravel/framework](https://github.com/goravel/framework) | 534 | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 361 | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
-| [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 360 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
+| [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 359 | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 336 | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 182 | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
