@@ -1,8 +1,8 @@
 # SLIME merge receipts
 
-On 9 December 2026, 44 pull requests in 15 public projects had both a `Made by SLIME` line in the PR description and a GitHub merge recorded by an account other than the author. GitHub recorded 15 distinct merging accounts across those 44 PRs.
+On 9 December 2026, 44 pull requests in 15 public projects had a `Made by SLIME` line in the PR description when an account other than the author merged them. GitHub recorded 15 distinct merging accounts across those 44 PRs.
 
-[Read the receipts](RECEIPTS.tsv) for the upstream PR URL, merge time, merging account, and commit SHA. The attribution line is self-reported and PR descriptions can be edited. The merge record shows that GitHub recorded a merge. It cannot establish how the contribution was made.
+[Read the receipts](RECEIPTS.tsv) for the upstream PR URL, merge time, merging account, and commit SHA. [The edit-history replay](merge-attribution-replay) confirms that all 44 lines predate their merges. Fourteen were added after opening. The attribution line is self-reported.
 
 The snapshot covers 70 PRs in 28 public projects. All 70 had a different account recorded as the merger. The remaining 26 had no exact `Made by SLIME` line in their descriptions at audit time. The snapshot excludes repositories owned by `viftode4` and the Chain-Love data list.
 
