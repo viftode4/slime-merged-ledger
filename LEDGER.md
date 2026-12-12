@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**77 merged pull requests in 33 other people's public projects.**
+**79 merged pull requests in 34 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -19,6 +19,7 @@ Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [m4b/goblin](https://github.com/m4b/goblin) | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
+| [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
@@ -27,11 +28,11 @@ Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
+| [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) | 1 | [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
-| [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 1 | [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
@@ -124,6 +125,10 @@ Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-08 [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477)
 - 2026-12-07 [fix(tarx): reject tar entries that escape the destination directory](https://github.com/pgrwl/pgrwl/pull/476)
 
+### PHPOffice/PhpSpreadsheet
+- 2026-12-11 [NumberFormat: percentage format with more than one digit group threw ArgumentCountError](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188)
+- 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
+
 ### thestk/rtaudio
 - 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
 - 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
@@ -149,6 +154,9 @@ Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### ithewei/libhv
 - 2026-12-10 [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936)
 
+### joshuar/go-hass-agent
+- 2026-12-11 [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016)
+
 ### laluka/bypass-url-parser
 - 2026-12-11 [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81)
 
@@ -160,9 +168,6 @@ Generated 2026-12-11 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### nlordell/ethnum-rs
 - 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
-
-### PHPOffice/PhpSpreadsheet
-- 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
