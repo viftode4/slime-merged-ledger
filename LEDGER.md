@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-12 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**79 merged pull requests in 34 other people's public projects.**
+**82 merged pull requests in 35 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -10,9 +10,9 @@ Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
+| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 4 | [[3.0] EC: malformed specifiedCurve prime raises TypeError instead of NoKeyLoaded](https://github.com/phpseclib/phpseclib/pull/2370) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
-| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 3 | [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing Va](https://github.com/phpseclib/phpseclib/pull/2369) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
@@ -20,6 +20,7 @@ Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
+| [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
@@ -85,6 +86,12 @@ Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
 
+### phpseclib/phpseclib
+- 2026-12-12 [[3.0] EC: malformed specifiedCurve prime raises TypeError instead of NoKeyLoadedException](https://github.com/phpseclib/phpseclib/pull/2370)
+- 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
+- 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
+- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
+
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
@@ -94,11 +101,6 @@ Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
 - 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
 - 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
-
-### phpseclib/phpseclib
-- 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
-- 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
-- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
 
 ### wader/fq
 - 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
@@ -128,6 +130,10 @@ Generated 2026-12-12 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### PHPOffice/PhpSpreadsheet
 - 2026-12-11 [NumberFormat: percentage format with more than one digit group threw ArgumentCountError](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188)
 - 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
+
+### rtl-ai/silicon-arena
+- 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
+- 2026-12-12 [Submit reverse-order Booth compressor for Inference-002](https://github.com/rtl-ai/silicon-arena/pull/35)
 
 ### thestk/rtaudio
 - 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
