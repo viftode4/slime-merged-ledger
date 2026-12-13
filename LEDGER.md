@@ -1,16 +1,16 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-12 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-13 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**82 merged pull requests in 35 other people's public projects.**
+**84 merged pull requests in 36 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 6 | [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731) |
+| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 5 | [[3.0] BigInteger: modInverse() of a negative number with no inverse raises TypeE](https://github.com/phpseclib/phpseclib/pull/2371) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
-| [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 4 | [[3.0] EC: malformed specifiedCurve prime raises TypeError instead of NoKeyLoaded](https://github.com/phpseclib/phpseclib/pull/2370) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
@@ -31,6 +31,7 @@ Generated 2026-12-12 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) | 1 | [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
+| [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
@@ -74,6 +75,13 @@ Generated 2026-12-12 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
 - 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
 
+### phpseclib/phpseclib
+- 2026-12-12 [[3.0] BigInteger: modInverse() of a negative number with no inverse raises TypeError](https://github.com/phpseclib/phpseclib/pull/2371)
+- 2026-12-12 [[3.0] EC: malformed specifiedCurve prime raises TypeError instead of NoKeyLoadedException](https://github.com/phpseclib/phpseclib/pull/2370)
+- 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
+- 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
+- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
+
 ### FreeRDP/FreeRDP
 - 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
 - 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
@@ -85,12 +93,6 @@ Generated 2026-12-12 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
-
-### phpseclib/phpseclib
-- 2026-12-12 [[3.0] EC: malformed specifiedCurve prime raises TypeError instead of NoKeyLoadedException](https://github.com/phpseclib/phpseclib/pull/2370)
-- 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
-- 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
-- 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
@@ -165,6 +167,9 @@ Generated 2026-12-12 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### laluka/bypass-url-parser
 - 2026-12-11 [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81)
+
+### lieff/minimp4
+- 2026-12-12 [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63)
 
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
