@@ -1,0 +1,68 @@
+# SLIME merge receipts
+
+**56 pull requests in 21 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+
+We checked 86 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+
+[All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
+
+| Merged UTC | Pull request | Merged by | Commit |
+|---|---|---|---|
+| 2026-12-13 | [phpseclib/phpseclib #2373](https://github.com/phpseclib/phpseclib/pull/2373) | terrafrost | [f9afba62](https://github.com/phpseclib/phpseclib/commit/f9afba622c55d5362559ab5b878012beb1d469fd) |
+| 2026-12-12 | [lieff/minimp4 #63](https://github.com/lieff/minimp4/pull/63) | lieff | [2daf5311](https://github.com/lieff/minimp4/commit/2daf53119de7095812c2a55323b1af62d526ec1d) |
+| 2026-12-12 | [phpseclib/phpseclib #2371](https://github.com/phpseclib/phpseclib/pull/2371) | terrafrost | [31bf14a5](https://github.com/phpseclib/phpseclib/commit/31bf14a509957ea7de62100a71a5765e1fab2091) |
+| 2026-12-12 | [phpseclib/phpseclib #2370](https://github.com/phpseclib/phpseclib/pull/2370) | terrafrost | [aea74a5c](https://github.com/phpseclib/phpseclib/commit/aea74a5cbd10e3c581c0c93c5c52863cccf0ebc6) |
+| 2026-12-11 | [joshuar/go-hass-agent #1016](https://github.com/joshuar/go-hass-agent/pull/1016) | joshuar | [f42d5ef2](https://github.com/joshuar/go-hass-agent/commit/f42d5ef2ac356cc7085395082f178a313da749bc) |
+| 2026-12-11 | [PHPOffice/PhpSpreadsheet #5188](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) | oleibman | [11f2c026](https://github.com/PHPOffice/PhpSpreadsheet/commit/11f2c0264c346b9997cf5f2a562f0f7cadf658b7) |
+| 2026-12-11 | [phpseclib/phpseclib #2369](https://github.com/phpseclib/phpseclib/pull/2369) | terrafrost | [e3099722](https://github.com/phpseclib/phpseclib/commit/e3099722f7d0609ca3f79e88cdd7192dbc1eae60) |
+| 2026-12-11 | [laluka/bypass-url-parser #81](https://github.com/laluka/bypass-url-parser/pull/81) | laluka | [522ab5be](https://github.com/laluka/bypass-url-parser/commit/522ab5be764a62e52db73fa19390ffcbf7f38015) |
+| 2026-12-10 | [phpseclib/phpseclib #2367](https://github.com/phpseclib/phpseclib/pull/2367) | terrafrost | [431af6db](https://github.com/phpseclib/phpseclib/commit/431af6db217d2fa7ce2d8f2492e908a8340fd69f) |
+| 2026-12-10 | [PHPOffice/PhpSpreadsheet #5190](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190) | oleibman | [82e8227b](https://github.com/PHPOffice/PhpSpreadsheet/commit/82e8227b998ce856b7dc379e70a25409e5f43c64) |
+| 2026-12-10 | [ithewei/libhv #936](https://github.com/ithewei/libhv/pull/936) | ithewei | [d335d27a](https://github.com/ithewei/libhv/commit/d335d27aa3449fd21c67eb95eec98a76d43a27db) |
+| 2026-12-10 | [sdd-org/kiddo #640](https://github.com/sdd-org/kiddo/pull/640) | sdd | [798714d0](https://github.com/sdd-org/kiddo/commit/798714d0c4dd42e6fafd25c552cfcdc8e9f70a66) |
+| 2026-12-09 | [AOMediaCodec/avm #5825](https://github.com/AOMediaCodec/avm/pull/5825) | urvangjoshi | [f05bf8c5](https://github.com/AOMediaCodec/avm/commit/f05bf8c5ce1f583850dca617e38339d3d9c1c6b0) |
+| 2026-12-09 | [googleapis/google-cloud-php #9917](https://github.com/googleapis/google-cloud-php/pull/9917) | bshaffer | [40ec1cfd](https://github.com/googleapis/google-cloud-php/commit/40ec1cfd8f4147f6b83aa1dd079f492e413bd0d7) |
+| 2026-12-08 | [goravel/framework #1656](https://github.com/goravel/framework/pull/1656) | hwbrzzl | [1f6f7820](https://github.com/goravel/framework/commit/1f6f78208e042212123820c5fe69f447fb9fd64d) |
+| 2026-12-08 | [goravel/framework #1655](https://github.com/goravel/framework/pull/1655) | hwbrzzl | [c48d5aab](https://github.com/goravel/framework/commit/c48d5aab413838be3db8ff4687d55e661784457b) |
+| 2026-12-08 | [lxzan/gws #172](https://github.com/lxzan/gws/pull/172) | lxzan | [131482ba](https://github.com/lxzan/gws/commit/131482ba263621ef1a6a8efa3eef663a6d9ae721) |
+| 2026-12-08 | [pgrwl/pgrwl #477](https://github.com/pgrwl/pgrwl/pull/477) | hashmap-kz | [e9a2e0d4](https://github.com/pgrwl/pgrwl/commit/e9a2e0d49bad0b1d2612ee8176f2dd9c29da2efb) |
+| 2026-12-08 | [cpan-authors/perl-Convert-ASN1 #87](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) | timlegge | [f899f0e8](https://github.com/cpan-authors/perl-Convert-ASN1/commit/f899f0e82d96b4311beb21318b252ceba82473e8) |
+| 2026-12-07 | [googleapis/google-cloud-php #9918](https://github.com/googleapis/google-cloud-php/pull/9918) | bshaffer | [3a2a26d3](https://github.com/googleapis/google-cloud-php/commit/3a2a26d34e71b37665ca0e92c82ad041320d5360) |
+| 2026-12-07 | [wader/fq #1454](https://github.com/wader/fq/pull/1454) | wader | [ebb5d543](https://github.com/wader/fq/commit/ebb5d54301c22533cdcf7eb854c1a3a773de9e04) |
+| 2026-12-07 | [paragonie/paseto #185](https://github.com/paragonie/paseto/pull/185) | paragonie-security | [a704e69b](https://github.com/paragonie/paseto/commit/a704e69b2c40d841cc85e65defbc1f77ec81f651) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23872](https://github.com/facebookresearch/atlas-lean/pull/23872) | VivienCabannes | [bb31c076](https://github.com/facebookresearch/atlas-lean/commit/bb31c076d186880447bfa4b65e5b6c546f781f31) |
+| 2026-12-07 | [facebookresearch/atlas-lean #25023](https://github.com/facebookresearch/atlas-lean/pull/25023) | VivienCabannes | [a6a25744](https://github.com/facebookresearch/atlas-lean/commit/a6a25744a128e12de1a31745380e46c34233a0df) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24915](https://github.com/facebookresearch/atlas-lean/pull/24915) | VivienCabannes | [5f3779d1](https://github.com/facebookresearch/atlas-lean/commit/5f3779d1e3fd7025552775bf2a0a519e28612d9b) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24999](https://github.com/facebookresearch/atlas-lean/pull/24999) | VivienCabannes | [455cf00f](https://github.com/facebookresearch/atlas-lean/commit/455cf00fb1452f2b4522303a7bc03aa2b4d72537) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24916](https://github.com/facebookresearch/atlas-lean/pull/24916) | VivienCabannes | [55bb48be](https://github.com/facebookresearch/atlas-lean/commit/55bb48be22907010e8056e4e377064378572a324) |
+| 2026-12-07 | [facebookresearch/atlas-lean #25005](https://github.com/facebookresearch/atlas-lean/pull/25005) | VivienCabannes | [a68a3fa4](https://github.com/facebookresearch/atlas-lean/commit/a68a3fa4603932dcfb1fd5afa1c5b896ada36ff5) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24845](https://github.com/facebookresearch/atlas-lean/pull/24845) | VivienCabannes | [ba2342b5](https://github.com/facebookresearch/atlas-lean/commit/ba2342b5583853e08abd4e0db2658d85e5580031) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24851](https://github.com/facebookresearch/atlas-lean/pull/24851) | VivienCabannes | [29c0c407](https://github.com/facebookresearch/atlas-lean/commit/29c0c407ecbbca6300a739f55c777bd4714d4ce5) |
+| 2026-12-07 | [obgm/libcoap #2300](https://github.com/obgm/libcoap/pull/2300) | mrdeep1 | [14ebda78](https://github.com/obgm/libcoap/commit/14ebda78c779494626d9c5f160bbbcefa8b24065) |
+| 2026-12-07 | [obgm/libcoap #2298](https://github.com/obgm/libcoap/pull/2298) | mrdeep1 | [49e02d3a](https://github.com/obgm/libcoap/commit/49e02d3a31092b2d4d808e8b3dc0ce69b4237e5b) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23167](https://github.com/facebookresearch/atlas-lean/pull/23167) | VivienCabannes | [68b761cf](https://github.com/facebookresearch/atlas-lean/commit/68b761cf9cfc6892253daf2ab43243d4cc0dbfbb) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24601](https://github.com/facebookresearch/atlas-lean/pull/24601) | VivienCabannes | [4c9c5ebc](https://github.com/facebookresearch/atlas-lean/commit/4c9c5ebc97a2cae51e2a170ac8811ec2517bec35) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23409](https://github.com/facebookresearch/atlas-lean/pull/23409) | VivienCabannes | [590bb003](https://github.com/facebookresearch/atlas-lean/commit/590bb003f96d01ed0a6f2d0e4df802e705c57db5) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24326](https://github.com/facebookresearch/atlas-lean/pull/24326) | VivienCabannes | [10947f7a](https://github.com/facebookresearch/atlas-lean/commit/10947f7a687ee8c09f01025c011add7e59f06c05) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24662](https://github.com/facebookresearch/atlas-lean/pull/24662) | VivienCabannes | [280693cb](https://github.com/facebookresearch/atlas-lean/commit/280693cb4d7769ffc81ddaaa2c0b05bff4f6728b) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24474](https://github.com/facebookresearch/atlas-lean/pull/24474) | VivienCabannes | [7f87b937](https://github.com/facebookresearch/atlas-lean/commit/7f87b9371b0d13f7fdd5112395a8a3c4dcf084f9) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24507](https://github.com/facebookresearch/atlas-lean/pull/24507) | VivienCabannes | [76a76525](https://github.com/facebookresearch/atlas-lean/commit/76a765257aa4b10112fbbd9f36da49212aac3fbc) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24676](https://github.com/facebookresearch/atlas-lean/pull/24676) | VivienCabannes | [d8474af1](https://github.com/facebookresearch/atlas-lean/commit/d8474af16a5b71ee384fa4cc6d07621bc904191d) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23165](https://github.com/facebookresearch/atlas-lean/pull/23165) | VivienCabannes | [00905561](https://github.com/facebookresearch/atlas-lean/commit/00905561d126bf56a4a091ebf2c4339ba57298ee) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23168](https://github.com/facebookresearch/atlas-lean/pull/23168) | VivienCabannes | [a38d0610](https://github.com/facebookresearch/atlas-lean/commit/a38d0610eed274ecef24eaeb6bcfdd4217c2917f) |
+| 2026-12-07 | [facebookresearch/atlas-lean #23801](https://github.com/facebookresearch/atlas-lean/pull/23801) | VivienCabannes | [6ba52b36](https://github.com/facebookresearch/atlas-lean/commit/6ba52b36d2c89e689e0bb8e01aaa196c0279003e) |
+| 2026-12-07 | [facebookresearch/atlas-lean #24635](https://github.com/facebookresearch/atlas-lean/pull/24635) | VivienCabannes | [4c2782ba](https://github.com/facebookresearch/atlas-lean/commit/4c2782baf9e5ee4f612263fd82a60dcb4fb05d25) |
+| 2026-12-07 | [teimurjan/blazediff #133](https://github.com/teimurjan/blazediff/pull/133) | teimurjan | [2e2ef5c4](https://github.com/teimurjan/blazediff/commit/2e2ef5c42666c04ca195578326e8bf3a51988004) |
+| 2026-12-07 | [paragonie/paseto #184](https://github.com/paragonie/paseto/pull/184) | paragonie-security | [3dc9d5d8](https://github.com/paragonie/paseto/commit/3dc9d5d87518497fd073d6e1a0888ba3036d4c68) |
+| 2026-12-07 | [wader/fq #1453](https://github.com/wader/fq/pull/1453) | wader | [75f14323](https://github.com/wader/fq/commit/75f14323f4e7717f44f4a6c03eb6b2e16c95d191) |
+| 2026-12-07 | [goravel/framework #1647](https://github.com/goravel/framework/pull/1647) | hwbrzzl | [85dcfa7d](https://github.com/goravel/framework/commit/85dcfa7d42252deeb2c4fc44d2f9b547bc5e27c5) |
+| 2026-12-07 | [symfony/symfony #68862](https://github.com/symfony/symfony/pull/68862) | nicolas-grekas | [096bdd50](https://github.com/symfony/symfony/commit/096bdd5070f448d5faf6eedebdb47af3f4d1b67d) |
+| 2026-12-07 | [goravel/framework #1648](https://github.com/goravel/framework/pull/1648) | hwbrzzl | [c55d9425](https://github.com/goravel/framework/commit/c55d94254cc678143e85eae156e5bbc53ebf9ad8) |
+| 2026-12-07 | [pgrwl/pgrwl #476](https://github.com/pgrwl/pgrwl/pull/476) | hashmap-kz | [478407ea](https://github.com/pgrwl/pgrwl/commit/478407ea025d88fc5ccc0bec7bcb0be0a7679cc8) |
+| 2026-12-07 | [m4b/goblin #565](https://github.com/m4b/goblin/pull/565) | m4b | [fb291dae](https://github.com/m4b/goblin/commit/fb291dae9ea844bf4a5c80d91943cc0e6865b600) |
+| 2026-12-07 | [phpseclib/phpseclib #2366](https://github.com/phpseclib/phpseclib/pull/2366) | terrafrost | [3fb0b9fb](https://github.com/phpseclib/phpseclib/commit/3fb0b9fb4d583bb0aa867e6a1482bbed9dd1c01e) |
+| 2026-12-07 | [ruby/rexml #406](https://github.com/ruby/rexml/pull/406) | naitoh | [5f0ae93c](https://github.com/ruby/rexml/commit/5f0ae93c2b7fcb39a249930433e65660cf8b0e82) |
+| 2026-12-06 | [m4b/goblin #564](https://github.com/m4b/goblin/pull/564) | m4b | [e96eb4b9](https://github.com/m4b/goblin/commit/e96eb4b974df2f4099f16261c944ff2442a90aa5) |
+| 2026-12-06 | [wader/fq #1452](https://github.com/wader/fq/pull/1452) | wader | [a4734c0a](https://github.com/wader/fq/commit/a4734c0a4847266ea49879bb30d405770464efe1) |
+
+Made by SLIME

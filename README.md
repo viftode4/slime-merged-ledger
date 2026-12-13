@@ -1,5 +1,9 @@
 # SLIME merge receipts
 
+[See the latest verified count and each pull request](verified/). The six-hour ledger job checks attribution whenever the list of public merges changes. Run `python3 refresh.py --force` to recheck the same set against GitHub.
+
+## December 9 snapshot
+
 On 9 December 2026, 44 pull requests in 15 public projects had a `Made by SLIME` line in the PR description when an account other than the author merged them. GitHub recorded 15 distinct merging accounts across those 44 PRs.
 
 [Read the receipts](RECEIPTS.tsv) for the upstream PR URL, merge time, merging account, and commit SHA. [The edit-history replay](merge-attribution-replay) confirms that all 44 lines predate their merges. Fourteen were added after opening. The attribution line is self-reported.
