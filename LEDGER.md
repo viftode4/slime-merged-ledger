@@ -1,17 +1,17 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-14 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-14 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**89 merged pull requests in 37 other people's public projects.**
+**91 merged pull requests in 37 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
+| [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
-| [m4b/goblin](https://github.com/m4b/goblin) | 3 | [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
@@ -85,6 +85,13 @@ Generated 2026-12-14 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
 - 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
 
+### m4b/goblin
+- 2026-12-14 [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561)
+- 2026-12-14 [mach: bound bind-opcode repeat count (memory exhaustion in MachO::imports)](https://github.com/m4b/goblin/pull/563)
+- 2026-12-14 [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562)
+- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
+- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
+
 ### FreeRDP/FreeRDP
 - 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
 - 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
@@ -96,11 +103,6 @@ Generated 2026-12-14 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
-
-### m4b/goblin
-- 2026-12-14 [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562)
-- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
-- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)

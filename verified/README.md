@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**59 pull requests in 22 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**61 pull requests in 22 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 89 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 91 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-14 | [m4b/goblin #561](https://github.com/m4b/goblin/pull/561) | m4b | [2d6ad8f4](https://github.com/m4b/goblin/commit/2d6ad8f4e7cbe147a820cc18c1e9dd6dddc4c7ad) |
+| 2026-12-14 | [m4b/goblin #563](https://github.com/m4b/goblin/pull/563) | m4b | [933cf0c2](https://github.com/m4b/goblin/commit/933cf0c252f87a8f68125497ae0c4a752a58d1bf) |
 | 2026-12-14 | [m4b/goblin #562](https://github.com/m4b/goblin/pull/562) | m4b | [e2845f1f](https://github.com/m4b/goblin/commit/e2845f1f9409008c7497ab2127116cc24ac97ab4) |
 | 2026-12-13 | [vlang/v #33218](https://github.com/vlang/v/pull/33218) | medvednikov | [f5637789](https://github.com/vlang/v/commit/f56377890ac83a8284283b3c65c5a48e7e7d890f) |
 | 2026-12-13 | [vlang/v #33217](https://github.com/vlang/v/pull/33217) | medvednikov | [5cdb0ca6](https://github.com/vlang/v/commit/5cdb0ca64594824d11b6143801a5915018d08580) |
