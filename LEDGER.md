@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-14 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-14 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**88 merged pull requests in 37 other people's public projects.**
+**89 merged pull requests in 37 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -11,12 +11,12 @@ Generated 2026-12-14 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
+| [m4b/goblin](https://github.com/m4b/goblin) | 3 | [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
-| [m4b/goblin](https://github.com/m4b/goblin) | 2 | [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
@@ -97,6 +97,11 @@ Generated 2026-12-14 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
 
+### m4b/goblin
+- 2026-12-14 [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562)
+- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
+- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
+
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
@@ -119,10 +124,6 @@ Generated 2026-12-14 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### googleapis/google-cloud-php
 - 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
 - 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
-
-### m4b/goblin
-- 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
-- 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
 
 ### paragonie/paseto
 - 2026-12-07 [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185)
