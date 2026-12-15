@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-15 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-15 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**91 merged pull requests in 37 other people's public projects.**
+**93 merged pull requests in 38 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -12,8 +12,8 @@ Generated 2026-12-15 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
+| [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
-| [obgm/libcoap](https://github.com/obgm/libcoap) | 3 | [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
@@ -23,6 +23,7 @@ Generated 2026-12-15 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
+| [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
@@ -104,15 +105,16 @@ Generated 2026-12-15 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
 
+### obgm/libcoap
+- 2026-12-15 [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301)
+- 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
+- 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
+- 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
+
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
 - 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
-
-### obgm/libcoap
-- 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
-- 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
-- 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
 
 ### wader/fq
 - 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
@@ -150,6 +152,9 @@ Generated 2026-12-15 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### vlang/v
 - 2026-12-13 [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218)
 - 2026-12-13 [net: take TcpConn by reference in read, read_ptr and wait_for_read](https://github.com/vlang/v/pull/33217)
+
+### acassen/keepalived
+- 2026-12-15 [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784)
 
 ### AOMediaCodec/avm
 - 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)

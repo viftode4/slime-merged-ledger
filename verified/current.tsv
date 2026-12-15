@@ -8,6 +8,7 @@ https://github.com/FreeRDP/FreeRDP/pull/14494	viftode4	2026-12-05T15:38:54Z	2026
 https://github.com/FreeRDP/FreeRDP/pull/14504	viftode4	2026-12-06T05:05:01Z	2026-12-07T13:19:43Z	akallabeth	9cb214b157fc0a0904d928ce28050d0e84504138	no
 https://github.com/PHPOffice/PhpSpreadsheet/pull/5188	viftode4	2026-12-07T09:57:25Z	2026-12-11T19:26:13Z	oleibman	11f2c0264c346b9997cf5f2a562f0f7cadf658b7	yes
 https://github.com/PHPOffice/PhpSpreadsheet/pull/5190	viftode4	2026-12-07T11:06:51Z	2026-12-10T18:31:23Z	oleibman	82e8227b998ce856b7dc379e70a25409e5f43c64	yes
+https://github.com/acassen/keepalived/pull/2784	viftode4	2026-12-15T01:33:40Z	2026-12-15T09:08:54Z	pqarmitage	9263eeae4c7098eb38e9c612cfc2264f8bb5a268	yes
 https://github.com/composefs/tar-rs/pull/505	viftode4	2026-12-06T15:21:07Z	2026-12-11T16:39:46Z	cgwalters	31b7cc10b32214d61a21cdb7981f3f5dc58940b5	no
 https://github.com/cpan-authors/perl-Convert-ASN1/pull/87	viftode4	2026-12-07T01:56:05Z	2026-12-08T01:37:12Z	timlegge	f899f0e82d96b4311beb21318b252ceba82473e8	yes
 https://github.com/facebookresearch/atlas-lean/pull/23165	viftode4	2026-12-06T17:42:55Z	2026-12-07T10:10:59Z	VivienCabannes	00905561d126bf56a4a091ebf2c4339ba57298ee	yes
@@ -57,6 +58,7 @@ https://github.com/nlordell/ethnum-rs/pull/62	viftode4	2026-11-30T14:29:03Z	2026
 https://github.com/obgm/libcoap/pull/2272	viftode4	2026-11-29T15:19:51Z	2026-12-01T16:09:47Z	mrdeep1	5347a62469305675e7ac3a310641e2a7945b7036	no
 https://github.com/obgm/libcoap/pull/2298	viftode4	2026-12-06T12:49:34Z	2026-12-07T10:35:49Z	mrdeep1	49e02d3a31092b2d4d808e8b3dc0ce69b4237e5b	yes
 https://github.com/obgm/libcoap/pull/2300	viftode4	2026-12-07T11:00:26Z	2026-12-07T12:54:55Z	mrdeep1	14ebda78c779494626d9c5f160bbbcefa8b24065	yes
+https://github.com/obgm/libcoap/pull/2301	viftode4	2026-12-07T11:12:57Z	2026-12-15T09:05:54Z	mrdeep1	7f999ef6f71f6e02a11286588cd1436731c40298	yes
 https://github.com/paragonie/paseto/pull/184	viftode4	2026-12-07T08:35:05Z	2026-12-07T09:28:22Z	paragonie-security	3dc9d5d87518497fd073d6e1a0888ba3036d4c68	yes
 https://github.com/paragonie/paseto/pull/185	viftode4	2026-12-07T16:38:42Z	2026-12-07T17:58:42Z	paragonie-security	a704e69b2c40d841cc85e65defbc1f77ec81f651	yes
 https://github.com/pgrwl/pgrwl/pull/476	viftode4	2026-12-06T15:04:13Z	2026-12-07T06:13:58Z	hashmap-kz	478407ea025d88fc5ccc0bec7bcb0be0a7679cc8	yes
