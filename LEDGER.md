@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-16 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-16 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**94 merged pull requests in 39 other people's public projects.**
+**98 merged pull requests in 40 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -10,6 +10,7 @@ Generated 2026-12-16 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 4 | [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
@@ -93,6 +94,12 @@ Generated 2026-12-16 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-14 [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562)
 - 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
 - 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
+
+### acl-dev/acl
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### FreeRDP/FreeRDP
 - 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)

@@ -1,13 +1,17 @@
 # SLIME merge receipts
 
-**64 pull requests in 24 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**68 pull requests in 25 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 94 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 98 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-16 | [acl-dev/acl #385](https://github.com/acl-dev/acl/pull/385) | zhengshuxin | [1bb88982](https://github.com/acl-dev/acl/commit/1bb8898237bc17500bcf2b3a8963076c29d78bab) |
+| 2026-12-16 | [acl-dev/acl #384](https://github.com/acl-dev/acl/pull/384) | zhengshuxin | [39a969c0](https://github.com/acl-dev/acl/commit/39a969c041bdcb2dae022a567e1beb44c40a9c75) |
+| 2026-12-16 | [acl-dev/acl #383](https://github.com/acl-dev/acl/pull/383) | zhengshuxin | [4747d084](https://github.com/acl-dev/acl/commit/4747d08456857c8da5704dcd8e2bb2dde3e405a7) |
+| 2026-12-16 | [acl-dev/acl #382](https://github.com/acl-dev/acl/pull/382) | zhengshuxin | [135831a4](https://github.com/acl-dev/acl/commit/135831a4103cab3faa438761c23d0b3737a0b8fd) |
 | 2026-12-16 | [dgunning/edgartools #2128](https://github.com/dgunning/edgartools/pull/2128) | dgunning | [2f1d7a1f](https://github.com/dgunning/edgartools/commit/2f1d7a1f3755f1bcaf3d39cbd4e287a7d9f7db9b) |
 | 2026-12-15 | [acassen/keepalived #2784](https://github.com/acassen/keepalived/pull/2784) | pqarmitage | [9263eeae](https://github.com/acassen/keepalived/commit/9263eeae4c7098eb38e9c612cfc2264f8bb5a268) |
 | 2026-12-15 | [obgm/libcoap #2301](https://github.com/obgm/libcoap/pull/2301) | mrdeep1 | [7f999ef6](https://github.com/obgm/libcoap/commit/7f999ef6f71f6e02a11286588cd1436731c40298) |
