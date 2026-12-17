@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**68 pull requests in 25 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**70 pull requests in 27 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 98 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 100 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-17 | [jemalloc/jemalloc #3105](https://github.com/jemalloc/jemalloc/pull/3105) | guangli-dai | [8746b20f](https://github.com/jemalloc/jemalloc/commit/8746b20f3dca3a77c7fdd844c566408a48ff2635) |
+| 2026-12-16 | [curl/trurl #464](https://github.com/curl/trurl/pull/464) | bagder | [db484374](https://github.com/curl/trurl/commit/db48437480dcf3529a4ff55488224c2f029e31a3) |
 | 2026-12-16 | [acl-dev/acl #385](https://github.com/acl-dev/acl/pull/385) | zhengshuxin | [1bb88982](https://github.com/acl-dev/acl/commit/1bb8898237bc17500bcf2b3a8963076c29d78bab) |
 | 2026-12-16 | [acl-dev/acl #384](https://github.com/acl-dev/acl/pull/384) | zhengshuxin | [39a969c0](https://github.com/acl-dev/acl/commit/39a969c041bdcb2dae022a567e1beb44c40a9c75) |
 | 2026-12-16 | [acl-dev/acl #383](https://github.com/acl-dev/acl/pull/383) | zhengshuxin | [4747d084](https://github.com/acl-dev/acl/commit/4747d08456857c8da5704dcd8e2bb2dde3e405a7) |

@@ -15,6 +15,7 @@ https://github.com/acl-dev/acl/pull/384	viftode4	2026-12-16T00:25:23Z	2026-12-16
 https://github.com/acl-dev/acl/pull/385	viftode4	2026-12-16T02:11:27Z	2026-12-16T13:52:20Z	zhengshuxin	1bb8898237bc17500bcf2b3a8963076c29d78bab	yes
 https://github.com/composefs/tar-rs/pull/505	viftode4	2026-12-06T15:21:07Z	2026-12-11T16:39:46Z	cgwalters	31b7cc10b32214d61a21cdb7981f3f5dc58940b5	no
 https://github.com/cpan-authors/perl-Convert-ASN1/pull/87	viftode4	2026-12-07T01:56:05Z	2026-12-08T01:37:12Z	timlegge	f899f0e82d96b4311beb21318b252ceba82473e8	yes
+https://github.com/curl/trurl/pull/464	viftode4	2026-12-07T02:18:23Z	2026-12-16T21:46:41Z	bagder	db48437480dcf3529a4ff55488224c2f029e31a3	yes
 https://github.com/dgunning/edgartools/pull/2128	viftode4	2026-12-13T02:57:03Z	2026-12-16T00:39:34Z	dgunning	2f1d7a1f3755f1bcaf3d39cbd4e287a7d9f7db9b	yes
 https://github.com/facebookresearch/atlas-lean/pull/23165	viftode4	2026-12-06T17:42:55Z	2026-12-07T10:10:59Z	VivienCabannes	00905561d126bf56a4a091ebf2c4339ba57298ee	yes
 https://github.com/facebookresearch/atlas-lean/pull/23167	viftode4	2026-12-06T17:43:00Z	2026-12-07T10:16:32Z	VivienCabannes	68b761cf9cfc6892253daf2ab43243d4cc0dbfbb	yes
@@ -46,6 +47,7 @@ https://github.com/goravel/framework/pull/1648	viftode4	2026-12-06T18:27:29Z	202
 https://github.com/goravel/framework/pull/1655	viftode4	2026-12-07T17:52:27Z	2026-12-08T07:41:32Z	hwbrzzl	c48d5aab413838be3db8ff4687d55e661784457b	yes
 https://github.com/goravel/framework/pull/1656	viftode4	2026-12-07T18:24:43Z	2026-12-08T07:42:08Z	hwbrzzl	1f6f78208e042212123820c5fe69f447fb9fd64d	yes
 https://github.com/ithewei/libhv/pull/936	viftode4	2026-12-02T21:38:41Z	2026-12-10T10:22:21Z	ithewei	d335d27aa3449fd21c67eb95eec98a76d43a27db	yes
+https://github.com/jemalloc/jemalloc/pull/3105	viftode4	2026-11-29T18:55:09Z	2026-12-17T00:02:17Z	guangli-dai	8746b20f3dca3a77c7fdd844c566408a48ff2635	yes
 https://github.com/joshuar/go-hass-agent/pull/1016	viftode4	2026-12-06T18:53:25Z	2026-12-11T22:24:38Z	joshuar	f42d5ef2ac356cc7085395082f178a313da749bc	yes
 https://github.com/laluka/bypass-url-parser/pull/81	viftode4	2026-12-10T20:31:03Z	2026-12-11T13:04:10Z	laluka	522ab5be764a62e52db73fa19390ffcbf7f38015	yes
 https://github.com/lieff/minimp4/pull/63	viftode4	2026-12-12T20:24:26Z	2026-12-12T21:46:12Z	lieff	2daf53119de7095812c2a55323b1af62d526ec1d	yes
