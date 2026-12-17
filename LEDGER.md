@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-17 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-17 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**100 merged pull requests in 42 other people's public projects.**
+**101 merged pull requests in 42 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -16,6 +16,7 @@ Generated 2026-12-17 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 2 | [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
@@ -30,7 +31,6 @@ Generated 2026-12-17 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [curl/trurl](https://github.com/curl/trurl) | 1 | [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 1 | [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
@@ -131,6 +131,10 @@ Generated 2026-12-17 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
 - 2026-12-06 [isobmff: fail on unknown elst version instead of looping forever](https://github.com/wader/fq/pull/1452)
 
+### dgunning/edgartools
+- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
+- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
 - 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
@@ -180,9 +184,6 @@ Generated 2026-12-17 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### curl/trurl
 - 2026-12-16 [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464)
-
-### dgunning/edgartools
-- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
