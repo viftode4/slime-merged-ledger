@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**73 pull requests in 28 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**75 pull requests in 29 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 103 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 105 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-18 | [norwoodj/helm-docs #394](https://github.com/norwoodj/helm-docs/pull/394) | spencercjh | [d41d1807](https://github.com/norwoodj/helm-docs/commit/d41d18072847c7b6f3479f85f5144a3b8a193494) |
+| 2026-12-18 | [norwoodj/helm-docs #395](https://github.com/norwoodj/helm-docs/pull/395) | spencercjh | [b0a3c26c](https://github.com/norwoodj/helm-docs/commit/b0a3c26c01b1f720ccf9828209978945e3fa800c) |
 | 2026-12-18 | [facebookresearch/atlas-lean #25443](https://github.com/facebookresearch/atlas-lean/pull/25443) | CharlesArnal | [84ad9198](https://github.com/facebookresearch/atlas-lean/commit/84ad91985f612546477b490cad9a62eb2e320103) |
 | 2026-12-18 | [eBay/NuRaft #685](https://github.com/eBay/NuRaft/pull/685) | greensky00 | [1f00a72e](https://github.com/eBay/NuRaft/commit/1f00a72e832c307bf959a9cf325cf7d949257031) |
 | 2026-12-17 | [dgunning/edgartools #2148](https://github.com/dgunning/edgartools/pull/2148) | dgunning | [50462130](https://github.com/dgunning/edgartools/commit/5046213046b01811ec8577eceb4d3bfdc96cbfca) |

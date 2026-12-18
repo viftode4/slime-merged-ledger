@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-18 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-18 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**103 merged pull requests in 43 other people's public projects.**
+**105 merged pull requests in 44 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -19,6 +19,7 @@ Generated 2026-12-18 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 2 | [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
+| [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | 2 | [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
@@ -144,6 +145,10 @@ Generated 2026-12-18 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### googleapis/google-cloud-php
 - 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
 - 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
+
+### norwoodj/helm-docs
+- 2026-12-18 [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394)
+- 2026-12-18 [feat: add --skip-footer-version to keep the footer without the helm-docs version](https://github.com/norwoodj/helm-docs/pull/395)
 
 ### paragonie/paseto
 - 2026-12-07 [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185)
