@@ -1,12 +1,12 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-18 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-18 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**102 merged pull requests in 43 other people's public projects.**
+**103 merged pull requests in 43 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
-| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 20 | [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formaliz](https://github.com/facebookresearch/atlas-lean/pull/23872) |
+| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 21 | [Multiplier conjecture for abelian difference sets: prove it false (Kölsch's (765](https://github.com/facebookresearch/atlas-lean/pull/25443) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
@@ -53,6 +53,7 @@ Generated 2026-12-18 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ## Every pull request
 
 ### facebookresearch/atlas-lean
+- 2026-12-18 [Multiplier conjecture for abelian difference sets: prove it false (Kölsch's (765, 192, 48) set)](https://github.com/facebookresearch/atlas-lean/pull/25443)
 - 2026-12-07 [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formalization](https://github.com/facebookresearch/atlas-lean/pull/23872)
 - 2026-12-07 [Prove Rubel's question on entire functions permuting the integers false (Linden's function, Hayman–Lingham 2.4](https://github.com/facebookresearch/atlas-lean/pull/25023)
 - 2026-12-07 [Albertson–Berman: prove conjecture_refuted (Jung's 31-vertex triangulation)](https://github.com/facebookresearch/atlas-lean/pull/24915)

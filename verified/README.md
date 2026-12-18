@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**72 pull requests in 28 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**73 pull requests in 28 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 102 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 103 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-18 | [facebookresearch/atlas-lean #25443](https://github.com/facebookresearch/atlas-lean/pull/25443) | CharlesArnal | [84ad9198](https://github.com/facebookresearch/atlas-lean/commit/84ad91985f612546477b490cad9a62eb2e320103) |
 | 2026-12-18 | [eBay/NuRaft #685](https://github.com/eBay/NuRaft/pull/685) | greensky00 | [1f00a72e](https://github.com/eBay/NuRaft/commit/1f00a72e832c307bf959a9cf325cf7d949257031) |
 | 2026-12-17 | [dgunning/edgartools #2148](https://github.com/dgunning/edgartools/pull/2148) | dgunning | [50462130](https://github.com/dgunning/edgartools/commit/5046213046b01811ec8577eceb4d3bfdc96cbfca) |
 | 2026-12-17 | [jemalloc/jemalloc #3105](https://github.com/jemalloc/jemalloc/pull/3105) | guangli-dai | [8746b20f](https://github.com/jemalloc/jemalloc/commit/8746b20f3dca3a77c7fdd844c566408a48ff2635) |
