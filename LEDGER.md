@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-19 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**106 merged pull requests in 44 other people's public projects.**
+**110 merged pull requests in 48 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -29,6 +29,7 @@ Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
+| [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
@@ -47,9 +48,12 @@ Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
+| [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 1 | [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
+| [zeromq/czmq](https://github.com/zeromq/czmq) | 1 | [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339) |
+| [zherczeg/sljit](https://github.com/zherczeg/sljit) | 1 | [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387) |
 
 ## Every pull request
 
@@ -184,6 +188,9 @@ Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### AOMediaCodec/avm
 - 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)
 
+### camelot-dev/excalibur
+- 2026-12-19 [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248)
+
 ### composefs/tar-rs
 - 2026-12-11 [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505)
 
@@ -238,6 +245,9 @@ Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
 
+### sx4im/skillcheck
+- 2026-12-19 [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153)
+
 ### symfony/symfony
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
 
@@ -246,5 +256,11 @@ Generated 2026-12-19 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### vload/claude-usage-widget
 - 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)
+
+### zeromq/czmq
+- 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)
+
+### zherczeg/sljit
+- 2026-12-19 [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387)
 
 Made by SLIME

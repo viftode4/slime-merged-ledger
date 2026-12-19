@@ -1,13 +1,17 @@
 # SLIME merge receipts
 
-**76 pull requests in 29 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**80 pull requests in 33 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 106 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 110 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-19 | [sx4im/skillcheck #153](https://github.com/sx4im/skillcheck/pull/153) | sx4im | [f0a2ccab](https://github.com/sx4im/skillcheck/commit/f0a2ccab77996bc368041fe41808b8883ea65e3a) |
+| 2026-12-19 | [zeromq/czmq #2339](https://github.com/zeromq/czmq/pull/2339) | sphaero | [cf0b827e](https://github.com/zeromq/czmq/commit/cf0b827ebf5a7ca891c839821c72f5e28b1aa1e4) |
+| 2026-12-19 | [camelot-dev/excalibur #248](https://github.com/camelot-dev/excalibur/pull/248) | bosd | [97cfb541](https://github.com/camelot-dev/excalibur/commit/97cfb541d4e35432ed107082f187af8221f4e0f1) |
+| 2026-12-19 | [zherczeg/sljit #387](https://github.com/zherczeg/sljit/pull/387) | zherczeg | [901c3dc5](https://github.com/zherczeg/sljit/commit/901c3dc5d3d8c3636d445b8e787d4a2115f981a0) |
 | 2026-12-19 | [ruby/rexml #409](https://github.com/ruby/rexml/pull/409) | naitoh | [1f35a23e](https://github.com/ruby/rexml/commit/1f35a23e9daebf2bcd36214c8ad288e0f0d33e46) |
 | 2026-12-18 | [norwoodj/helm-docs #394](https://github.com/norwoodj/helm-docs/pull/394) | spencercjh | [d41d1807](https://github.com/norwoodj/helm-docs/commit/d41d18072847c7b6f3479f85f5144a3b8a193494) |
 | 2026-12-18 | [norwoodj/helm-docs #395](https://github.com/norwoodj/helm-docs/pull/395) | spencercjh | [b0a3c26c](https://github.com/norwoodj/helm-docs/commit/b0a3c26c01b1f720ccf9828209978945e3fa800c) |
