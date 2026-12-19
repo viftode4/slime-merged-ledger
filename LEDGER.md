@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-19 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-19 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**105 merged pull requests in 44 other people's public projects.**
+**106 merged pull requests in 44 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -24,6 +24,7 @@ Generated 2026-12-19 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
+| [ruby/rexml](https://github.com/ruby/rexml) | 2 | [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
@@ -44,7 +45,6 @@ Generated 2026-12-19 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
-| [ruby/rexml](https://github.com/ruby/rexml) | 1 | [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
@@ -166,6 +166,10 @@ Generated 2026-12-19 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
 - 2026-12-12 [Submit reverse-order Booth compressor for Inference-002](https://github.com/rtl-ai/silicon-arena/pull/35)
 
+### ruby/rexml
+- 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
+- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
+
 ### thestk/rtaudio
 - 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
 - 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
@@ -227,9 +231,6 @@ Generated 2026-12-19 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
-
-### ruby/rexml
-- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
 
 ### sdd-org/kiddo
 - 2026-12-10 [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640)

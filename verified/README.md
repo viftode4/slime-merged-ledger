@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**75 pull requests in 29 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**76 pull requests in 29 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 105 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 106 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-19 | [ruby/rexml #409](https://github.com/ruby/rexml/pull/409) | naitoh | [1f35a23e](https://github.com/ruby/rexml/commit/1f35a23e9daebf2bcd36214c8ad288e0f0d33e46) |
 | 2026-12-18 | [norwoodj/helm-docs #394](https://github.com/norwoodj/helm-docs/pull/394) | spencercjh | [d41d1807](https://github.com/norwoodj/helm-docs/commit/d41d18072847c7b6f3479f85f5144a3b8a193494) |
 | 2026-12-18 | [norwoodj/helm-docs #395](https://github.com/norwoodj/helm-docs/pull/395) | spencercjh | [b0a3c26c](https://github.com/norwoodj/helm-docs/commit/b0a3c26c01b1f720ccf9828209978945e3fa800c) |
 | 2026-12-18 | [facebookresearch/atlas-lean #25443](https://github.com/facebookresearch/atlas-lean/pull/25443) | CharlesArnal | [84ad9198](https://github.com/facebookresearch/atlas-lean/commit/84ad91985f612546477b490cad9a62eb2e320103) |
