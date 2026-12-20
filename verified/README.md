@@ -1,13 +1,17 @@
 # SLIME merge receipts
 
-**85 pull requests in 35 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**89 pull requests in 38 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 115 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 119 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-20 | [winstonajr/mestrion #90](https://github.com/winstonajr/mestrion/pull/90) | winstonajr | [20c593eb](https://github.com/winstonajr/mestrion/commit/20c593eb9f9b47c9a58f152864da612c0c5472d5) |
+| 2026-12-20 | [Sagargupta16/awesome-mcp-servers #1423](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) | github-actions[bot] | [4c433fe9](https://github.com/Sagargupta16/awesome-mcp-servers/commit/4c433fe964b6984ef2c570171aa7bcf3fd460362) |
+| 2026-12-20 | [ruby/rexml #408](https://github.com/ruby/rexml/pull/408) | naitoh | [e75f4481](https://github.com/ruby/rexml/commit/e75f448143e4f2282d8ff97853bc8872e44ee3ec) |
+| 2026-12-20 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide #628](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) | ShisatoYano | [1cd4a648](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/commit/1cd4a64823a65869c567a36fde594211833017d3) |
 | 2026-12-20 | [sx4im/skillcheck #164](https://github.com/sx4im/skillcheck/pull/164) | sx4im | [ecf54582](https://github.com/sx4im/skillcheck/commit/ecf54582d9d9b847b20a773c1319c46a3f00299f) |
 | 2026-12-20 | [ZaxbyHub/ragappv3 #1456](https://github.com/ZaxbyHub/ragappv3/pull/1456) | zaxbysauce | [f5e85cb3](https://github.com/ZaxbyHub/ragappv3/commit/f5e85cb36dd48a16f8d2bc69251bead5abb953c9) |
 | 2026-12-20 | [ZaxbyHub/ragappv3 #1455](https://github.com/ZaxbyHub/ragappv3/pull/1455) | zaxbysauce | [653730b2](https://github.com/ZaxbyHub/ragappv3/commit/653730b27a4485e4bddc00821a093fc8c13862e9) |

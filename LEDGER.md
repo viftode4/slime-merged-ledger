@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**115 merged pull requests in 50 other people's public projects.**
+**119 merged pull requests in 53 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -15,6 +15,7 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
+| [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 2 | [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
@@ -24,7 +25,6 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
-| [ruby/rexml](https://github.com/ruby/rexml) | 2 | [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409) |
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 2 | [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137) |
@@ -49,11 +49,14 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
+| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
+| [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
+| [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
 | [zeromq/czmq](https://github.com/zeromq/czmq) | 1 | [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339) |
 | [zherczeg/sljit](https://github.com/zherczeg/sljit) | 1 | [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387) |
 
@@ -135,6 +138,11 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
 - 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
 
+### ruby/rexml
+- 2026-12-20 [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408)
+- 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
+- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
+
 ### wader/fq
 - 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
 - 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
@@ -171,10 +179,6 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### rtl-ai/silicon-arena
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
 - 2026-12-12 [Submit reverse-order Booth compressor for Inference-002](https://github.com/rtl-ai/silicon-arena/pull/35)
-
-### ruby/rexml
-- 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
-- 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
 
 ### sx4im/skillcheck
 - 2026-12-20 [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164)
@@ -253,8 +257,14 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
 
+### Sagargupta16/awesome-mcp-servers
+- 2026-12-20 [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423)
+
 ### sdd-org/kiddo
 - 2026-12-10 [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640)
+
+### ShisatoYano/AutonomousVehicleControlBeginnersGuide
+- 2026-12-20 [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628)
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
@@ -267,6 +277,9 @@ Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### vload/claude-usage-widget
 - 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)
+
+### winstonajr/mestrion
+- 2026-12-20 [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90)
 
 ### zeromq/czmq
 - 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)
