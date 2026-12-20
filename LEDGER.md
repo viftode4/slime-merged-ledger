@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-20 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**112 merged pull requests in 49 other people's public projects.**
+**115 merged pull requests in 50 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -25,9 +25,11 @@ Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 2 | [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409) |
+| [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 2 | [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
+| [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 2 | [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
@@ -49,7 +51,6 @@ Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
-| [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 1 | [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
@@ -175,6 +176,10 @@ Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
 - 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
 
+### sx4im/skillcheck
+- 2026-12-20 [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164)
+- 2026-12-19 [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153)
+
 ### thestk/rtaudio
 - 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
 - 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
@@ -186,6 +191,10 @@ Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### vlang/v
 - 2026-12-13 [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218)
 - 2026-12-13 [net: take TcpConn by reference in read, read_ptr and wait_for_read](https://github.com/vlang/v/pull/33217)
+
+### ZaxbyHub/ragappv3
+- 2026-12-20 [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456)
+- 2026-12-20 [fix(regex): remove superlinear scans from five sites (partial #1313)](https://github.com/ZaxbyHub/ragappv3/pull/1455)
 
 ### acassen/keepalived
 - 2026-12-15 [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784)
@@ -249,9 +258,6 @@ Generated 2026-12-20 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
-
-### sx4im/skillcheck
-- 2026-12-19 [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153)
 
 ### symfony/symfony
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)

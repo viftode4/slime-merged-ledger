@@ -1,13 +1,16 @@
 # SLIME merge receipts
 
-**82 pull requests in 34 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**85 pull requests in 35 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 112 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 115 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-20 | [sx4im/skillcheck #164](https://github.com/sx4im/skillcheck/pull/164) | sx4im | [ecf54582](https://github.com/sx4im/skillcheck/commit/ecf54582d9d9b847b20a773c1319c46a3f00299f) |
+| 2026-12-20 | [ZaxbyHub/ragappv3 #1456](https://github.com/ZaxbyHub/ragappv3/pull/1456) | zaxbysauce | [f5e85cb3](https://github.com/ZaxbyHub/ragappv3/commit/f5e85cb36dd48a16f8d2bc69251bead5abb953c9) |
+| 2026-12-20 | [ZaxbyHub/ragappv3 #1455](https://github.com/ZaxbyHub/ragappv3/pull/1455) | zaxbysauce | [653730b2](https://github.com/ZaxbyHub/ragappv3/commit/653730b27a4485e4bddc00821a093fc8c13862e9) |
 | 2026-12-19 | [VefkHQ/vefkit #137](https://github.com/VefkHQ/vefkit/pull/137) | bycorekci | [352bc39d](https://github.com/VefkHQ/vefkit/commit/352bc39d7057d4b8523f64c3c755fd9a0c9cc5a7) |
 | 2026-12-19 | [VefkHQ/vefkit #135](https://github.com/VefkHQ/vefkit/pull/135) | bycorekci | [b880c573](https://github.com/VefkHQ/vefkit/commit/b880c573f1e866a91a7f022707b06bb0387153bc) |
 | 2026-12-19 | [sx4im/skillcheck #153](https://github.com/sx4im/skillcheck/pull/153) | sx4im | [f0a2ccab](https://github.com/sx4im/skillcheck/commit/f0a2ccab77996bc368041fe41808b8883ea65e3a) |
