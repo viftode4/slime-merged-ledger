@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 
 
 PR_URL = re.compile(r"https://github\.com/([\w.-]+/[\w.-]+)/pull/([1-9][0-9]*)\b")
@@ -16,9 +17,22 @@ FIELDS = ("pull_request", "author", "opened_at", "merged_at", "merged_by",
           "merge_sha", "slime_marker")
 
 
+def gh_api_json(path, attempts=5):
+    """GitHub API read with retries for transient network failures (TLS timeouts, 5xx)."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return json.loads(subprocess.check_output(["gh", "api", path], stderr=subprocess.PIPE))
+        except subprocess.CalledProcessError as error:
+            if attempt == attempts:
+                raise
+            print(f"retry {attempt}/{attempts - 1} for {path}: {error.stderr.decode(errors='replace').strip()[-200:]}",
+                  file=sys.stderr)
+            time.sleep(2 ** attempt)
+
+
 def inspect_pull(repo, number, expected_author):
     url = f"https://github.com/{repo}/pull/{number}"
-    pull = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/pulls/{number}"]))
+    pull = gh_api_json(f"repos/{repo}/pulls/{number}")
     author = pull["user"]["login"]
     if pull["base"]["repo"]["private"] or author.casefold() != expected_author.casefold():
         raise ValueError(f"Expected a public pull request authored by {expected_author}: {url}")
