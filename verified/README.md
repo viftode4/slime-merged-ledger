@@ -1,13 +1,25 @@
 # SLIME merge receipts
 
-**89 pull requests in 38 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**101 pull requests in 43 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 119 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 132 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-22 | [axiomatic-systems/Bento4 #1140](https://github.com/axiomatic-systems/Bento4/pull/1140) | barbibulle | [ebe3afb7](https://github.com/axiomatic-systems/Bento4/commit/ebe3afb759a9036a2d5fc1c2458d19a74d0e6eb2) |
+| 2026-12-22 | [facebookresearch/atlas-lean #26185](https://github.com/facebookresearch/atlas-lean/pull/26185) | VivienCabannes | [13efba82](https://github.com/facebookresearch/atlas-lean/commit/13efba8260e3847af160c93dd245652c0a6c21d0) |
+| 2026-12-22 | [facebookresearch/atlas-lean #23236](https://github.com/facebookresearch/atlas-lean/pull/23236) | VivienCabannes | [1e959056](https://github.com/facebookresearch/atlas-lean/commit/1e9590567f7b96c6b7af9ce2801b0e65cab4a1ae) |
+| 2026-12-22 | [facebookresearch/atlas-lean #25458](https://github.com/facebookresearch/atlas-lean/pull/25458) | VivienCabannes | [a946bf1f](https://github.com/facebookresearch/atlas-lean/commit/a946bf1f25e06b0e8779eee6b3aeafd8be74bf55) |
+| 2026-12-21 | [thestk/rtaudio #500](https://github.com/thestk/rtaudio/pull/500) | garyscavone | [d43b60e5](https://github.com/thestk/rtaudio/commit/d43b60e5eb61a518294a2453b19c8f55629c108a) |
+| 2026-12-21 | [Podiom/Podiom #576](https://github.com/Podiom/Podiom/pull/576) | mar-schmidt | [721d665f](https://github.com/Podiom/Podiom/commit/721d665f6ba79c219690310b796d3d6bbab57de5) |
+| 2026-12-21 | [dgunning/edgartools #2171](https://github.com/dgunning/edgartools/pull/2171) | dgunning | [35d5e122](https://github.com/dgunning/edgartools/commit/35d5e1227372626fbfe6c947fa08890aa54142bc) |
+| 2026-12-20 | [mcpHQ/awesome-mcp-servers #1846](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) | blinkmcp | [ecb45f25](https://github.com/mcpHQ/awesome-mcp-servers/commit/ecb45f259e772a3e84fd7ddc5ba4605f3b60b865) |
+| 2026-12-20 | [ShashankS1011/Annapurna #185](https://github.com/ShashankS1011/Annapurna/pull/185) | ShashankS1011 | [5a7b7c03](https://github.com/ShashankS1011/Annapurna/commit/5a7b7c030d4ed0b4549551cd646e79eeb31db9cb) |
+| 2026-12-20 | [ZaxbyHub/ragappv3 #1460](https://github.com/ZaxbyHub/ragappv3/pull/1460) | zaxbysauce | [6eba33f8](https://github.com/ZaxbyHub/ragappv3/commit/6eba33f8904f9d28cb592caf3a0b14cfbfbd31fc) |
+| 2026-12-20 | [VefkHQ/vefkit #162](https://github.com/VefkHQ/vefkit/pull/162) | bycorekci | [341250d3](https://github.com/VefkHQ/vefkit/commit/341250d3882f3811e6f47b4e217d1186aac0ec6d) |
+| 2026-12-20 | [VefkHQ/vefkit #161](https://github.com/VefkHQ/vefkit/pull/161) | bycorekci | [3cfb3f7b](https://github.com/VefkHQ/vefkit/commit/3cfb3f7b07c62f3663e9836702dfdc6f5f8179e5) |
 | 2026-12-20 | [winstonajr/mestrion #90](https://github.com/winstonajr/mestrion/pull/90) | winstonajr | [20c593eb](https://github.com/winstonajr/mestrion/commit/20c593eb9f9b47c9a58f152864da612c0c5472d5) |
 | 2026-12-20 | [Sagargupta16/awesome-mcp-servers #1423](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) | github-actions[bot] | [4c433fe9](https://github.com/Sagargupta16/awesome-mcp-servers/commit/4c433fe964b6984ef2c570171aa7bcf3fd460362) |
 | 2026-12-20 | [ruby/rexml #408](https://github.com/ruby/rexml/pull/408) | naitoh | [e75f4481](https://github.com/ruby/rexml/commit/e75f448143e4f2282d8ff97853bc8872e44ee3ec) |

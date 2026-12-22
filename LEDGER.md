@@ -1,12 +1,12 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**119 merged pull requests in 53 other people's public projects.**
+**132 merged pull requests in 58 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
-| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 21 | [Multiplier conjecture for abelian difference sets: prove it false (Kölsch's (765](https://github.com/facebookresearch/atlas-lean/pull/25443) |
+| [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
@@ -14,10 +14,13 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
+| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 4 | [archive: scan the bytes that are actually committed](https://github.com/VefkHQ/vefkit/pull/162) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 3 | [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
+| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 2 | [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148) |
+| [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 3 | [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | 2 | [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394) |
@@ -26,12 +29,10 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
-| [thestk/rtaudio](https://github.com/thestk/rtaudio) | 2 | [CMake: define copy_runtime_deps on every platform so tests configure outside Win](https://github.com/thestk/rtaudio/pull/498) |
-| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 2 | [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
-| [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 2 | [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
+| [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
@@ -46,11 +47,15 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
+| [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
+| [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
+| [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
+| [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
@@ -63,6 +68,9 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ## Every pull request
 
 ### facebookresearch/atlas-lean
+- 2026-12-22 [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges)](https://github.com/facebookresearch/atlas-lean/pull/26185)
+- 2026-12-22 [Erdős Problem 211: prove Beck’s connecting-lines bound](https://github.com/facebookresearch/atlas-lean/pull/23236)
+- 2026-12-22 [Weighted union-set conjecture: prove it false (Wang, arXiv:2609.25101)](https://github.com/facebookresearch/atlas-lean/pull/25458)
 - 2026-12-18 [Multiplier conjecture for abelian difference sets: prove it false (Kölsch's (765, 192, 48) set)](https://github.com/facebookresearch/atlas-lean/pull/25443)
 - 2026-12-07 [Erdős Problem 38: prove conjecture_holds from the Del Vecchio/Aristotle formalization](https://github.com/facebookresearch/atlas-lean/pull/23872)
 - 2026-12-07 [Prove Rubel's question on entire functions permuting the integers false (Linden's function, Hayman–Lingham 2.4](https://github.com/facebookresearch/atlas-lean/pull/25023)
@@ -133,6 +141,17 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
 - 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
 
+### VefkHQ/vefkit
+- 2026-12-20 [archive: scan the bytes that are actually committed](https://github.com/VefkHQ/vefkit/pull/162)
+- 2026-12-20 [scan: read .env, key files and transcripts by default](https://github.com/VefkHQ/vefkit/pull/161)
+- 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
+- 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
+
+### dgunning/edgartools
+- 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
+- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
+- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
@@ -143,14 +162,20 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
 - 2026-12-07 [XPath parser: raise ParseException for unbalanced brackets and parentheses](https://github.com/ruby/rexml/pull/406)
 
+### thestk/rtaudio
+- 2026-12-21 [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500)
+- 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
+- 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
+
 ### wader/fq
 - 2026-12-07 [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454)
 - 2026-12-07 [matroska/ebml: fix nil dereference in FindParentID](https://github.com/wader/fq/pull/1453)
 - 2026-12-06 [isobmff: fail on unknown elst version instead of looping forever](https://github.com/wader/fq/pull/1452)
 
-### dgunning/edgartools
-- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
-- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+### ZaxbyHub/ragappv3
+- 2026-12-20 [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460)
+- 2026-12-20 [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456)
+- 2026-12-20 [fix(regex): remove superlinear scans from five sites (partial #1313)](https://github.com/ZaxbyHub/ragappv3/pull/1455)
 
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
@@ -184,27 +209,18 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-20 [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164)
 - 2026-12-19 [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153)
 
-### thestk/rtaudio
-- 2026-12-02 [CMake: define copy_runtime_deps on every platform so tests configure outside Windows](https://github.com/thestk/rtaudio/pull/498)
-- 2026-12-02 [JACK: synchronise stopStream() with the process callback (part of #493)](https://github.com/thestk/rtaudio/pull/497)
-
-### VefkHQ/vefkit
-- 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
-- 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
-
 ### vlang/v
 - 2026-12-13 [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218)
 - 2026-12-13 [net: take TcpConn by reference in read, read_ptr and wait_for_read](https://github.com/vlang/v/pull/33217)
-
-### ZaxbyHub/ragappv3
-- 2026-12-20 [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456)
-- 2026-12-20 [fix(regex): remove superlinear scans from five sites (partial #1313)](https://github.com/ZaxbyHub/ragappv3/pull/1455)
 
 ### acassen/keepalived
 - 2026-12-15 [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784)
 
 ### AOMediaCodec/avm
 - 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)
+
+### axiomatic-systems/Bento4
+- 2026-12-22 [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140)
 
 ### camelot-dev/excalibur
 - 2026-12-19 [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248)
@@ -248,11 +264,20 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
 
+### mcpHQ/awesome-mcp-servers
+- 2026-12-20 [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846)
+
+### mertkayacs/jevalt
+- 2026-12-20 [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46)
+
 ### nirholas/UCAI
 - 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)
 
 ### nlordell/ethnum-rs
 - 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
+
+### Podiom/Podiom
+- 2026-12-21 [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576)
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
@@ -262,6 +287,9 @@ Generated 2026-12-20 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### sdd-org/kiddo
 - 2026-12-10 [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640)
+
+### ShashankS1011/Annapurna
+- 2026-12-20 [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185)
 
 ### ShisatoYano/AutonomousVehicleControlBeginnersGuide
 - 2026-12-20 [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628)
