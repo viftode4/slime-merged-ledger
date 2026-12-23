@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-23 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-23 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**145 merged pull requests in 61 other people's public projects.**
+**146 merged pull requests in 62 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -41,6 +41,7 @@ Generated 2026-12-23 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
+| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [jemalloc/jemalloc](https://github.com/jemalloc/jemalloc) | 1 | [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105) |
@@ -258,6 +259,9 @@ Generated 2026-12-23 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
+
+### google-deepmind/formal-conjectures
+- 2026-12-23 [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex counterexample)](https://github.com/google-deepmind/formal-conjectures/pull/9452)
 
 ### goravel/fiber
 - 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)

@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**114 pull requests in 46 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**115 pull requests in 47 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 145 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 146 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-23 | [google-deepmind/formal-conjectures #9452](https://github.com/google-deepmind/formal-conjectures/pull/9452) | mo271 | [774e9d59](https://github.com/google-deepmind/formal-conjectures/commit/774e9d59b9a059222776b9af942a064042b3865c) |
 | 2026-12-23 | [obgm/libcoap #2368](https://github.com/obgm/libcoap/pull/2368) | mrdeep1 | [20832c70](https://github.com/obgm/libcoap/commit/20832c708386ec59328371ca6e0d24e631cb1a4f) |
 | 2026-12-23 | [obgm/libcoap #2357](https://github.com/obgm/libcoap/pull/2357) | mrdeep1 | [6f0f7b19](https://github.com/obgm/libcoap/commit/6f0f7b19ecfdb95e160af01c458a323d9b4132d9) |
 | 2026-12-23 | [PCRE2Project/pcre2 #1201](https://github.com/PCRE2Project/pcre2/pull/1201) | zherczeg | [c04905fe](https://github.com/PCRE2Project/pcre2/commit/c04905fee71ad870bcb300f4408c586e2826bc88) |
