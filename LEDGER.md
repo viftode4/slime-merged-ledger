@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-23 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-23 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**142 merged pull requests in 60 other people's public projects.**
+**143 merged pull requests in 61 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -52,6 +52,7 @@ Generated 2026-12-23 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
+| [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
 | [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
@@ -288,6 +289,9 @@ Generated 2026-12-23 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### nlordell/ethnum-rs
 - 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
+
+### PCRE2Project/pcre2
+- 2026-12-23 [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201)
 
 ### Podiom/Podiom
 - 2026-12-21 [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576)

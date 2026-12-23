@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**111 pull requests in 45 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**112 pull requests in 46 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 142 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 143 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-23 | [PCRE2Project/pcre2 #1201](https://github.com/PCRE2Project/pcre2/pull/1201) | zherczeg | [c04905fe](https://github.com/PCRE2Project/pcre2/commit/c04905fee71ad870bcb300f4408c586e2826bc88) |
 | 2026-12-23 | [dgunning/edgartools #2170](https://github.com/dgunning/edgartools/pull/2170) | dgunning | [49dbe3c2](https://github.com/dgunning/edgartools/commit/49dbe3c2cfcd860f85ed8cdee02d75679056afd1) |
 | 2026-12-23 | [dgunning/edgartools #2172](https://github.com/dgunning/edgartools/pull/2172) | dgunning | [806c7d46](https://github.com/dgunning/edgartools/commit/806c7d46bb7416e9e280c12b128038eed7e2d4a4) |
 | 2026-12-22 | [erdellll/preflight #216](https://github.com/erdellll/preflight/pull/216) | erdellll | [5c9bd54d](https://github.com/erdellll/preflight/commit/5c9bd54daecc60f0b10b489ce80c475689b38c7a) |
