@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**112 pull requests in 46 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**114 pull requests in 46 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 143 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 145 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-23 | [obgm/libcoap #2368](https://github.com/obgm/libcoap/pull/2368) | mrdeep1 | [20832c70](https://github.com/obgm/libcoap/commit/20832c708386ec59328371ca6e0d24e631cb1a4f) |
+| 2026-12-23 | [obgm/libcoap #2357](https://github.com/obgm/libcoap/pull/2357) | mrdeep1 | [6f0f7b19](https://github.com/obgm/libcoap/commit/6f0f7b19ecfdb95e160af01c458a323d9b4132d9) |
 | 2026-12-23 | [PCRE2Project/pcre2 #1201](https://github.com/PCRE2Project/pcre2/pull/1201) | zherczeg | [c04905fe](https://github.com/PCRE2Project/pcre2/commit/c04905fee71ad870bcb300f4408c586e2826bc88) |
 | 2026-12-23 | [dgunning/edgartools #2170](https://github.com/dgunning/edgartools/pull/2170) | dgunning | [49dbe3c2](https://github.com/dgunning/edgartools/commit/49dbe3c2cfcd860f85ed8cdee02d75679056afd1) |
 | 2026-12-23 | [dgunning/edgartools #2172](https://github.com/dgunning/edgartools/pull/2172) | dgunning | [806c7d46](https://github.com/dgunning/edgartools/commit/806c7d46bb7416e9e280c12b128038eed7e2d4a4) |
