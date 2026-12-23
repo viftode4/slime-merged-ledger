@@ -1,21 +1,21 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-23 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**132 merged pull requests in 58 other people's public projects.**
+**142 merged pull requests in 60 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
+| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 10 | [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 5 | [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 4 | [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 4 | [Resources: Fix use-after-free when deleted while a handler runs (#2299)](https://github.com/obgm/libcoap/pull/2301) |
-| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 4 | [archive: scan the bytes that are actually committed](https://github.com/VefkHQ/vefkit/pull/162) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 3 | [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
@@ -39,6 +39,7 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [curl/trurl](https://github.com/curl/trurl) | 1 | [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
+| [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
@@ -58,6 +59,7 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
+| [study8677/repobrain](https://github.com/study8677/repobrain) | 1 | [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
@@ -93,6 +95,18 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 280: prove uncoveredCountNotLittleO_refuted](https://github.com/facebookresearch/atlas-lean/pull/24635)
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
+### VefkHQ/vefkit
+- 2026-12-22 [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206)
+- 2026-12-22 [Add a pre-commit hook that blocks secrets in staged files](https://github.com/VefkHQ/vefkit/pull/202)
+- 2026-12-22 [archive: keep other machines' index entries (index.extraFolders)](https://github.com/VefkHQ/vefkit/pull/200)
+- 2026-12-22 [archive: lock the repo so concurrent runs fail clearly (#109)](https://github.com/VefkHQ/vefkit/pull/163)
+- 2026-12-22 [Add the vefkit-archive skill and plugin manifest](https://github.com/VefkHQ/vefkit/pull/198)
+- 2026-12-22 [archive: --push names the fix when there is no remote or upstream (#102)](https://github.com/VefkHQ/vefkit/pull/164)
+- 2026-12-20 [archive: scan the bytes that are actually committed](https://github.com/VefkHQ/vefkit/pull/162)
+- 2026-12-20 [scan: read .env, key files and transcripts by default](https://github.com/VefkHQ/vefkit/pull/161)
+- 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
+- 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
+
 ### radareorg/radare2
 - 2026-12-13 [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728)
 - 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
@@ -109,6 +123,13 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
 - 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
 - 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
+
+### dgunning/edgartools
+- 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
+- 2026-12-23 [Add opt-in latest_filed_per_period() for one value per period](https://github.com/dgunning/edgartools/pull/2172)
+- 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
+- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
+- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
 
 ### m4b/goblin
 - 2026-12-14 [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561)
@@ -140,17 +161,6 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [coap_threadsafe: suppress TSan for the intentional unlocked lock reads](https://github.com/obgm/libcoap/pull/2300)
 - 2026-12-07 [coap-server: do not use coap_make_str_const() in the request handler](https://github.com/obgm/libcoap/pull/2298)
 - 2026-12-01 [coap_io_do_epoll_lkd(): hold the sessions in events[] while a call-back may release the lock](https://github.com/obgm/libcoap/pull/2272)
-
-### VefkHQ/vefkit
-- 2026-12-20 [archive: scan the bytes that are actually committed](https://github.com/VefkHQ/vefkit/pull/162)
-- 2026-12-20 [scan: read .env, key files and transcripts by default](https://github.com/VefkHQ/vefkit/pull/161)
-- 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
-- 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
-
-### dgunning/edgartools
-- 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
-- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
-- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
@@ -240,6 +250,9 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 ### eBay/NuRaft
 - 2026-12-18 [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685)
 
+### erdellll/preflight
+- 2026-12-22 [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216)
+
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
 
@@ -296,6 +309,9 @@ Generated 2026-12-22 18:27 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
+
+### study8677/repobrain
+- 2026-12-22 [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387)
 
 ### symfony/symfony
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)

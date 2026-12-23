@@ -1,13 +1,23 @@
 # SLIME merge receipts
 
-**101 pull requests in 43 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**111 pull requests in 45 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 132 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 142 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-23 | [dgunning/edgartools #2170](https://github.com/dgunning/edgartools/pull/2170) | dgunning | [49dbe3c2](https://github.com/dgunning/edgartools/commit/49dbe3c2cfcd860f85ed8cdee02d75679056afd1) |
+| 2026-12-23 | [dgunning/edgartools #2172](https://github.com/dgunning/edgartools/pull/2172) | dgunning | [806c7d46](https://github.com/dgunning/edgartools/commit/806c7d46bb7416e9e280c12b128038eed7e2d4a4) |
+| 2026-12-22 | [erdellll/preflight #216](https://github.com/erdellll/preflight/pull/216) | erdellll | [5c9bd54d](https://github.com/erdellll/preflight/commit/5c9bd54daecc60f0b10b489ce80c475689b38c7a) |
+| 2026-12-22 | [VefkHQ/vefkit #206](https://github.com/VefkHQ/vefkit/pull/206) | bycorekci | [1632f8ee](https://github.com/VefkHQ/vefkit/commit/1632f8eedd9917b85731edbdd432e816367365c5) |
+| 2026-12-22 | [study8677/repobrain #387](https://github.com/study8677/repobrain/pull/387) | study8677 | [33efab33](https://github.com/study8677/repobrain/commit/33efab339376928777eb29ccbb376cafb6024ab4) |
+| 2026-12-22 | [VefkHQ/vefkit #202](https://github.com/VefkHQ/vefkit/pull/202) | bycorekci | [c54dbf29](https://github.com/VefkHQ/vefkit/commit/c54dbf2917b6115749b3b2fd135c1241e93beef7) |
+| 2026-12-22 | [VefkHQ/vefkit #200](https://github.com/VefkHQ/vefkit/pull/200) | bycorekci | [8f5b60d8](https://github.com/VefkHQ/vefkit/commit/8f5b60d805c74fab157cfa0a079b3dc50f080103) |
+| 2026-12-22 | [VefkHQ/vefkit #163](https://github.com/VefkHQ/vefkit/pull/163) | bycorekci | [dd74b4bd](https://github.com/VefkHQ/vefkit/commit/dd74b4bd6394a99898fc059f8304d7d95d741e56) |
+| 2026-12-22 | [VefkHQ/vefkit #198](https://github.com/VefkHQ/vefkit/pull/198) | bycorekci | [29b3f55b](https://github.com/VefkHQ/vefkit/commit/29b3f55bc074b6fe48597b28bdcec5593b13fd1a) |
+| 2026-12-22 | [VefkHQ/vefkit #164](https://github.com/VefkHQ/vefkit/pull/164) | bycorekci | [fce2a382](https://github.com/VefkHQ/vefkit/commit/fce2a3826c414f0c965e5c611a814233997a6e36) |
 | 2026-12-22 | [axiomatic-systems/Bento4 #1140](https://github.com/axiomatic-systems/Bento4/pull/1140) | barbibulle | [ebe3afb7](https://github.com/axiomatic-systems/Bento4/commit/ebe3afb759a9036a2d5fc1c2458d19a74d0e6eb2) |
 | 2026-12-22 | [facebookresearch/atlas-lean #26185](https://github.com/facebookresearch/atlas-lean/pull/26185) | VivienCabannes | [13efba82](https://github.com/facebookresearch/atlas-lean/commit/13efba8260e3847af160c93dd245652c0a6c21d0) |
 | 2026-12-22 | [facebookresearch/atlas-lean #23236](https://github.com/facebookresearch/atlas-lean/pull/23236) | VivienCabannes | [1e959056](https://github.com/facebookresearch/atlas-lean/commit/1e9590567f7b96c6b7af9ce2801b0e65cab4a1ae) |
