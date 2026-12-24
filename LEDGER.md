@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-24 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**148 merged pull requests in 64 other people's public projects.**
+**149 merged pull requests in 65 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -47,6 +47,7 @@ Generated 2026-12-24 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [jemalloc/jemalloc](https://github.com/jemalloc/jemalloc) | 1 | [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105) |
 | [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) | 1 | [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016) |
+| [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
@@ -279,6 +280,9 @@ Generated 2026-12-24 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### joshuar/go-hass-agent
 - 2026-12-11 [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016)
+
+### karma012382/finite-field-tensor-decompositions-v1
+- 2026-12-24 [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1)
 
 ### laluka/bypass-url-parser
 - 2026-12-11 [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81)
