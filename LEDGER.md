@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**149 merged pull requests in 65 other people's public projects.**
+**151 merged pull requests in 67 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -33,6 +33,7 @@ Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
+| [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
@@ -46,6 +47,7 @@ Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [jemalloc/jemalloc](https://github.com/jemalloc/jemalloc) | 1 | [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105) |
+| [jkaberg/pyBYD](https://github.com/jkaberg/pyBYD) | 1 | [Send commandPwd with battery heat when a PIN is set (#130)](https://github.com/jkaberg/pyBYD/pull/131) |
 | [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) | 1 | [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016) |
 | [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
@@ -239,6 +241,9 @@ Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### ArtyMcLabin/Gmail-MCP-Server
 - 2026-12-24 [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67)
 
+### autonomous-ai/openharness
+- 2026-12-24 [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019)
+
 ### axiomatic-systems/Bento4
 - 2026-12-22 [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140)
 
@@ -277,6 +282,9 @@ Generated 2026-12-24 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### jemalloc/jemalloc
 - 2026-12-17 [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105)
+
+### jkaberg/pyBYD
+- 2026-12-24 [Send commandPwd with battery heat when a PIN is set (#130)](https://github.com/jkaberg/pyBYD/pull/131)
 
 ### joshuar/go-hass-agent
 - 2026-12-11 [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016)

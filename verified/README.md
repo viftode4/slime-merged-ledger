@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**118 pull requests in 50 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**120 pull requests in 52 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 149 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 151 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-24 | [jkaberg/pyBYD #131](https://github.com/jkaberg/pyBYD/pull/131) | jkaberg | [74207b87](https://github.com/jkaberg/pyBYD/commit/74207b8746388968087a3a299e0fca9493e3f8d9) |
+| 2026-12-24 | [autonomous-ai/openharness #6019](https://github.com/autonomous-ai/openharness/pull/6019) | 0xdiego25 | [f027fce9](https://github.com/autonomous-ai/openharness/commit/f027fce9c76eaa8ba12fb9da1f5e9f1f83cd07f8) |
 | 2026-12-24 | [karma012382/finite-field-tensor-decompositions-v1 #1](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) | karma012382 | [0708c5a8](https://github.com/karma012382/finite-field-tensor-decompositions-v1/commit/0708c5a81b31a0f45653603e3ec62df93aabd1cd) |
 | 2026-12-24 | [ArtyMcLabin/Gmail-MCP-Server #67](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) | ArtyMcLabin | [aa5f2fe2](https://github.com/ArtyMcLabin/Gmail-MCP-Server/commit/aa5f2fe2e622b02576f38dc9f6370f7fb6a1dc2d) |
 | 2026-12-23 | [uber/h3 #1345](https://github.com/uber/h3/pull/1345) | justinhwang | [41ee4ef6](https://github.com/uber/h3/commit/41ee4ef6497b65bc670002cfd3b2fafdf3427a16) |
