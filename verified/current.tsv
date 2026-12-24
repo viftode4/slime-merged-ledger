@@ -1,5 +1,6 @@
 pull_request	author	opened_at	merged_at	merged_by	merge_sha	slime_marker
 https://github.com/AOMediaCodec/avm/pull/5825	viftode4	2026-12-02T21:34:22Z	2026-12-09T17:54:51Z	urvangjoshi	f05bf8c5ce1f583850dca617e38339d3d9c1c6b0	yes
+https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67	viftode4	2026-12-14T18:22:07Z	2026-12-24T00:13:56Z	ArtyMcLabin	aa5f2fe2e622b02576f38dc9f6370f7fb6a1dc2d	yes
 https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518	viftode4	2025-06-26T21:12:20Z	2025-07-03T19:48:16Z	CSE3000-research-project	2210ae9835ab176bcbc9c76b39b7ba0f3c84f413	no
 https://github.com/FeeeeelixWong/intent-proof/pull/10	viftode4	2026-07-29T06:49:30Z	2026-07-29T09:30:06Z	FeeeeelixWong	4ef93f74067e511215d20223a1c24c5329618291	no
 https://github.com/FreeRDP/FreeRDP/pull/14488	viftode4	2026-12-05T12:15:52Z	2026-12-06T05:03:47Z	akallabeth	ec99a33501d9d7079bdf8d09bd86f6f3c790038e	no
@@ -136,6 +137,7 @@ https://github.com/teimurjan/blazediff/pull/133	viftode4	2026-12-02T23:02:30Z	20
 https://github.com/thestk/rtaudio/pull/497	viftode4	2026-11-28T00:09:12Z	2026-12-02T17:30:41Z	garyscavone	e4e79c70302225b0e51642fe223077074b1c75c1	no
 https://github.com/thestk/rtaudio/pull/498	viftode4	2026-11-28T14:31:15Z	2026-12-02T17:32:26Z	garyscavone	8dff74cc3f4056f1c147aec85fc95272a1792486	no
 https://github.com/thestk/rtaudio/pull/500	viftode4	2026-12-18T06:49:29Z	2026-12-21T14:53:06Z	garyscavone	d43b60e5eb61a518294a2453b19c8f55629c108a	yes
+https://github.com/uber/h3/pull/1345	viftode4	2026-12-13T22:30:48Z	2026-12-23T20:06:24Z	justinhwang	41ee4ef6497b65bc670002cfd3b2fafdf3427a16	yes
 https://github.com/vlang/v/pull/33217	viftode4	2026-12-02T22:09:08Z	2026-12-13T22:02:02Z	medvednikov	5cdb0ca64594824d11b6143801a5915018d08580	yes
 https://github.com/vlang/v/pull/33218	viftode4	2026-12-02T22:09:13Z	2026-12-13T22:03:42Z	medvednikov	f56377890ac83a8284283b3c65c5a48e7e7d890f	yes
 https://github.com/vload/claude-usage-widget/pull/1	viftode4	2026-02-17T23:31:39Z	2026-02-17T23:33:19Z	vload	016f3fcd587c1a6f6347428914643d1c5bbd9966	no
