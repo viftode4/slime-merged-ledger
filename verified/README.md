@@ -1,13 +1,18 @@
 # SLIME merge receipts
 
-**120 pull requests in 52 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**125 pull requests in 55 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 151 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 156 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-24 | [lucid-softworks/lumen #809](https://github.com/lucid-softworks/lumen/pull/809) | ImLunaHey | [7cdea98e](https://github.com/lucid-softworks/lumen/commit/7cdea98ea69b5dc4740c266a79aa33f48b695a6e) |
+| 2026-12-24 | [acl-dev/acl #386](https://github.com/acl-dev/acl/pull/386) | zhengshuxin | [c4ef1701](https://github.com/acl-dev/acl/commit/c4ef17014e66250c4c248ff94164e5e72b4b8c96) |
+| 2026-12-24 | [Sarfarosh-0/vanilla-js-projects-hub #52](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) | Sarfarosh-0 | [9ef57443](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/commit/9ef5744378754afd17513adbcb45ecbd92aee0f1) |
+| 2026-12-24 | [VefkHQ/vefkit #214](https://github.com/VefkHQ/vefkit/pull/214) | bycorekci | [8621b5cb](https://github.com/VefkHQ/vefkit/commit/8621b5cbad923b9dcf22aede7cc425359779e6f2) |
+| 2026-12-24 | [DelegateMQ/DelegateMQ #52](https://github.com/DelegateMQ/DelegateMQ/pull/52) | endurodave | [932aea0a](https://github.com/DelegateMQ/DelegateMQ/commit/932aea0a23cc52967eaee92ccf94a228f3c72339) |
 | 2026-12-24 | [jkaberg/pyBYD #131](https://github.com/jkaberg/pyBYD/pull/131) | jkaberg | [74207b87](https://github.com/jkaberg/pyBYD/commit/74207b8746388968087a3a299e0fca9493e3f8d9) |
 | 2026-12-24 | [autonomous-ai/openharness #6019](https://github.com/autonomous-ai/openharness/pull/6019) | 0xdiego25 | [f027fce9](https://github.com/autonomous-ai/openharness/commit/f027fce9c76eaa8ba12fb9da1f5e9f1f83cd07f8) |
 | 2026-12-24 | [karma012382/finite-field-tensor-decompositions-v1 #1](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) | karma012382 | [0708c5a8](https://github.com/karma012382/finite-field-tensor-decompositions-v1/commit/0708c5a81b31a0f45653603e3ec62df93aabd1cd) |

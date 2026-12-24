@@ -1,19 +1,19 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-24 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**151 merged pull requests in 67 other people's public projects.**
+**156 merged pull requests in 70 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
-| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 10 | [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206) |
+| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 5 | [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of boun](https://github.com/acl-dev/acl/pull/386) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 5 | [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 4 | [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
@@ -40,6 +40,7 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [curl/trurl](https://github.com/curl/trurl) | 1 | [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464) |
+| [DelegateMQ/DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) | 1 | [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
@@ -52,6 +53,7 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
+| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 1 | [fix(node): round-trip file paths through pathToFileURL and fileURLToPath](https://github.com/lucid-softworks/lumen/pull/809) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
@@ -61,6 +63,7 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
+| [Sarfarosh-0/vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub) | 1 | [calculator: show a message when dividing by zero](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
@@ -103,6 +106,7 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
 ### VefkHQ/vefkit
+- 2026-12-24 [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214)
 - 2026-12-22 [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206)
 - 2026-12-22 [Add a pre-commit hook that blocks secrets in staged files](https://github.com/VefkHQ/vefkit/pull/202)
 - 2026-12-22 [archive: keep other machines' index entries (index.extraFolders)](https://github.com/VefkHQ/vefkit/pull/200)
@@ -139,6 +143,13 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
 - 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
 
+### acl-dev/acl
+- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
+
 ### dgunning/edgartools
 - 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
 - 2026-12-23 [Add opt-in latest_filed_per_period() for one value per period](https://github.com/dgunning/edgartools/pull/2172)
@@ -152,12 +163,6 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-14 [mach: error instead of panic on out-of-range bind segment/library index](https://github.com/m4b/goblin/pull/562)
 - 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
 - 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
-
-### acl-dev/acl
-- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
-- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
-- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
-- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### FreeRDP/FreeRDP
 - 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
@@ -262,6 +267,9 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### curl/trurl
 - 2026-12-16 [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464)
 
+### DelegateMQ/DelegateMQ
+- 2026-12-24 [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52)
+
 ### eBay/NuRaft
 - 2026-12-18 [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685)
 
@@ -298,6 +306,9 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### lieff/minimp4
 - 2026-12-12 [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63)
 
+### lucid-softworks/lumen
+- 2026-12-24 [fix(node): round-trip file paths through pathToFileURL and fileURLToPath](https://github.com/lucid-softworks/lumen/pull/809)
+
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
 
@@ -324,6 +335,9 @@ Generated 2026-12-24 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### Sagargupta16/awesome-mcp-servers
 - 2026-12-20 [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423)
+
+### Sarfarosh-0/vanilla-js-projects-hub
+- 2026-12-24 [calculator: show a message when dividing by zero](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52)
 
 ### sdd-org/kiddo
 - 2026-12-10 [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640)
