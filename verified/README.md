@@ -1,13 +1,16 @@
 # SLIME merge receipts
 
-**127 pull requests in 56 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**130 pull requests in 58 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 158 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 161 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-25 | [blixtrade/pumpfun-graduation-tracker #9](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) | blixvip | [82096906](https://github.com/blixtrade/pumpfun-graduation-tracker/commit/82096906abf5a261204c69ea7d4d8a6ce8f59dbc) |
+| 2026-12-25 | [AryanPatelx/free-model-aggregator #103](https://github.com/AryanPatelx/free-model-aggregator/pull/103) | AryanPatelx | [77a6a33d](https://github.com/AryanPatelx/free-model-aggregator/commit/77a6a33de25f5304fa02066f05208606f99ee1ae) |
+| 2026-12-25 | [acl-dev/acl #394](https://github.com/acl-dev/acl/pull/394) | zhengshuxin | [26c340ec](https://github.com/acl-dev/acl/commit/26c340eccff3ff203a801979077d82eb55b4f8a3) |
 | 2026-12-24 | [dgunning/edgartools #2196](https://github.com/dgunning/edgartools/pull/2196) | dgunning | [c4b6a2bb](https://github.com/dgunning/edgartools/commit/c4b6a2bb1310c70b65d16f651c394f14148ef003) |
 | 2026-12-24 | [servo/rust-url #1194](https://github.com/servo/rust-url/pull/1194) | Manishearth | [a714e477](https://github.com/servo/rust-url/commit/a714e477d1c0413a5bc190d50ca6fbca19fd6892) |
 | 2026-12-24 | [lucid-softworks/lumen #809](https://github.com/lucid-softworks/lumen/pull/809) | ImLunaHey | [7cdea98e](https://github.com/lucid-softworks/lumen/commit/7cdea98ea69b5dc4740c266a79aa33f48b695a6e) |

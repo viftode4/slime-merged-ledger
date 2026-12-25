@@ -1,18 +1,18 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-25 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**158 merged pull requests in 71 other people's public projects.**
+**161 merged pull requests in 73 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 6 | [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 5 | [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of boun](https://github.com/acl-dev/acl/pull/386) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
@@ -33,8 +33,10 @@ Generated 2026-12-25 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103) |
 | [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
+| [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
@@ -128,6 +130,14 @@ Generated 2026-12-25 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
 - 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
 
+### acl-dev/acl
+- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
+- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
+
 ### dgunning/edgartools
 - 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
 - 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
@@ -151,13 +161,6 @@ Generated 2026-12-25 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-11 [[3.0] ASN1: return false for a time containing a NUL byte instead of throwing ValueError](https://github.com/phpseclib/phpseclib/pull/2369)
 - 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
 - 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
-
-### acl-dev/acl
-- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
-- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
-- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
-- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
-- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### m4b/goblin
 - 2026-12-14 [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561)
@@ -248,11 +251,17 @@ Generated 2026-12-25 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### ArtyMcLabin/Gmail-MCP-Server
 - 2026-12-24 [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67)
 
+### AryanPatelx/free-model-aggregator
+- 2026-12-25 [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103)
+
 ### autonomous-ai/openharness
 - 2026-12-24 [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019)
 
 ### axiomatic-systems/Bento4
 - 2026-12-22 [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140)
+
+### blixtrade/pumpfun-graduation-tracker
+- 2026-12-25 [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9)
 
 ### camelot-dev/excalibur
 - 2026-12-19 [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248)
