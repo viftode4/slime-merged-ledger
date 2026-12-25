@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**125 pull requests in 55 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**127 pull requests in 56 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 156 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 158 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-24 | [dgunning/edgartools #2196](https://github.com/dgunning/edgartools/pull/2196) | dgunning | [c4b6a2bb](https://github.com/dgunning/edgartools/commit/c4b6a2bb1310c70b65d16f651c394f14148ef003) |
+| 2026-12-24 | [servo/rust-url #1194](https://github.com/servo/rust-url/pull/1194) | Manishearth | [a714e477](https://github.com/servo/rust-url/commit/a714e477d1c0413a5bc190d50ca6fbca19fd6892) |
 | 2026-12-24 | [lucid-softworks/lumen #809](https://github.com/lucid-softworks/lumen/pull/809) | ImLunaHey | [7cdea98e](https://github.com/lucid-softworks/lumen/commit/7cdea98ea69b5dc4740c266a79aa33f48b695a6e) |
 | 2026-12-24 | [acl-dev/acl #386](https://github.com/acl-dev/acl/pull/386) | zhengshuxin | [c4ef1701](https://github.com/acl-dev/acl/commit/c4ef17014e66250c4c248ff94164e5e72b4b8c96) |
 | 2026-12-24 | [Sarfarosh-0/vanilla-js-projects-hub #52](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) | Sarfarosh-0 | [9ef57443](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/commit/9ef5744378754afd17513adbcb45ecbd92aee0f1) |
