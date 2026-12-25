@@ -1,26 +1,28 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**161 merged pull requests in 73 other people's public projects.**
+**175 merged pull requests in 79 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 9 | [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 6 | [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
+| [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 4 | [fix: read JSON files that start with a byte order mark](https://github.com/HygieneLabs/hygieneMojo/pull/241) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 3 | [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460) |
+| [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | 2 | [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394) |
@@ -28,6 +30,7 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
+| [study8677/repobrain](https://github.com/study8677/repobrain) | 2 | [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395) |
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
@@ -38,6 +41,7 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
+| [clean09/hoerbild](https://github.com/clean09/hoerbild) | 1 | [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
@@ -59,6 +63,7 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
+| [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) | 1 | [Print help without optional dependencies](https://github.com/modelpath-dev/Facematch/pull/5) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
@@ -71,9 +76,10 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
-| [study8677/repobrain](https://github.com/study8677/repobrain) | 1 | [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387) |
+| [surkuar/testledger](https://github.com/surkuar/testledger) | 1 | [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
+| [troglobit/merecat](https://github.com/troglobit/merecat) | 1 | [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56) |
 | [uber/h3](https://github.com/uber/h3) | 1 | [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
@@ -121,6 +127,17 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
+### acl-dev/acl
+- 2026-12-25 [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397)
+- 2026-12-25 [acl_url_decode: keep last char and only decode hex digits](https://github.com/acl-dev/acl/pull/395)
+- 2026-12-25 [mime: terminate header key before trimblanks in header_opts_find](https://github.com/acl-dev/acl/pull/396)
+- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
+- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
+
 ### radareorg/radare2
 - 2026-12-13 [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728)
 - 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
@@ -129,14 +146,6 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
 - 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
 - 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
-
-### acl-dev/acl
-- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
-- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
-- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
-- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
-- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
-- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### dgunning/edgartools
 - 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
@@ -181,6 +190,12 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
 
+### HygieneLabs/hygieneMojo
+- 2026-12-25 [fix: read JSON files that start with a byte order mark](https://github.com/HygieneLabs/hygieneMojo/pull/241)
+- 2026-12-25 [fix: scan .scala files by default](https://github.com/HygieneLabs/hygieneMojo/pull/240)
+- 2026-12-25 [fix: find passwords after triple quotes in JavaScript, Go, Terraform and PowerShell](https://github.com/HygieneLabs/hygieneMojo/pull/238)
+- 2026-12-25 [fix: report says not passed when failOnWarning fails the build](https://github.com/HygieneLabs/hygieneMojo/pull/236)
+
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
@@ -205,6 +220,10 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-20 [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460)
 - 2026-12-20 [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456)
 - 2026-12-20 [fix(regex): remove superlinear scans from five sites (partial #1313)](https://github.com/ZaxbyHub/ragappv3/pull/1455)
+
+### esploro-group/regulus
+- 2026-12-25 [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375)
+- 2026-12-25 [fix(privacy): upper-case TOKEN field type with Locale.ROOT](https://github.com/esploro-group/regulus/pull/373)
 
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
@@ -233,6 +252,10 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### rtl-ai/silicon-arena
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
 - 2026-12-12 [Submit reverse-order Booth compressor for Inference-002](https://github.com/rtl-ai/silicon-arena/pull/35)
+
+### study8677/repobrain
+- 2026-12-25 [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395)
+- 2026-12-22 [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387)
 
 ### sx4im/skillcheck
 - 2026-12-20 [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164)
@@ -265,6 +288,9 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### camelot-dev/excalibur
 - 2026-12-19 [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248)
+
+### clean09/hoerbild
+- 2026-12-25 [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37)
 
 ### composefs/tar-rs
 - 2026-12-11 [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505)
@@ -329,6 +355,9 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### mertkayacs/jevalt
 - 2026-12-20 [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46)
 
+### modelpath-dev/Facematch
+- 2026-12-25 [Print help without optional dependencies](https://github.com/modelpath-dev/Facematch/pull/5)
+
 ### nirholas/UCAI
 - 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)
 
@@ -365,14 +394,17 @@ Generated 2026-12-25 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
 
-### study8677/repobrain
-- 2026-12-22 [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387)
+### surkuar/testledger
+- 2026-12-25 [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73)
 
 ### symfony/symfony
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
 
 ### teimurjan/blazediff
 - 2026-12-07 [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133)
+
+### troglobit/merecat
+- 2026-12-25 [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56)
 
 ### uber/h3
 - 2026-12-23 [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345)

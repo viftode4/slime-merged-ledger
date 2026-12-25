@@ -1,13 +1,27 @@
 # SLIME merge receipts
 
-**130 pull requests in 58 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**144 pull requests in 64 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 161 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 175 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-25 | [modelpath-dev/Facematch #5](https://github.com/modelpath-dev/Facematch/pull/5) | modelpath-dev | [0391127b](https://github.com/modelpath-dev/Facematch/commit/0391127b5054b25e3ae6df69313d741930f06d86) |
+| 2026-12-25 | [esploro-group/regulus #375](https://github.com/esploro-group/regulus/pull/375) | dipankar | [5b811723](https://github.com/esploro-group/regulus/commit/5b811723b828f9e6faa11e6503e2b1f9e1f7a6db) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #241](https://github.com/HygieneLabs/hygieneMojo/pull/241) | abhinandanjoshii | [b879f0c1](https://github.com/HygieneLabs/hygieneMojo/commit/b879f0c1a471f68bec75ae810c80d3132324f12a) |
+| 2026-12-25 | [troglobit/merecat #56](https://github.com/troglobit/merecat/pull/56) | troglobit | [b7a5c548](https://github.com/troglobit/merecat/commit/b7a5c5481375a3503e328d928a7c0afa0695998c) |
+| 2026-12-25 | [esploro-group/regulus #373](https://github.com/esploro-group/regulus/pull/373) | dipankar | [764467c4](https://github.com/esploro-group/regulus/commit/764467c40bf7cdd37b2b3566cb3246dc64173890) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #240](https://github.com/HygieneLabs/hygieneMojo/pull/240) | abhinandanjoshii | [fdf0c1eb](https://github.com/HygieneLabs/hygieneMojo/commit/fdf0c1eb66d1d0bd55a69ef70afe7317c4656b94) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #238](https://github.com/HygieneLabs/hygieneMojo/pull/238) | abhinandanjoshii | [39ed1ed4](https://github.com/HygieneLabs/hygieneMojo/commit/39ed1ed461428df175295dcbb35066ffb4791941) |
+| 2026-12-25 | [acl-dev/acl #397](https://github.com/acl-dev/acl/pull/397) | zhengshuxin | [cfed9767](https://github.com/acl-dev/acl/commit/cfed9767ce991ff8c1b276baf25032c3c8070fa6) |
+| 2026-12-25 | [study8677/repobrain #395](https://github.com/study8677/repobrain/pull/395) | study8677 | [15a159e4](https://github.com/study8677/repobrain/commit/15a159e492de577368d8ad08d47bcbccd296d94b) |
+| 2026-12-25 | [acl-dev/acl #395](https://github.com/acl-dev/acl/pull/395) | zhengshuxin | [5cd20f75](https://github.com/acl-dev/acl/commit/5cd20f755a00b8be100bea0d9eac7763598be6ee) |
+| 2026-12-25 | [acl-dev/acl #396](https://github.com/acl-dev/acl/pull/396) | zhengshuxin | [89c5e8e6](https://github.com/acl-dev/acl/commit/89c5e8e69cb264a30cc269063a2595b379c49cf8) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #236](https://github.com/HygieneLabs/hygieneMojo/pull/236) | abhinandanjoshii | [e721204d](https://github.com/HygieneLabs/hygieneMojo/commit/e721204d5569049d399d2816ea39cd2707b88ab4) |
+| 2026-12-25 | [surkuar/testledger #73](https://github.com/surkuar/testledger/pull/73) | surkuar | [da6681ab](https://github.com/surkuar/testledger/commit/da6681ab411e1b1c3cb200b36d9a99ea201f4b7f) |
+| 2026-12-25 | [clean09/hoerbild #37](https://github.com/clean09/hoerbild/pull/37) | clean09 | [c6d0285e](https://github.com/clean09/hoerbild/commit/c6d0285e844bc00ae37531393b94318e1bbd1957) |
 | 2026-12-25 | [blixtrade/pumpfun-graduation-tracker #9](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) | blixvip | [82096906](https://github.com/blixtrade/pumpfun-graduation-tracker/commit/82096906abf5a261204c69ea7d4d8a6ce8f59dbc) |
 | 2026-12-25 | [AryanPatelx/free-model-aggregator #103](https://github.com/AryanPatelx/free-model-aggregator/pull/103) | AryanPatelx | [77a6a33d](https://github.com/AryanPatelx/free-model-aggregator/commit/77a6a33de25f5304fa02066f05208606f99ee1ae) |
 | 2026-12-25 | [acl-dev/acl #394](https://github.com/acl-dev/acl/pull/394) | zhengshuxin | [26c340ec](https://github.com/acl-dev/acl/commit/26c340eccff3ff203a801979077d82eb55b4f8a3) |
