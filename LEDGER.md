@@ -1,22 +1,22 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**175 merged pull requests in 79 other people's public projects.**
+**181 merged pull requests in 80 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 12 | [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 9 | [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
+| [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
-| [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 4 | [fix: read JSON files that start with a byte order mark](https://github.com/HygieneLabs/hygieneMojo/pull/241) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
@@ -64,6 +64,7 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
 | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) | 1 | [Print help without optional dependencies](https://github.com/modelpath-dev/Facematch/pull/5) |
+| [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [fix(a11y): remove redundant role="button" on SoundToggle native button](https://github.com/naborajs/birthday-bloom/pull/137) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
@@ -114,6 +115,20 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 280: prove uncoveredCountNotLittleO_refuted](https://github.com/facebookresearch/atlas-lean/pull/24635)
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
+### acl-dev/acl
+- 2026-12-25 [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400)
+- 2026-12-25 [http_hdr_req: avoid reading before an empty URL in __strip_url_path](https://github.com/acl-dev/acl/pull/399)
+- 2026-12-25 [mime: clear m_pBody after deleting it in get_*_body](https://github.com/acl-dev/acl/pull/398)
+- 2026-12-25 [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397)
+- 2026-12-25 [acl_url_decode: keep last char and only decode hex digits](https://github.com/acl-dev/acl/pull/395)
+- 2026-12-25 [mime: terminate header key before trimblanks in header_opts_find](https://github.com/acl-dev/acl/pull/396)
+- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
+- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
+
 ### VefkHQ/vefkit
 - 2026-12-24 [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214)
 - 2026-12-22 [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206)
@@ -126,17 +141,6 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-20 [scan: read .env, key files and transcripts by default](https://github.com/VefkHQ/vefkit/pull/161)
 - 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
-
-### acl-dev/acl
-- 2026-12-25 [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397)
-- 2026-12-25 [acl_url_decode: keep last char and only decode hex digits](https://github.com/acl-dev/acl/pull/395)
-- 2026-12-25 [mime: terminate header key before trimblanks in header_opts_find](https://github.com/acl-dev/acl/pull/396)
-- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
-- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
-- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
-- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
-- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
-- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### radareorg/radare2
 - 2026-12-13 [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728)
@@ -154,6 +158,14 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
 - 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
 - 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+
+### HygieneLabs/hygieneMojo
+- 2026-12-25 [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248)
+- 2026-12-25 [fix: match README and LICENSE names ignoring case](https://github.com/HygieneLabs/hygieneMojo/pull/243)
+- 2026-12-25 [fix: read JSON files that start with a byte order mark](https://github.com/HygieneLabs/hygieneMojo/pull/241)
+- 2026-12-25 [fix: scan .scala files by default](https://github.com/HygieneLabs/hygieneMojo/pull/240)
+- 2026-12-25 [fix: find passwords after triple quotes in JavaScript, Go, Terraform and PowerShell](https://github.com/HygieneLabs/hygieneMojo/pull/238)
+- 2026-12-25 [fix: report says not passed when failOnWarning fails the build](https://github.com/HygieneLabs/hygieneMojo/pull/236)
 
 ### obgm/libcoap
 - 2026-12-23 [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368)
@@ -189,12 +201,6 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
 - 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
 - 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
-
-### HygieneLabs/hygieneMojo
-- 2026-12-25 [fix: read JSON files that start with a byte order mark](https://github.com/HygieneLabs/hygieneMojo/pull/241)
-- 2026-12-25 [fix: scan .scala files by default](https://github.com/HygieneLabs/hygieneMojo/pull/240)
-- 2026-12-25 [fix: find passwords after triple quotes in JavaScript, Go, Terraform and PowerShell](https://github.com/HygieneLabs/hygieneMojo/pull/238)
-- 2026-12-25 [fix: report says not passed when failOnWarning fails the build](https://github.com/HygieneLabs/hygieneMojo/pull/236)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
@@ -357,6 +363,9 @@ Generated 2026-12-25 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### modelpath-dev/Facematch
 - 2026-12-25 [Print help without optional dependencies](https://github.com/modelpath-dev/Facematch/pull/5)
+
+### naborajs/birthday-bloom
+- 2026-12-25 [fix(a11y): remove redundant role="button" on SoundToggle native button](https://github.com/naborajs/birthday-bloom/pull/137)
 
 ### nirholas/UCAI
 - 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)

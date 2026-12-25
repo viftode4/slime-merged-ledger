@@ -1,13 +1,19 @@
 # SLIME merge receipts
 
-**144 pull requests in 64 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**150 pull requests in 65 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 175 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 181 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-25 | [naborajs/birthday-bloom #137](https://github.com/naborajs/birthday-bloom/pull/137) | naborajs | [a440a42d](https://github.com/naborajs/birthday-bloom/commit/a440a42dfd3d1c859367486348d9ddcd7ed6aa35) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #248](https://github.com/HygieneLabs/hygieneMojo/pull/248) | abhinandanjoshii | [3ca14c00](https://github.com/HygieneLabs/hygieneMojo/commit/3ca14c0071f8f50e5e57a281a34196c30ebe61e1) |
+| 2026-12-25 | [acl-dev/acl #400](https://github.com/acl-dev/acl/pull/400) | zhengshuxin | [617c5b99](https://github.com/acl-dev/acl/commit/617c5b99801553bbeb5cdb7cbb3225a45837361f) |
+| 2026-12-25 | [acl-dev/acl #399](https://github.com/acl-dev/acl/pull/399) | zhengshuxin | [8229f95b](https://github.com/acl-dev/acl/commit/8229f95b2ddfa64261fa819df43900b233c538bb) |
+| 2026-12-25 | [acl-dev/acl #398](https://github.com/acl-dev/acl/pull/398) | zhengshuxin | [4cb2b7c6](https://github.com/acl-dev/acl/commit/4cb2b7c6401694facbed6cfcd06579d008762618) |
+| 2026-12-25 | [HygieneLabs/hygieneMojo #243](https://github.com/HygieneLabs/hygieneMojo/pull/243) | abhinandanjoshii | [7853ee3b](https://github.com/HygieneLabs/hygieneMojo/commit/7853ee3bfe6f217f654325ceac6465d0e6511047) |
 | 2026-12-25 | [modelpath-dev/Facematch #5](https://github.com/modelpath-dev/Facematch/pull/5) | modelpath-dev | [0391127b](https://github.com/modelpath-dev/Facematch/commit/0391127b5054b25e3ae6df69313d741930f06d86) |
 | 2026-12-25 | [esploro-group/regulus #375](https://github.com/esploro-group/regulus/pull/375) | dipankar | [5b811723](https://github.com/esploro-group/regulus/commit/5b811723b828f9e6faa11e6503e2b1f9e1f7a6db) |
 | 2026-12-25 | [HygieneLabs/hygieneMojo #241](https://github.com/HygieneLabs/hygieneMojo/pull/241) | abhinandanjoshii | [b879f0c1](https://github.com/HygieneLabs/hygieneMojo/commit/b879f0c1a471f68bec75ae810c80d3132324f12a) |
