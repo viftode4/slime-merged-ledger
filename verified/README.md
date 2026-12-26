@@ -1,13 +1,19 @@
 # SLIME merge receipts
 
-**153 pull requests in 68 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**159 pull requests in 68 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 184 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 190 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-26 | [acl-dev/acl #402](https://github.com/acl-dev/acl/pull/402) | zhengshuxin | [dc3a0b14](https://github.com/acl-dev/acl/commit/dc3a0b1472ea91d7d6ab09c56c1d32aec7b09291) |
+| 2026-12-26 | [acl-dev/acl #404](https://github.com/acl-dev/acl/pull/404) | zhengshuxin | [a6102447](https://github.com/acl-dev/acl/commit/a6102447bce2fb28e9df5ba56eaf9a28b8ca9b72) |
+| 2026-12-26 | [acl-dev/acl #408](https://github.com/acl-dev/acl/pull/408) | zhengshuxin | [90882509](https://github.com/acl-dev/acl/commit/90882509bf0a619a153ca2da81492a970a8b47a6) |
+| 2026-12-26 | [acl-dev/acl #401](https://github.com/acl-dev/acl/pull/401) | zhengshuxin | [21a0f052](https://github.com/acl-dev/acl/commit/21a0f0524a3a7d73e8f38fc2b0a16ecce4a60a8b) |
+| 2026-12-26 | [surkuar/testledger #78](https://github.com/surkuar/testledger/pull/78) | surkuar | [c4baf56b](https://github.com/surkuar/testledger/commit/c4baf56b42ded8ef4ff63c1098fa5c1c4f1437ba) |
+| 2026-12-26 | [attenuo-dev/attenuo #846](https://github.com/attenuo-dev/attenuo/pull/846) | 7Mudit | [0ca97c43](https://github.com/attenuo-dev/attenuo/commit/0ca97c433e6fad7d02ccfa89b92723eea3f161cf) |
 | 2026-12-25 | [attenuo-dev/attenuo #833](https://github.com/attenuo-dev/attenuo/pull/833) | 7Mudit | [90b275d1](https://github.com/attenuo-dev/attenuo/commit/90b275d16e6cff346d85ca1a31caaeb00ae3aaed) |
 | 2026-12-25 | [wmentor/go-magnetar #896](https://github.com/wmentor/go-magnetar/pull/896) | wmentor | [4ec8bf02](https://github.com/wmentor/go-magnetar/commit/4ec8bf0296ba57158050586faf9814ad4263fc11) |
 | 2026-12-25 | [thinkingrock-gtd/tr-pc #182](https://github.com/thinkingrock-gtd/tr-pc/pull/182) | ursjoss | [0f8931dd](https://github.com/thinkingrock-gtd/tr-pc/commit/0f8931dda719ca46fc3e26b24991dcdf327c6db2) |

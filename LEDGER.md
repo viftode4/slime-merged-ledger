@@ -1,13 +1,13 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**184 merged pull requests in 83 other people's public projects.**
+**190 merged pull requests in 83 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 12 | [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 16 | [smtp: do not call strcasecmp() on a missing EHLO keyword](https://github.com/acl-dev/acl/pull/402) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
@@ -22,6 +22,7 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 3 | [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460) |
+| [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 2 | [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846) |
 | [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
@@ -31,13 +32,13 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 2 | [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395) |
+| [surkuar/testledger](https://github.com/surkuar/testledger) | 2 | [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78) |
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103) |
-| [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 1 | [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833) |
 | [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
@@ -78,7 +79,6 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
-| [surkuar/testledger](https://github.com/surkuar/testledger) | 1 | [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [thinkingrock-gtd/tr-pc](https://github.com/thinkingrock-gtd/tr-pc) | 1 | [Trim SMTP and email fields before use (fixes #181)](https://github.com/thinkingrock-gtd/tr-pc/pull/182) |
@@ -119,6 +119,10 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
 ### acl-dev/acl
+- 2026-12-26 [smtp: do not call strcasecmp() on a missing EHLO keyword](https://github.com/acl-dev/acl/pull/402)
+- 2026-12-26 [dns: bounds-check the compression pointer read in rfc1035_name_unpack()](https://github.com/acl-dev/acl/pull/404)
+- 2026-12-26 [base64: reject 1 to 3 trailing input bytes in acl_base64_decode](https://github.com/acl-dev/acl/pull/408)
+- 2026-12-26 [smtp: do not call atoi() on a missing reply code](https://github.com/acl-dev/acl/pull/401)
 - 2026-12-25 [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400)
 - 2026-12-25 [http_hdr_req: avoid reading before an empty URL in __strip_url_path](https://github.com/acl-dev/acl/pull/399)
 - 2026-12-25 [mime: clear m_pBody after deleting it in get_*_body](https://github.com/acl-dev/acl/pull/398)
@@ -230,6 +234,10 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-20 [Skip wiki role regex scans when a sentence has no 'is'](https://github.com/ZaxbyHub/ragappv3/pull/1456)
 - 2026-12-20 [fix(regex): remove superlinear scans from five sites (partial #1313)](https://github.com/ZaxbyHub/ragappv3/pull/1455)
 
+### attenuo-dev/attenuo
+- 2026-12-26 [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846)
+- 2026-12-25 [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833)
+
 ### esploro-group/regulus
 - 2026-12-25 [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375)
 - 2026-12-25 [fix(privacy): upper-case TOKEN field type with Locale.ROOT](https://github.com/esploro-group/regulus/pull/373)
@@ -266,6 +274,10 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-25 [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395)
 - 2026-12-22 [Drop the incomplete-page notice on the final evidence page](https://github.com/study8677/repobrain/pull/387)
 
+### surkuar/testledger
+- 2026-12-26 [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78)
+- 2026-12-25 [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73)
+
 ### sx4im/skillcheck
 - 2026-12-20 [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164)
 - 2026-12-19 [Retry without parameters current models reject](https://github.com/sx4im/skillcheck/pull/153)
@@ -285,9 +297,6 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### AryanPatelx/free-model-aggregator
 - 2026-12-25 [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103)
-
-### attenuo-dev/attenuo
-- 2026-12-25 [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833)
 
 ### autonomous-ai/openharness
 - 2026-12-24 [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019)
@@ -408,9 +417,6 @@ Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)
-
-### surkuar/testledger
-- 2026-12-25 [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73)
 
 ### symfony/symfony
 - 2026-12-07 [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862)
