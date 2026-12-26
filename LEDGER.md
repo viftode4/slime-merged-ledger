@@ -1,13 +1,13 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**190 merged pull requests in 83 other people's public projects.**
+**201 merged pull requests in 84 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 26 | [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 16 | [smtp: do not call strcasecmp() on a missing EHLO keyword](https://github.com/acl-dev/acl/pull/402) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
@@ -54,6 +54,7 @@ Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
+| [goshs-labs/goshs](https://github.com/goshs-labs/goshs) | 1 | [sftpserver: keep authorized keys local to Start instead of a package global](https://github.com/goshs-labs/goshs/pull/412) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [jemalloc/jemalloc](https://github.com/jemalloc/jemalloc) | 1 | [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105) |
 | [jkaberg/pyBYD](https://github.com/jkaberg/pyBYD) | 1 | [Send commandPwd with battery heat when a PIN is set (#130)](https://github.com/jkaberg/pyBYD/pull/131) |
@@ -92,6 +93,34 @@ Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ## Every pull request
 
+### acl-dev/acl
+- 2026-12-26 [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414)
+- 2026-12-26 [acl_res: check rdata length before copying A and AAAA answers](https://github.com/acl-dev/acl/pull/413)
+- 2026-12-26 [lib_fiber dns: fix rdata leak and request use-after-free](https://github.com/acl-dev/acl/pull/412)
+- 2026-12-26 [rfc1035: free the RR rdata when its name fails to unpack](https://github.com/acl-dev/acl/pull/411)
+- 2026-12-26 [rfc1035: return NULL after destroying request on query unpack error](https://github.com/acl-dev/acl/pull/410)
+- 2026-12-26 [icmp: read ICMP header by memcpy in icmp_pkt_unpack](https://github.com/acl-dev/acl/pull/406)
+- 2026-12-26 [icmp: do not read past body.data in icmp_pkt_payload()](https://github.com/acl-dev/acl/pull/403)
+- 2026-12-26 [http: stop passing a NULL destination to sscanf in chunked_hdr_get](https://github.com/acl-dev/acl/pull/405)
+- 2026-12-26 [base64: reject data after padding in acl_vstring_base64_decode](https://github.com/acl-dev/acl/pull/409)
+- 2026-12-26 [stdlib: bound the copy in acl_vbuf_write by the free space](https://github.com/acl-dev/acl/pull/407)
+- 2026-12-26 [smtp: do not call strcasecmp() on a missing EHLO keyword](https://github.com/acl-dev/acl/pull/402)
+- 2026-12-26 [dns: bounds-check the compression pointer read in rfc1035_name_unpack()](https://github.com/acl-dev/acl/pull/404)
+- 2026-12-26 [base64: reject 1 to 3 trailing input bytes in acl_base64_decode](https://github.com/acl-dev/acl/pull/408)
+- 2026-12-26 [smtp: do not call atoi() on a missing reply code](https://github.com/acl-dev/acl/pull/401)
+- 2026-12-25 [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400)
+- 2026-12-25 [http_hdr_req: avoid reading before an empty URL in __strip_url_path](https://github.com/acl-dev/acl/pull/399)
+- 2026-12-25 [mime: clear m_pBody after deleting it in get_*_body](https://github.com/acl-dev/acl/pull/398)
+- 2026-12-25 [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397)
+- 2026-12-25 [acl_url_decode: keep last char and only decode hex digits](https://github.com/acl-dev/acl/pull/395)
+- 2026-12-25 [mime: terminate header key before trimblanks in header_opts_find](https://github.com/acl-dev/acl/pull/396)
+- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
+- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
+- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
+- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
+- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
+- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
+
 ### facebookresearch/atlas-lean
 - 2026-12-22 [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges)](https://github.com/facebookresearch/atlas-lean/pull/26185)
 - 2026-12-22 [Erdős Problem 211: prove Beck’s connecting-lines bound](https://github.com/facebookresearch/atlas-lean/pull/23236)
@@ -117,24 +146,6 @@ Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Szemerédi–Trotter, step 1: crossing-free straight-line drawings have at most 3|V| edges](https://github.com/facebookresearch/atlas-lean/pull/23165)
 - 2026-12-07 [Erdős Problem 280: prove uncoveredCountNotLittleO_refuted](https://github.com/facebookresearch/atlas-lean/pull/24635)
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
-
-### acl-dev/acl
-- 2026-12-26 [smtp: do not call strcasecmp() on a missing EHLO keyword](https://github.com/acl-dev/acl/pull/402)
-- 2026-12-26 [dns: bounds-check the compression pointer read in rfc1035_name_unpack()](https://github.com/acl-dev/acl/pull/404)
-- 2026-12-26 [base64: reject 1 to 3 trailing input bytes in acl_base64_decode](https://github.com/acl-dev/acl/pull/408)
-- 2026-12-26 [smtp: do not call atoi() on a missing reply code](https://github.com/acl-dev/acl/pull/401)
-- 2026-12-25 [http: initialise chunk size and reject unparsed chunk-size lines](https://github.com/acl-dev/acl/pull/400)
-- 2026-12-25 [http_hdr_req: avoid reading before an empty URL in __strip_url_path](https://github.com/acl-dev/acl/pull/399)
-- 2026-12-25 [mime: clear m_pBody after deleting it in get_*_body](https://github.com/acl-dev/acl/pull/398)
-- 2026-12-25 [mime: free previous Content-Type strings before overwriting them](https://github.com/acl-dev/acl/pull/397)
-- 2026-12-25 [acl_url_decode: keep last char and only decode hex digits](https://github.com/acl-dev/acl/pull/395)
-- 2026-12-25 [mime: terminate header key before trimblanks in header_opts_find](https://github.com/acl-dev/acl/pull/396)
-- 2026-12-25 [mime: stop debug printf and bound year in rfc822::parse_date](https://github.com/acl-dev/acl/pull/394)
-- 2026-12-24 [lib_acl: acl_vstring_base64 decode table has 255 entries, 0xFF reads out of bounds](https://github.com/acl-dev/acl/pull/386)
-- 2026-12-16 [mime: rfc822 parse_date drops the first digit of an unsigned zone offset](https://github.com/acl-dev/acl/pull/385)
-- 2026-12-16 [mime: rfc822 parse_date reads one byte past the end of a date with no timezone](https://github.com/acl-dev/acl/pull/384)
-- 2026-12-16 [mime: decode tables have 255 entries, 0xFF index reads out of bounds](https://github.com/acl-dev/acl/pull/383)
-- 2026-12-16 [acl_base64_decode: bound-check second byte before table lookup](https://github.com/acl-dev/acl/pull/382)
 
 ### VefkHQ/vefkit
 - 2026-12-24 [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214)
@@ -342,6 +353,9 @@ Generated 2026-12-26 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### goravel/fiber
 - 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)
+
+### goshs-labs/goshs
+- 2026-12-26 [sftpserver: keep authorized keys local to Start instead of a package global](https://github.com/goshs-labs/goshs/pull/412)
 
 ### ithewei/libhv
 - 2026-12-10 [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936)

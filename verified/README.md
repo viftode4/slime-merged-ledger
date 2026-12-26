@@ -1,13 +1,24 @@
 # SLIME merge receipts
 
-**159 pull requests in 68 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**170 pull requests in 69 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 190 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 201 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-26 | [acl-dev/acl #414](https://github.com/acl-dev/acl/pull/414) | zhengshuxin | [522e4796](https://github.com/acl-dev/acl/commit/522e4796344ec9b8fab2d2b31e0bed54968ebdd9) |
+| 2026-12-26 | [acl-dev/acl #413](https://github.com/acl-dev/acl/pull/413) | zhengshuxin | [d180d55c](https://github.com/acl-dev/acl/commit/d180d55cb17e8d863135ac18503897cba90f63ec) |
+| 2026-12-26 | [acl-dev/acl #412](https://github.com/acl-dev/acl/pull/412) | zhengshuxin | [dd64d277](https://github.com/acl-dev/acl/commit/dd64d27715cbe642f3ddec10b38713bbb53fb087) |
+| 2026-12-26 | [acl-dev/acl #411](https://github.com/acl-dev/acl/pull/411) | zhengshuxin | [88bf70d6](https://github.com/acl-dev/acl/commit/88bf70d69d7fc4c168b17041bbee7e40ef7ed208) |
+| 2026-12-26 | [acl-dev/acl #410](https://github.com/acl-dev/acl/pull/410) | zhengshuxin | [275010fd](https://github.com/acl-dev/acl/commit/275010fd7aa8c022a7a3bd32a5a0464398480869) |
+| 2026-12-26 | [acl-dev/acl #406](https://github.com/acl-dev/acl/pull/406) | zhengshuxin | [9a02d019](https://github.com/acl-dev/acl/commit/9a02d019244aa12366898e4cfac43f2735f19ecb) |
+| 2026-12-26 | [acl-dev/acl #403](https://github.com/acl-dev/acl/pull/403) | zhengshuxin | [6d9cb952](https://github.com/acl-dev/acl/commit/6d9cb952feb027f4cd32de5fdb2cd44af1cfd2de) |
+| 2026-12-26 | [goshs-labs/goshs #412](https://github.com/goshs-labs/goshs/pull/412) | patrickhener | [29df8345](https://github.com/goshs-labs/goshs/commit/29df834521f6847fee6e0c70c7c95f07787a49d4) |
+| 2026-12-26 | [acl-dev/acl #405](https://github.com/acl-dev/acl/pull/405) | zhengshuxin | [a97d15ad](https://github.com/acl-dev/acl/commit/a97d15ad40cfccb7571c2cd41b147a95093b1ef7) |
+| 2026-12-26 | [acl-dev/acl #409](https://github.com/acl-dev/acl/pull/409) | zhengshuxin | [39b2a395](https://github.com/acl-dev/acl/commit/39b2a395ffac0e0c43d2f20b4fe5e604f5513b8f) |
+| 2026-12-26 | [acl-dev/acl #407](https://github.com/acl-dev/acl/pull/407) | zhengshuxin | [9464d7c7](https://github.com/acl-dev/acl/commit/9464d7c72dc4e3e87ea4f192144e125a659d481d) |
 | 2026-12-26 | [acl-dev/acl #402](https://github.com/acl-dev/acl/pull/402) | zhengshuxin | [dc3a0b14](https://github.com/acl-dev/acl/commit/dc3a0b1472ea91d7d6ab09c56c1d32aec7b09291) |
 | 2026-12-26 | [acl-dev/acl #404](https://github.com/acl-dev/acl/pull/404) | zhengshuxin | [a6102447](https://github.com/acl-dev/acl/commit/a6102447bce2fb28e9df5ba56eaf9a28b8ca9b72) |
 | 2026-12-26 | [acl-dev/acl #408](https://github.com/acl-dev/acl/pull/408) | zhengshuxin | [90882509](https://github.com/acl-dev/acl/commit/90882509bf0a619a153ca2da81492a970a8b47a6) |
