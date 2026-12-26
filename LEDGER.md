@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-26 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**181 merged pull requests in 80 other people's public projects.**
+**184 merged pull requests in 83 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -37,6 +37,7 @@ Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103) |
+| [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 1 | [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833) |
 | [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
@@ -80,10 +81,12 @@ Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [surkuar/testledger](https://github.com/surkuar/testledger) | 1 | [pr-comment: no empty table when there are no write-offs](https://github.com/surkuar/testledger/pull/73) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
+| [thinkingrock-gtd/tr-pc](https://github.com/thinkingrock-gtd/tr-pc) | 1 | [Trim SMTP and email fields before use (fixes #181)](https://github.com/thinkingrock-gtd/tr-pc/pull/182) |
 | [troglobit/merecat](https://github.com/troglobit/merecat) | 1 | [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56) |
 | [uber/h3](https://github.com/uber/h3) | 1 | [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
+| [wmentor/go-magnetar](https://github.com/wmentor/go-magnetar) | 1 | [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896) |
 | [zeromq/czmq](https://github.com/zeromq/czmq) | 1 | [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339) |
 | [zherczeg/sljit](https://github.com/zherczeg/sljit) | 1 | [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387) |
 
@@ -283,6 +286,9 @@ Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### AryanPatelx/free-model-aggregator
 - 2026-12-25 [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103)
 
+### attenuo-dev/attenuo
+- 2026-12-25 [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833)
+
 ### autonomous-ai/openharness
 - 2026-12-24 [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019)
 
@@ -412,6 +418,9 @@ Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### teimurjan/blazediff
 - 2026-12-07 [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133)
 
+### thinkingrock-gtd/tr-pc
+- 2026-12-25 [Trim SMTP and email fields before use (fixes #181)](https://github.com/thinkingrock-gtd/tr-pc/pull/182)
+
 ### troglobit/merecat
 - 2026-12-25 [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56)
 
@@ -423,6 +432,9 @@ Generated 2026-12-25 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### winstonajr/mestrion
 - 2026-12-20 [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90)
+
+### wmentor/go-magnetar
+- 2026-12-25 [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896)
 
 ### zeromq/czmq
 - 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)

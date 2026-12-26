@@ -1,13 +1,16 @@
 # SLIME merge receipts
 
-**150 pull requests in 65 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**153 pull requests in 68 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 181 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 184 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-25 | [attenuo-dev/attenuo #833](https://github.com/attenuo-dev/attenuo/pull/833) | 7Mudit | [90b275d1](https://github.com/attenuo-dev/attenuo/commit/90b275d16e6cff346d85ca1a31caaeb00ae3aaed) |
+| 2026-12-25 | [wmentor/go-magnetar #896](https://github.com/wmentor/go-magnetar/pull/896) | wmentor | [4ec8bf02](https://github.com/wmentor/go-magnetar/commit/4ec8bf0296ba57158050586faf9814ad4263fc11) |
+| 2026-12-25 | [thinkingrock-gtd/tr-pc #182](https://github.com/thinkingrock-gtd/tr-pc/pull/182) | ursjoss | [0f8931dd](https://github.com/thinkingrock-gtd/tr-pc/commit/0f8931dda719ca46fc3e26b24991dcdf327c6db2) |
 | 2026-12-25 | [naborajs/birthday-bloom #137](https://github.com/naborajs/birthday-bloom/pull/137) | naborajs | [a440a42d](https://github.com/naborajs/birthday-bloom/commit/a440a42dfd3d1c859367486348d9ddcd7ed6aa35) |
 | 2026-12-25 | [HygieneLabs/hygieneMojo #248](https://github.com/HygieneLabs/hygieneMojo/pull/248) | abhinandanjoshii | [3ca14c00](https://github.com/HygieneLabs/hygieneMojo/commit/3ca14c0071f8f50e5e57a281a34196c30ebe61e1) |
 | 2026-12-25 | [acl-dev/acl #400](https://github.com/acl-dev/acl/pull/400) | zhengshuxin | [617c5b99](https://github.com/acl-dev/acl/commit/617c5b99801553bbeb5cdb7cbb3225a45837361f) |
