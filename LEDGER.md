@@ -1,16 +1,16 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**201 merged pull requests in 84 other people's public projects.**
+**213 merged pull requests in 89 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 26 | [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
-| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 11 | [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214) |
+| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 15 | [secrets: detect PyPI API tokens](https://github.com/VefkHQ/vefkit/pull/232) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 7 | [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 6 | [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
@@ -26,10 +26,12 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
+| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 2 | [fix(node): keep repeated response headers as separate lines](https://github.com/lucid-softworks/lumen/pull/1290) |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | 2 | [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
+| [plutos-operating-system/plutos-os](https://github.com/plutos-operating-system/plutos-os) | 2 | [Sheets: round halves up in the two-decimal format](https://github.com/plutos-operating-system/plutos-os/pull/521) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 2 | [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395) |
 | [surkuar/testledger](https://github.com/surkuar/testledger) | 2 | [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78) |
@@ -37,6 +39,7 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
+| [ArtisanPack-UI/design-system](https://github.com/ArtisanPack-UI/design-system) | 1 | [fix: render long whitespace runs in Markdown in linear time](https://github.com/ArtisanPack-UI/design-system/pull/233) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103) |
 | [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
@@ -51,6 +54,7 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [DelegateMQ/DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) | 1 | [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
+| [EVaillant/lockfree-object-pool](https://github.com/EVaillant/lockfree-object-pool) | 1 | [Require T: Sync for LinearOwnedReusable's Sync impl](https://github.com/EVaillant/lockfree-object-pool/pull/11) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
@@ -62,7 +66,7 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
-| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 1 | [fix(node): round-trip file paths through pathToFileURL and fileURLToPath](https://github.com/lucid-softworks/lumen/pull/809) |
+| [lijunzh/hunch](https://github.com/lijunzh/hunch) | 1 | [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
@@ -83,6 +87,7 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
 | [thinkingrock-gtd/tr-pc](https://github.com/thinkingrock-gtd/tr-pc) | 1 | [Trim SMTP and email fields before use (fixes #181)](https://github.com/thinkingrock-gtd/tr-pc/pull/182) |
+| [thomiceli/opengist](https://github.com/thomiceli/opengist) | 1 | [db: snapshot the gist before indexing it in a goroutine](https://github.com/thomiceli/opengist/pull/882) |
 | [troglobit/merecat](https://github.com/troglobit/merecat) | 1 | [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56) |
 | [uber/h3](https://github.com/uber/h3) | 1 | [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
@@ -148,6 +153,10 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
 ### VefkHQ/vefkit
+- 2026-12-26 [secrets: detect PyPI API tokens](https://github.com/VefkHQ/vefkit/pull/232)
+- 2026-12-26 [cli: suggest the closest option on a typo](https://github.com/VefkHQ/vefkit/pull/229)
+- 2026-12-26 [scan: do not say "clean" when no file was checked](https://github.com/VefkHQ/vefkit/pull/230)
+- 2026-12-26 [secrets: detect Cloudflare API tokens](https://github.com/VefkHQ/vefkit/pull/231)
 - 2026-12-24 [scan: read standard input with `vefkit scan -`](https://github.com/VefkHQ/vefkit/pull/214)
 - 2026-12-22 [archive lock: serialize the takeover so two runs cannot both hold the lock](https://github.com/VefkHQ/vefkit/pull/206)
 - 2026-12-22 [Add a pre-commit hook that blocks secrets in staged files](https://github.com/VefkHQ/vefkit/pull/202)
@@ -160,6 +169,15 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: scan gzip inside, report files archived unscanned (#127)](https://github.com/VefkHQ/vefkit/pull/137)
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
+### dgunning/edgartools
+- 2026-12-26 [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233)
+- 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
+- 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
+- 2026-12-23 [Add opt-in latest_filed_per_period() for one value per period](https://github.com/dgunning/edgartools/pull/2172)
+- 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
+- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
+- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+
 ### radareorg/radare2
 - 2026-12-13 [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728)
 - 2026-12-08 [Fix infinite loops in the HFS extent and B-tree walks](https://github.com/radareorg/radare2/pull/27731)
@@ -168,14 +186,6 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-06 [Skip holes when listing XFS directories ##crash](https://github.com/radareorg/radare2/pull/27732)
 - 2026-12-06 [Recheck the JFS dirent count after loading an empty leaf page ##crash](https://github.com/radareorg/radare2/pull/27737)
 - 2026-12-05 [Fail fshelp lookups on unreadable symlinks ##crash](https://github.com/radareorg/radare2/pull/27730)
-
-### dgunning/edgartools
-- 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
-- 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
-- 2026-12-23 [Add opt-in latest_filed_per_period() for one value per period](https://github.com/dgunning/edgartools/pull/2172)
-- 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
-- 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
-- 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
 
 ### HygieneLabs/hygieneMojo
 - 2026-12-25 [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248)
@@ -261,6 +271,10 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
 - 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
 
+### lucid-softworks/lumen
+- 2026-12-26 [fix(node): keep repeated response headers as separate lines](https://github.com/lucid-softworks/lumen/pull/1290)
+- 2026-12-24 [fix(node): round-trip file paths through pathToFileURL and fileURLToPath](https://github.com/lucid-softworks/lumen/pull/809)
+
 ### norwoodj/helm-docs
 - 2026-12-18 [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394)
 - 2026-12-18 [feat: add --skip-footer-version to keep the footer without the helm-docs version](https://github.com/norwoodj/helm-docs/pull/395)
@@ -276,6 +290,10 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### PHPOffice/PhpSpreadsheet
 - 2026-12-11 [NumberFormat: percentage format with more than one digit group threw ArgumentCountError](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188)
 - 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
+
+### plutos-operating-system/plutos-os
+- 2026-12-26 [Sheets: round halves up in the two-decimal format](https://github.com/plutos-operating-system/plutos-os/pull/521)
+- 2026-12-26 [Sheets: keep the minus sign on small negative percentages](https://github.com/plutos-operating-system/plutos-os/pull/511)
 
 ### rtl-ai/silicon-arena
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
@@ -302,6 +320,9 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### AOMediaCodec/avm
 - 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)
+
+### ArtisanPack-UI/design-system
+- 2026-12-26 [fix: render long whitespace runs in Markdown in linear time](https://github.com/ArtisanPack-UI/design-system/pull/233)
 
 ### ArtyMcLabin/Gmail-MCP-Server
 - 2026-12-24 [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67)
@@ -345,6 +366,9 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### erdellll/preflight
 - 2026-12-22 [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216)
 
+### EVaillant/lockfree-object-pool
+- 2026-12-26 [Require T: Sync for LinearOwnedReusable's Sync impl](https://github.com/EVaillant/lockfree-object-pool/pull/11)
+
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
 
@@ -378,8 +402,8 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### lieff/minimp4
 - 2026-12-12 [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63)
 
-### lucid-softworks/lumen
-- 2026-12-24 [fix(node): round-trip file paths through pathToFileURL and fileURLToPath](https://github.com/lucid-softworks/lumen/pull/809)
+### lijunzh/hunch
+- 2026-12-26 [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465)
 
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
@@ -440,6 +464,9 @@ Generated 2026-12-26 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### thinkingrock-gtd/tr-pc
 - 2026-12-25 [Trim SMTP and email fields before use (fixes #181)](https://github.com/thinkingrock-gtd/tr-pc/pull/182)
+
+### thomiceli/opengist
+- 2026-12-26 [db: snapshot the gist before indexing it in a goroutine](https://github.com/thomiceli/opengist/pull/882)
 
 ### troglobit/merecat
 - 2026-12-25 [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56)

@@ -1,9 +1,11 @@
 pull_request	author	opened_at	merged_at	merged_by	merge_sha	slime_marker
 https://github.com/AOMediaCodec/avm/pull/5825	viftode4	2026-12-02T21:34:22Z	2026-12-09T17:54:51Z	urvangjoshi	f05bf8c5ce1f583850dca617e38339d3d9c1c6b0	yes
+https://github.com/ArtisanPack-UI/design-system/pull/233	viftode4	2026-12-19T22:57:14Z	2026-12-26T15:43:53Z	ViewFromTheBox	291da0b6a1962590f1d3609a5861251a36e2b500	yes
 https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67	viftode4	2026-12-14T18:22:07Z	2026-12-24T00:13:56Z	ArtyMcLabin	aa5f2fe2e622b02576f38dc9f6370f7fb6a1dc2d	yes
 https://github.com/AryanPatelx/free-model-aggregator/pull/103	viftode4	2026-12-25T04:12:31Z	2026-12-25T04:15:55Z	AryanPatelx	77a6a33de25f5304fa02066f05208606f99ee1ae	yes
 https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518	viftode4	2025-06-26T21:12:20Z	2025-07-03T19:48:16Z	CSE3000-research-project	2210ae9835ab176bcbc9c76b39b7ba0f3c84f413	no
 https://github.com/DelegateMQ/DelegateMQ/pull/52	viftode4	2026-12-23T20:36:50Z	2026-12-24T13:35:30Z	endurodave	932aea0a23cc52967eaee92ccf94a228f3c72339	yes
+https://github.com/EVaillant/lockfree-object-pool/pull/11	viftode4	2026-12-24T23:16:55Z	2026-12-26T16:20:17Z	EVaillant	fde1d82222d3560e2312a7fb7e61208c526b9974	yes
 https://github.com/FeeeeelixWong/intent-proof/pull/10	viftode4	2026-07-29T06:49:30Z	2026-07-29T09:30:06Z	FeeeeelixWong	4ef93f74067e511215d20223a1c24c5329618291	no
 https://github.com/FreeRDP/FreeRDP/pull/14488	viftode4	2026-12-05T12:15:52Z	2026-12-06T05:03:47Z	akallabeth	ec99a33501d9d7079bdf8d09bd86f6f3c790038e	no
 https://github.com/FreeRDP/FreeRDP/pull/14493	viftode4	2026-12-05T15:38:51Z	2026-12-07T13:32:34Z	akallabeth	1c617fb0a89ed28c81bcbbe0b74fd1afcc7780f8	no
@@ -34,6 +36,10 @@ https://github.com/VefkHQ/vefkit/pull/200	viftode4	2026-12-22T19:34:21Z	2026-12-
 https://github.com/VefkHQ/vefkit/pull/202	viftode4	2026-12-22T20:58:16Z	2026-12-22T21:57:18Z	bycorekci	c54dbf2917b6115749b3b2fd135c1241e93beef7	yes
 https://github.com/VefkHQ/vefkit/pull/206	viftode4	2026-12-22T21:56:25Z	2026-12-22T23:10:32Z	bycorekci	1632f8eedd9917b85731edbdd432e816367365c5	yes
 https://github.com/VefkHQ/vefkit/pull/214	viftode4	2026-12-24T01:39:10Z	2026-12-24T14:10:38Z	bycorekci	8621b5cbad923b9dcf22aede7cc425359779e6f2	yes
+https://github.com/VefkHQ/vefkit/pull/229	viftode4	2026-12-25T10:03:26Z	2026-12-26T15:00:46Z	bycorekci	a4aec48cfd7bce0ba8c51953bbc0d1d6aa2db613	yes
+https://github.com/VefkHQ/vefkit/pull/230	viftode4	2026-12-25T10:14:42Z	2026-12-26T14:58:30Z	bycorekci	a32fa420a744a5e0184b8aa05cfb29cc7fc7759b	yes
+https://github.com/VefkHQ/vefkit/pull/231	viftode4	2026-12-25T11:06:01Z	2026-12-26T14:56:09Z	bycorekci	33e18c52a2a655f265f251c2c1f87f555591a203	yes
+https://github.com/VefkHQ/vefkit/pull/232	viftode4	2026-12-25T11:29:58Z	2026-12-26T16:31:23Z	bycorekci	94475816d5b091806c8066eafb05db1dd1ebadf9	yes
 https://github.com/ZaxbyHub/ragappv3/pull/1455	viftode4	2026-12-19T12:52:57Z	2026-12-20T02:17:57Z	zaxbysauce	653730b27a4485e4bddc00821a093fc8c13862e9	yes
 https://github.com/ZaxbyHub/ragappv3/pull/1456	viftode4	2026-12-19T13:34:30Z	2026-12-20T02:18:51Z	zaxbysauce	f5e85cb36dd48a16f8d2bc69251bead5abb953c9	yes
 https://github.com/ZaxbyHub/ragappv3/pull/1460	viftode4	2026-12-20T03:52:13Z	2026-12-20T16:31:12Z	zaxbysauce	6eba33f8904f9d28cb592caf3a0b14cfbfbd31fc	yes
@@ -80,6 +86,7 @@ https://github.com/dgunning/edgartools/pull/2170	viftode4	2026-12-18T02:25:54Z	2
 https://github.com/dgunning/edgartools/pull/2171	viftode4	2026-12-18T03:08:56Z	2026-12-21T01:00:48Z	dgunning	35d5e1227372626fbfe6c947fa08890aa54142bc	yes
 https://github.com/dgunning/edgartools/pull/2172	viftode4	2026-12-18T11:14:15Z	2026-12-23T00:16:56Z	dgunning	806c7d46bb7416e9e280c12b128038eed7e2d4a4	yes
 https://github.com/dgunning/edgartools/pull/2196	viftode4	2026-12-22T16:08:41Z	2026-12-24T19:26:35Z	dgunning	c4b6a2bb1310c70b65d16f651c394f14148ef003	yes
+https://github.com/dgunning/edgartools/pull/2233	viftode4	2026-12-24T20:11:03Z	2026-12-26T17:03:51Z	dgunning	d5e3a4a1ec03185d0a74ffb8b36b6a54a43f007f	no
 https://github.com/eBay/NuRaft/pull/685	viftode4	2026-12-06T13:17:07Z	2026-12-18T00:17:22Z	greensky00	1f00a72e832c307bf959a9cf325cf7d949257031	yes
 https://github.com/erdellll/preflight/pull/216	viftode4	2026-12-22T20:39:18Z	2026-12-22T23:38:33Z	erdellll	5c9bd54daecc60f0b10b489ce80c475689b38c7a	yes
 https://github.com/esploro-group/regulus/pull/373	viftode4	2026-12-25T09:19:20Z	2026-12-25T09:25:07Z	dipankar	764467c40bf7cdd37b2b3566cb3246dc64173890	yes
@@ -126,6 +133,8 @@ https://github.com/joshuar/go-hass-agent/pull/1016	viftode4	2026-12-06T18:53:25Z
 https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1	viftode4	2026-12-24T00:19:02Z	2026-12-24T00:42:28Z	karma012382	0708c5a81b31a0f45653603e3ec62df93aabd1cd	yes
 https://github.com/laluka/bypass-url-parser/pull/81	viftode4	2026-12-10T20:31:03Z	2026-12-11T13:04:10Z	laluka	522ab5be764a62e52db73fa19390ffcbf7f38015	yes
 https://github.com/lieff/minimp4/pull/63	viftode4	2026-12-12T20:24:26Z	2026-12-12T21:46:12Z	lieff	2daf53119de7095812c2a55323b1af62d526ec1d	yes
+https://github.com/lijunzh/hunch/pull/465	viftode4	2026-12-26T15:57:18Z	2026-12-26T16:31:18Z	lijunzh	0cd43408ff45d3a1baaf0e1bdda8d7b2b5420f8b	yes
+https://github.com/lucid-softworks/lumen/pull/1290	viftode4	2026-12-26T01:29:49Z	2026-12-26T14:24:53Z	ImLunaHey	4b598ec9e65247d754b7905c4eb29468459a8477	yes
 https://github.com/lucid-softworks/lumen/pull/809	viftode4	2026-12-22T22:49:55Z	2026-12-24T18:18:35Z	ImLunaHey	7cdea98ea69b5dc4740c266a79aa33f48b695a6e	yes
 https://github.com/lxzan/gws/pull/172	viftode4	2026-12-07T01:32:42Z	2026-12-08T06:13:12Z	lxzan	131482ba263621ef1a6a8efa3eef663a6d9ae721	yes
 https://github.com/m4b/goblin/pull/561	viftode4	2026-12-06T11:53:04Z	2026-12-14T09:41:19Z	m4b	2d6ad8f4e7cbe147a820cc18c1e9dd6dddc4c7ad	yes
@@ -160,6 +169,8 @@ https://github.com/phpseclib/phpseclib/pull/2369	viftode4	2026-12-07T04:22:26Z	2
 https://github.com/phpseclib/phpseclib/pull/2370	viftode4	2026-12-07T04:43:55Z	2026-12-12T04:30:35Z	terrafrost	aea74a5cbd10e3c581c0c93c5c52863cccf0ebc6	yes
 https://github.com/phpseclib/phpseclib/pull/2371	viftode4	2026-12-07T05:17:12Z	2026-12-12T21:16:32Z	terrafrost	31bf14a509957ea7de62100a71a5765e1fab2091	yes
 https://github.com/phpseclib/phpseclib/pull/2373	viftode4	2026-12-07T17:05:22Z	2026-12-13T01:34:42Z	terrafrost	f9afba622c55d5362559ab5b878012beb1d469fd	yes
+https://github.com/plutos-operating-system/plutos-os/pull/511	viftode4	2026-12-25T06:15:14Z	2026-12-26T17:54:06Z	Arunachalamkalimuthu	d0dc5261a6023ade6ac8c09d43f1d87d8e477000	yes
+https://github.com/plutos-operating-system/plutos-os/pull/521	viftode4	2026-12-25T06:57:11Z	2026-12-26T18:07:24Z	Arunachalamkalimuthu	6456ee101dc06df452a41453f5b7191e53e20b6e	yes
 https://github.com/radareorg/radare2/pull/27728	viftode4	2026-12-05T17:19:37Z	2026-12-13T07:15:32Z	trufae	66a4c9acf48995c5f27428efb8c99396ba7a03f9	no
 https://github.com/radareorg/radare2/pull/27729	viftode4	2026-12-05T17:40:47Z	2026-12-07T15:32:51Z	trufae	3a639b1f118c530fa725208b43e6eafdb2259a25	no
 https://github.com/radareorg/radare2/pull/27730	viftode4	2026-12-05T17:43:58Z	2026-12-05T20:03:46Z	trufae	be7e3928f8325cdbb456c8ea0e0b6eaa3a7987b2	no
@@ -188,6 +199,7 @@ https://github.com/thestk/rtaudio/pull/497	viftode4	2026-11-28T00:09:12Z	2026-12
 https://github.com/thestk/rtaudio/pull/498	viftode4	2026-11-28T14:31:15Z	2026-12-02T17:32:26Z	garyscavone	8dff74cc3f4056f1c147aec85fc95272a1792486	no
 https://github.com/thestk/rtaudio/pull/500	viftode4	2026-12-18T06:49:29Z	2026-12-21T14:53:06Z	garyscavone	d43b60e5eb61a518294a2453b19c8f55629c108a	yes
 https://github.com/thinkingrock-gtd/tr-pc/pull/182	viftode4	2026-12-25T16:32:34Z	2026-12-25T18:28:50Z	ursjoss	0f8931dda719ca46fc3e26b24991dcdf327c6db2	yes
+https://github.com/thomiceli/opengist/pull/882	viftode4	2026-12-26T02:53:27Z	2026-12-26T16:27:43Z	thomiceli	5a50a0022edd388edf9577a52efa4fa10b249511	yes
 https://github.com/troglobit/merecat/pull/56	viftode4	2026-12-24T19:57:00Z	2026-12-25T09:25:59Z	troglobit	b7a5c5481375a3503e328d928a7c0afa0695998c	yes
 https://github.com/uber/h3/pull/1345	viftode4	2026-12-13T22:30:48Z	2026-12-23T20:06:24Z	justinhwang	41ee4ef6497b65bc670002cfd3b2fafdf3427a16	yes
 https://github.com/vlang/v/pull/33217	viftode4	2026-12-02T22:09:08Z	2026-12-13T22:02:02Z	medvednikov	5cdb0ca64594824d11b6143801a5915018d08580	yes

@@ -1,13 +1,24 @@
 # SLIME merge receipts
 
-**170 pull requests in 69 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**181 pull requests in 74 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 201 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 213 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-26 | [plutos-operating-system/plutos-os #521](https://github.com/plutos-operating-system/plutos-os/pull/521) | Arunachalamkalimuthu | [6456ee10](https://github.com/plutos-operating-system/plutos-os/commit/6456ee101dc06df452a41453f5b7191e53e20b6e) |
+| 2026-12-26 | [plutos-operating-system/plutos-os #511](https://github.com/plutos-operating-system/plutos-os/pull/511) | Arunachalamkalimuthu | [d0dc5261](https://github.com/plutos-operating-system/plutos-os/commit/d0dc5261a6023ade6ac8c09d43f1d87d8e477000) |
+| 2026-12-26 | [VefkHQ/vefkit #232](https://github.com/VefkHQ/vefkit/pull/232) | bycorekci | [94475816](https://github.com/VefkHQ/vefkit/commit/94475816d5b091806c8066eafb05db1dd1ebadf9) |
+| 2026-12-26 | [lijunzh/hunch #465](https://github.com/lijunzh/hunch/pull/465) | lijunzh | [0cd43408](https://github.com/lijunzh/hunch/commit/0cd43408ff45d3a1baaf0e1bdda8d7b2b5420f8b) |
+| 2026-12-26 | [thomiceli/opengist #882](https://github.com/thomiceli/opengist/pull/882) | thomiceli | [5a50a002](https://github.com/thomiceli/opengist/commit/5a50a0022edd388edf9577a52efa4fa10b249511) |
+| 2026-12-26 | [EVaillant/lockfree-object-pool #11](https://github.com/EVaillant/lockfree-object-pool/pull/11) | EVaillant | [fde1d822](https://github.com/EVaillant/lockfree-object-pool/commit/fde1d82222d3560e2312a7fb7e61208c526b9974) |
+| 2026-12-26 | [ArtisanPack-UI/design-system #233](https://github.com/ArtisanPack-UI/design-system/pull/233) | ViewFromTheBox | [291da0b6](https://github.com/ArtisanPack-UI/design-system/commit/291da0b6a1962590f1d3609a5861251a36e2b500) |
+| 2026-12-26 | [VefkHQ/vefkit #229](https://github.com/VefkHQ/vefkit/pull/229) | bycorekci | [a4aec48c](https://github.com/VefkHQ/vefkit/commit/a4aec48cfd7bce0ba8c51953bbc0d1d6aa2db613) |
+| 2026-12-26 | [VefkHQ/vefkit #230](https://github.com/VefkHQ/vefkit/pull/230) | bycorekci | [a32fa420](https://github.com/VefkHQ/vefkit/commit/a32fa420a744a5e0184b8aa05cfb29cc7fc7759b) |
+| 2026-12-26 | [VefkHQ/vefkit #231](https://github.com/VefkHQ/vefkit/pull/231) | bycorekci | [33e18c52](https://github.com/VefkHQ/vefkit/commit/33e18c52a2a655f265f251c2c1f87f555591a203) |
+| 2026-12-26 | [lucid-softworks/lumen #1290](https://github.com/lucid-softworks/lumen/pull/1290) | ImLunaHey | [4b598ec9](https://github.com/lucid-softworks/lumen/commit/4b598ec9e65247d754b7905c4eb29468459a8477) |
 | 2026-12-26 | [acl-dev/acl #414](https://github.com/acl-dev/acl/pull/414) | zhengshuxin | [522e4796](https://github.com/acl-dev/acl/commit/522e4796344ec9b8fab2d2b31e0bed54968ebdd9) |
 | 2026-12-26 | [acl-dev/acl #413](https://github.com/acl-dev/acl/pull/413) | zhengshuxin | [d180d55c](https://github.com/acl-dev/acl/commit/d180d55cb17e8d863135ac18503897cba90f63ec) |
 | 2026-12-26 | [acl-dev/acl #412](https://github.com/acl-dev/acl/pull/412) | zhengshuxin | [dd64d277](https://github.com/acl-dev/acl/commit/dd64d27715cbe642f3ddec10b38713bbb53fb087) |
