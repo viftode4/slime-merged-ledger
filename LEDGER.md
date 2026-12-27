@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**234 merged pull requests in 94 other people's public projects.**
+**238 merged pull requests in 97 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -26,6 +26,7 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 3 | [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460) |
 | [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 2 | [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846) |
 | [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
+| [EVaillant/lockfree-object-pool](https://github.com/EVaillant/lockfree-object-pool) | 2 | [Start pulls from the last page that had a free slot (fixes #5)](https://github.com/EVaillant/lockfree-object-pool/pull/12) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
 | [jaqx0r/mtail](https://github.com/jaqx0r/mtail) | 2 | [types: do not write Args into the shared type returned by LeastUpperBound](https://github.com/jaqx0r/mtail/pull/771) |
@@ -50,6 +51,7 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [clean09/hoerbild](https://github.com/clean09/hoerbild) | 1 | [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37) |
+| [codelif/hyprnotify](https://github.com/codelif/hyprnotify) | 1 | [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
@@ -57,7 +59,6 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [DelegateMQ/DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) | 1 | [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
-| [EVaillant/lockfree-object-pool](https://github.com/EVaillant/lockfree-object-pool) | 1 | [Require T: Sync for LinearOwnedReusable's Sync impl](https://github.com/EVaillant/lockfree-object-pool/pull/11) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
@@ -78,6 +79,7 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [fix(a11y): remove redundant role="button" on SoundToggle native button](https://github.com/naborajs/birthday-bloom/pull/137) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
+| [Paca-AI/paca](https://github.com/Paca-AI/paca) | 1 | [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
 | [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
@@ -95,6 +97,7 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [thomiceli/opengist](https://github.com/thomiceli/opengist) | 1 | [db: snapshot the gist before indexing it in a goroutine](https://github.com/thomiceli/opengist/pull/882) |
 | [troglobit/merecat](https://github.com/troglobit/merecat) | 1 | [base64: index decode table with unsigned char (OOB read on high bytes)](https://github.com/troglobit/merecat/pull/56) |
 | [uber/h3](https://github.com/uber/h3) | 1 | [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345) |
+| [UltiKits/UltiTools-Reborn](https://github.com/UltiKits/UltiTools-Reborn) | 1 | [Ignore build metadata when comparing versions](https://github.com/UltiKits/UltiTools-Reborn/pull/2120) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
 | [wmentor/go-magnetar](https://github.com/wmentor/go-magnetar) | 1 | [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896) |
@@ -289,6 +292,10 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-25 [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375)
 - 2026-12-25 [fix(privacy): upper-case TOKEN field type with Locale.ROOT](https://github.com/esploro-group/regulus/pull/373)
 
+### EVaillant/lockfree-object-pool
+- 2026-12-27 [Start pulls from the last page that had a free slot (fixes #5)](https://github.com/EVaillant/lockfree-object-pool/pull/12)
+- 2026-12-26 [Require T: Sync for LinearOwnedReusable's Sync impl](https://github.com/EVaillant/lockfree-object-pool/pull/11)
+
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
 - 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
@@ -375,6 +382,9 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### clean09/hoerbild
 - 2026-12-25 [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37)
 
+### codelif/hyprnotify
+- 2026-12-27 [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35)
+
 ### composefs/tar-rs
 - 2026-12-11 [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505)
 
@@ -395,9 +405,6 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### erdellll/preflight
 - 2026-12-22 [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216)
-
-### EVaillant/lockfree-object-pool
-- 2026-12-26 [Require T: Sync for LinearOwnedReusable's Sync impl](https://github.com/EVaillant/lockfree-object-pool/pull/11)
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
@@ -459,6 +466,9 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### nlordell/ethnum-rs
 - 2026-12-02 [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62)
 
+### Paca-AI/paca
+- 2026-12-27 [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191)
+
 ### PCRE2Project/pcre2
 - 2026-12-23 [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201)
 
@@ -509,6 +519,9 @@ Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### uber/h3
 - 2026-12-23 [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345)
+
+### UltiKits/UltiTools-Reborn
+- 2026-12-27 [Ignore build metadata when comparing versions](https://github.com/UltiKits/UltiTools-Reborn/pull/2120)
 
 ### vload/claude-usage-widget
 - 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)

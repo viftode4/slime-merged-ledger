@@ -1,13 +1,17 @@
 # SLIME merge receipts
 
-**201 pull requests in 79 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**205 pull requests in 82 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 234 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 238 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-27 | [EVaillant/lockfree-object-pool #12](https://github.com/EVaillant/lockfree-object-pool/pull/12) | EVaillant | [e6a9d528](https://github.com/EVaillant/lockfree-object-pool/commit/e6a9d528961b187914ad0727a469275f378d1bf8) |
+| 2026-12-27 | [Paca-AI/paca #1191](https://github.com/Paca-AI/paca/pull/1191) | pikann | [57c1ee82](https://github.com/Paca-AI/paca/commit/57c1ee82fcc7a1aa6a23785db21f8451844b1fdd) |
+| 2026-12-27 | [UltiKits/UltiTools-Reborn #2120](https://github.com/UltiKits/UltiTools-Reborn/pull/2120) | wisdommen | [ee9dab49](https://github.com/UltiKits/UltiTools-Reborn/commit/ee9dab49c71bdf563cbff399553490b5647fe673) |
+| 2026-12-27 | [codelif/hyprnotify #35](https://github.com/codelif/hyprnotify/pull/35) | codelif | [97670251](https://github.com/codelif/hyprnotify/commit/97670251d88d56a472c8aa5b2eb16fd7a12f8d61) |
 | 2026-12-27 | [jaqx0r/mtail #771](https://github.com/jaqx0r/mtail/pull/771) | jaqx0r | [cd1d1da0](https://github.com/jaqx0r/mtail/commit/cd1d1da0bda7d730a2ecb48c51013bb34ba47d53) |
 | 2026-12-27 | [jaqx0r/mtail #773](https://github.com/jaqx0r/mtail/pull/773) | jaqx0r | [4fcdab00](https://github.com/jaqx0r/mtail/commit/4fcdab00de6dcd38132397de29be3e195f0f2fff) |
 | 2026-12-27 | [lrvx/lrvx #881](https://github.com/lrvx/lrvx/pull/881) | eeiaao | [6b192891](https://github.com/lrvx/lrvx/commit/6b1928918b29b0811907b761cab5454be02bf1d1) |
