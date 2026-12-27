@@ -7,6 +7,7 @@ https://github.com/CSE3000-research-project/cse3000-research-project.github.io/p
 https://github.com/DelegateMQ/DelegateMQ/pull/52	viftode4	2026-12-23T20:36:50Z	2026-12-24T13:35:30Z	endurodave	932aea0a23cc52967eaee92ccf94a228f3c72339	yes
 https://github.com/EVaillant/lockfree-object-pool/pull/11	viftode4	2026-12-24T23:16:55Z	2026-12-26T16:20:17Z	EVaillant	fde1d82222d3560e2312a7fb7e61208c526b9974	yes
 https://github.com/EVaillant/lockfree-object-pool/pull/12	viftode4	2026-12-26T21:47:01Z	2026-12-27T11:57:09Z	EVaillant	e6a9d528961b187914ad0727a469275f378d1bf8	yes
+https://github.com/Fallrod2/Jalonne/pull/768	viftode4	2026-12-26T22:59:37Z	2026-12-27T17:27:55Z		a2985afd6dbccda736a6e590222761877b00c11e	yes
 https://github.com/FeeeeelixWong/intent-proof/pull/10	viftode4	2026-07-29T06:49:30Z	2026-07-29T09:30:06Z	FeeeeelixWong	4ef93f74067e511215d20223a1c24c5329618291	no
 https://github.com/FreeRDP/FreeRDP/pull/14488	viftode4	2026-12-05T12:15:52Z	2026-12-06T05:03:47Z	akallabeth	ec99a33501d9d7079bdf8d09bd86f6f3c790038e	no
 https://github.com/FreeRDP/FreeRDP/pull/14493	viftode4	2026-12-05T15:38:51Z	2026-12-07T13:32:34Z	akallabeth	1c617fb0a89ed28c81bcbbe0b74fd1afcc7780f8	no
@@ -86,6 +87,8 @@ https://github.com/acl-dev/acl/pull/415	viftode4	2026-12-26T10:38:00Z	2026-12-27
 https://github.com/acl-dev/acl/pull/417	viftode4	2026-12-26T14:27:01Z	2026-12-27T02:16:02Z	zhengshuxin	daa259fe859e05878f6e8598c503efb713299706	yes
 https://github.com/acl-dev/acl/pull/418	viftode4	2026-12-26T14:51:01Z	2026-12-27T02:25:17Z	zhengshuxin	e318f09b1bf8bdab6b9ce142074c4075fb9bd9f7	yes
 https://github.com/acl-dev/acl/pull/420	viftode4	2026-12-26T19:20:11Z	2026-12-27T02:23:29Z	zhengshuxin	0fa79888986f46db947f2c236c2700c4813c6d80	yes
+https://github.com/acl-dev/acl/pull/421	viftode4	2026-12-27T03:09:06Z	2026-12-27T13:56:57Z	zhengshuxin	b2460f0f0f9ce7a85fd33acac9d4699e4395157d	yes
+https://github.com/akfaiz/carryover/pull/59	viftode4	2026-12-26T10:25:50Z	2026-12-27T13:38:12Z	akfaiz	d0130cee92ffc8013672e6a489f415d047a82ba1	yes
 https://github.com/attenuo-dev/attenuo/pull/833	viftode4	2026-12-25T18:38:53Z	2026-12-25T19:22:53Z	7Mudit	90b275d16e6cff346d85ca1a31caaeb00ae3aaed	yes
 https://github.com/attenuo-dev/attenuo/pull/846	viftode4	2026-12-25T22:02:57Z	2026-12-26T01:34:57Z	7Mudit	0ca97c433e6fad7d02ccfa89b92723eea3f161cf	yes
 https://github.com/autonomous-ai/openharness/pull/6019	viftode4	2026-12-23T04:43:33Z	2026-12-24T06:21:13Z	0xdiego25	f027fce9c76eaa8ba12fb9da1f5e9f1f83cd07f8	yes
@@ -93,6 +96,7 @@ https://github.com/axiomatic-systems/Bento4/pull/1140	viftode4	2026-12-19T10:52:
 https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9	viftode4	2026-12-24T12:29:38Z	2026-12-25T04:40:38Z	blixvip	82096906abf5a261204c69ea7d4d8a6ce8f59dbc	yes
 https://github.com/camelot-dev/excalibur/pull/248	viftode4	2026-12-06T10:41:52Z	2026-12-19T13:13:29Z	bosd	97cfb541d4e35432ed107082f187af8221f4e0f1	yes
 https://github.com/clean09/hoerbild/pull/37	viftode4	2026-12-25T00:05:55Z	2026-12-25T07:20:29Z	clean09	c6d0285e844bc00ae37531393b94318e1bbd1957	yes
+https://github.com/cloudwego/sonic-rs/pull/282	viftode4	2026-12-03T09:21:08Z	2026-12-27T13:59:20Z	liuq19	7bf8d202721240f2de96b6f89c15ee96df497177	no
 https://github.com/codelif/hyprnotify/pull/35	viftode4	2026-12-25T08:41:38Z	2026-12-27T07:41:34Z	codelif	97670251d88d56a472c8aa5b2eb16fd7a12f8d61	yes
 https://github.com/composefs/tar-rs/pull/505	viftode4	2026-12-06T15:21:07Z	2026-12-11T16:39:46Z	cgwalters	31b7cc10b32214d61a21cdb7981f3f5dc58940b5	no
 https://github.com/cpan-authors/perl-Convert-ASN1/pull/87	viftode4	2026-12-07T01:56:05Z	2026-12-08T01:37:12Z	timlegge	f899f0e82d96b4311beb21318b252ceba82473e8	yes
@@ -105,6 +109,7 @@ https://github.com/dgunning/edgartools/pull/2172	viftode4	2026-12-18T11:14:15Z	2
 https://github.com/dgunning/edgartools/pull/2196	viftode4	2026-12-22T16:08:41Z	2026-12-24T19:26:35Z	dgunning	c4b6a2bb1310c70b65d16f651c394f14148ef003	yes
 https://github.com/dgunning/edgartools/pull/2232	viftode4	2026-12-24T19:49:17Z	2026-12-26T19:16:20Z	dgunning	5358cd4954229c9c53265455898c3b9008ef3f21	no
 https://github.com/dgunning/edgartools/pull/2233	viftode4	2026-12-24T20:11:03Z	2026-12-26T17:03:51Z	dgunning	d5e3a4a1ec03185d0a74ffb8b36b6a54a43f007f	no
+https://github.com/dkron-io/dkron/pull/2142	viftode4	2026-12-25T13:47:44Z	2026-12-27T17:45:45Z	vcastellm	1c2397327d0246d893ac683290f914dc92ddf3b1	yes
 https://github.com/eBay/NuRaft/pull/685	viftode4	2026-12-06T13:17:07Z	2026-12-18T00:17:22Z	greensky00	1f00a72e832c307bf959a9cf325cf7d949257031	yes
 https://github.com/erdellll/preflight/pull/216	viftode4	2026-12-22T20:39:18Z	2026-12-22T23:38:33Z	erdellll	5c9bd54daecc60f0b10b489ce80c475689b38c7a	yes
 https://github.com/esploro-group/regulus/pull/373	viftode4	2026-12-25T09:19:20Z	2026-12-25T09:25:07Z	dipankar	764467c40bf7cdd37b2b3566cb3246dc64173890	yes

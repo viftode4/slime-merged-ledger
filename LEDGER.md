@@ -1,12 +1,12 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-27 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**238 merged pull requests in 97 other people's public projects.**
+**243 merged pull requests in 101 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 30 | [acl_dns: check rdlength before reading A/AAAA rdata](https://github.com/acl-dev/acl/pull/418) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 31 | [fuzz: add libFuzzer target for DNS response unpack](https://github.com/acl-dev/acl/pull/421) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 8 | [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232) |
@@ -42,6 +42,7 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
+| [akfaiz/carryover](https://github.com/akfaiz/carryover) | 1 | [fix(library): return deep copies from Save, UpdateDevice, Catalog and MergeCatal](https://github.com/akfaiz/carryover/pull/59) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
 | [ArtisanPack-UI/design-system](https://github.com/ArtisanPack-UI/design-system) | 1 | [fix: render long whitespace runs in Markdown in linear time](https://github.com/ArtisanPack-UI/design-system/pull/233) |
 | [ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) | 1 | [Serve tools/list without OAuth keys (unblocks introspection, #45)](https://github.com/ArtyMcLabin/Gmail-MCP-Server/pull/67) |
@@ -51,14 +52,17 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [clean09/hoerbild](https://github.com/clean09/hoerbild) | 1 | [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37) |
+| [cloudwego/sonic-rs](https://github.com/cloudwego/sonic-rs) | 1 | [sonic-number: bounds-check safe swar::is_eight_digits / parse_eight_digits](https://github.com/cloudwego/sonic-rs/pull/282) |
 | [codelif/hyprnotify](https://github.com/codelif/hyprnotify) | 1 | [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35) |
 | [composefs/tar-rs](https://github.com/composefs/tar-rs) | 1 | [Accept signed-byte header checksums when reading](https://github.com/composefs/tar-rs/pull/505) |
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [curl/trurl](https://github.com/curl/trurl) | 1 | [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464) |
 | [DelegateMQ/DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) | 1 | [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52) |
+| [dkron-io/dkron](https://github.com/dkron-io/dkron) | 1 | [fix(shell): guard timeout and memory-limit flags against data race](https://github.com/dkron-io/dkron/pull/2142) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
+| [Fallrod2/Jalonne](https://github.com/Fallrod2/Jalonne) | 1 | [Say when the saved path is a symbolic link](https://github.com/Fallrod2/Jalonne/pull/768) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
@@ -107,6 +111,7 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ## Every pull request
 
 ### acl-dev/acl
+- 2026-12-27 [fuzz: add libFuzzer target for DNS response unpack](https://github.com/acl-dev/acl/pull/421)
 - 2026-12-27 [acl_dns: check rdlength before reading A/AAAA rdata](https://github.com/acl-dev/acl/pull/418)
 - 2026-12-27 [acl_xml2: keep fixed-size buffers NUL-terminated](https://github.com/acl-dev/acl/pull/420)
 - 2026-12-27 [lib_fiber dns: zero the sockaddr before copying short rdata](https://github.com/acl-dev/acl/pull/417)
@@ -355,6 +360,9 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### acassen/keepalived
 - 2026-12-15 [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784)
 
+### akfaiz/carryover
+- 2026-12-27 [fix(library): return deep copies from Save, UpdateDevice, Catalog and MergeCatalog](https://github.com/akfaiz/carryover/pull/59)
+
 ### AOMediaCodec/avm
 - 2026-12-09 [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825)
 
@@ -382,6 +390,9 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### clean09/hoerbild
 - 2026-12-25 [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37)
 
+### cloudwego/sonic-rs
+- 2026-12-27 [sonic-number: bounds-check safe swar::is_eight_digits / parse_eight_digits](https://github.com/cloudwego/sonic-rs/pull/282)
+
 ### codelif/hyprnotify
 - 2026-12-27 [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35)
 
@@ -400,11 +411,17 @@ Generated 2026-12-27 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### DelegateMQ/DelegateMQ
 - 2026-12-24 [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52)
 
+### dkron-io/dkron
+- 2026-12-27 [fix(shell): guard timeout and memory-limit flags against data race](https://github.com/dkron-io/dkron/pull/2142)
+
 ### eBay/NuRaft
 - 2026-12-18 [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685)
 
 ### erdellll/preflight
 - 2026-12-22 [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216)
+
+### Fallrod2/Jalonne
+- 2026-12-27 [Say when the saved path is a symbolic link](https://github.com/Fallrod2/Jalonne/pull/768)
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)

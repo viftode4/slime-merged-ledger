@@ -1,13 +1,16 @@
 # SLIME merge receipts
 
-**205 pull requests in 82 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**208 pull requests in 84 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 238 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 243 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-27 | [dkron-io/dkron #2142](https://github.com/dkron-io/dkron/pull/2142) | vcastellm | [1c239732](https://github.com/dkron-io/dkron/commit/1c2397327d0246d893ac683290f914dc92ddf3b1) |
+| 2026-12-27 | [acl-dev/acl #421](https://github.com/acl-dev/acl/pull/421) | zhengshuxin | [b2460f0f](https://github.com/acl-dev/acl/commit/b2460f0f0f9ce7a85fd33acac9d4699e4395157d) |
+| 2026-12-27 | [akfaiz/carryover #59](https://github.com/akfaiz/carryover/pull/59) | akfaiz | [d0130cee](https://github.com/akfaiz/carryover/commit/d0130cee92ffc8013672e6a489f415d047a82ba1) |
 | 2026-12-27 | [EVaillant/lockfree-object-pool #12](https://github.com/EVaillant/lockfree-object-pool/pull/12) | EVaillant | [e6a9d528](https://github.com/EVaillant/lockfree-object-pool/commit/e6a9d528961b187914ad0727a469275f378d1bf8) |
 | 2026-12-27 | [Paca-AI/paca #1191](https://github.com/Paca-AI/paca/pull/1191) | pikann | [57c1ee82](https://github.com/Paca-AI/paca/commit/57c1ee82fcc7a1aa6a23785db21f8451844b1fdd) |
 | 2026-12-27 | [UltiKits/UltiTools-Reborn #2120](https://github.com/UltiKits/UltiTools-Reborn/pull/2120) | wisdommen | [ee9dab49](https://github.com/UltiKits/UltiTools-Reborn/commit/ee9dab49c71bdf563cbff399553490b5647fe673) |
