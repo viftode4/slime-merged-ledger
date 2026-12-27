@@ -1,15 +1,15 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**213 merged pull requests in 89 other people's public projects.**
+**218 merged pull requests in 91 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 26 | [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
-| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 15 | [secrets: detect PyPI API tokens](https://github.com/VefkHQ/vefkit/pull/232) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 7 | [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233) |
+| [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 8 | [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
@@ -18,6 +18,7 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
+| [plutos-operating-system/plutos-os](https://github.com/plutos-operating-system/plutos-os) | 3 | [README: say the text-first loop is on by default](https://github.com/plutos-operating-system/plutos-os/pull/523) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
 | [thestk/rtaudio](https://github.com/thestk/rtaudio) | 3 | [JACK: make the xrun flags atomic](https://github.com/thestk/rtaudio/pull/500) |
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
@@ -31,7 +32,6 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
-| [plutos-operating-system/plutos-os](https://github.com/plutos-operating-system/plutos-os) | 2 | [Sheets: round halves up in the two-decimal format](https://github.com/plutos-operating-system/plutos-os/pull/521) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 2 | [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395) |
 | [surkuar/testledger](https://github.com/surkuar/testledger) | 2 | [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78) |
@@ -67,6 +67,7 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
 | [lijunzh/hunch](https://github.com/lijunzh/hunch) | 1 | [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465) |
+| [logdyhq/logdy-core](https://github.com/logdyhq/logdy-core) | 1 | [sources: guard run.paths against push listener vs info() race](https://github.com/logdyhq/logdy-core/pull/174) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
@@ -80,6 +81,7 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
 | [Sarfarosh-0/vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub) | 1 | [calculator: show a message when dividing by zero](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) |
 | [sdd-org/kiddo](https://github.com/sdd-org/kiddo) | 1 | [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640) |
+| [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | 1 | [stats: guard RoundRobinCounter with a lock](https://github.com/seaweedfs/seaweedfs/pull/14601) |
 | [servo/rust-url](https://github.com/servo/rust-url) | 1 | [Fail on '@' followed by a missing host at EOF or with empty userinfo (sc://@, sc](https://github.com/servo/rust-url/pull/1194) |
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
@@ -153,6 +155,7 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [Erdős Problem 1125 (Laczkovich): prove conjecture_holds](https://github.com/facebookresearch/atlas-lean/pull/23801)
 
 ### VefkHQ/vefkit
+- 2026-12-26 [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272)
 - 2026-12-26 [secrets: detect PyPI API tokens](https://github.com/VefkHQ/vefkit/pull/232)
 - 2026-12-26 [cli: suggest the closest option on a typo](https://github.com/VefkHQ/vefkit/pull/229)
 - 2026-12-26 [scan: do not say "clean" when no file was checked](https://github.com/VefkHQ/vefkit/pull/230)
@@ -170,6 +173,7 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
 ### dgunning/edgartools
+- 2026-12-26 [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232)
 - 2026-12-26 [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233)
 - 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
 - 2026-12-23 [Fix period_start for 52/53-week periods without a week count](https://github.com/dgunning/edgartools/pull/2170)
@@ -235,6 +239,11 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-11-29 [fix(android): fill primitive boolean/long clipboard params instead of null](https://github.com/mobile-next/mobilecli/pull/613)
 - 2026-11-28 [fix(android): find adb under ANDROID_SDK_ROOT and the Linux default SDK](https://github.com/mobile-next/mobilecli/pull/610)
 
+### plutos-operating-system/plutos-os
+- 2026-12-26 [README: say the text-first loop is on by default](https://github.com/plutos-operating-system/plutos-os/pull/523)
+- 2026-12-26 [Sheets: round halves up in the two-decimal format](https://github.com/plutos-operating-system/plutos-os/pull/521)
+- 2026-12-26 [Sheets: keep the minus sign on small negative percentages](https://github.com/plutos-operating-system/plutos-os/pull/511)
+
 ### ruby/rexml
 - 2026-12-20 [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408)
 - 2026-12-19 [Reject unescaped ]]> in text content](https://github.com/ruby/rexml/pull/409)
@@ -290,10 +299,6 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### PHPOffice/PhpSpreadsheet
 - 2026-12-11 [NumberFormat: percentage format with more than one digit group threw ArgumentCountError](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188)
 - 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
-
-### plutos-operating-system/plutos-os
-- 2026-12-26 [Sheets: round halves up in the two-decimal format](https://github.com/plutos-operating-system/plutos-os/pull/521)
-- 2026-12-26 [Sheets: keep the minus sign on small negative percentages](https://github.com/plutos-operating-system/plutos-os/pull/511)
 
 ### rtl-ai/silicon-arena
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
@@ -405,6 +410,9 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### lijunzh/hunch
 - 2026-12-26 [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465)
 
+### logdyhq/logdy-core
+- 2026-12-26 [sources: guard run.paths against push listener vs info() race](https://github.com/logdyhq/logdy-core/pull/174)
+
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
 
@@ -443,6 +451,9 @@ Generated 2026-12-26 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### sdd-org/kiddo
 - 2026-12-10 [fix: use wrapping_add for prefetch addresses in EytzingerFlexPf (#634)](https://github.com/sdd-org/kiddo/pull/640)
+
+### seaweedfs/seaweedfs
+- 2026-12-26 [stats: guard RoundRobinCounter with a lock](https://github.com/seaweedfs/seaweedfs/pull/14601)
 
 ### servo/rust-url
 - 2026-12-24 [Fail on '@' followed by a missing host at EOF or with empty userinfo (sc://@, sc://:@)](https://github.com/servo/rust-url/pull/1194)

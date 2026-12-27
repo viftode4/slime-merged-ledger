@@ -1,13 +1,17 @@
 # SLIME merge receipts
 
-**181 pull requests in 74 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**185 pull requests in 76 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 213 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 218 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-26 | [seaweedfs/seaweedfs #14601](https://github.com/seaweedfs/seaweedfs/pull/14601) | chrislusf | [fa41fc37](https://github.com/seaweedfs/seaweedfs/commit/fa41fc373f713543bf76ecb514bfd16c9a03aff4) |
+| 2026-12-26 | [logdyhq/logdy-core #174](https://github.com/logdyhq/logdy-core/pull/174) | PeterOsinski | [0f9559ad](https://github.com/logdyhq/logdy-core/commit/0f9559adf949809eb60da0518b86c1525dedce0c) |
+| 2026-12-26 | [VefkHQ/vefkit #272](https://github.com/VefkHQ/vefkit/pull/272) | bycorekci | [f77ca91e](https://github.com/VefkHQ/vefkit/commit/f77ca91e393649fec4556197d98aebccf29a7e31) |
+| 2026-12-26 | [plutos-operating-system/plutos-os #523](https://github.com/plutos-operating-system/plutos-os/pull/523) | Arunachalamkalimuthu | [25486c9d](https://github.com/plutos-operating-system/plutos-os/commit/25486c9df67132e067ef9e32a8c640b51dd9ded2) |
 | 2026-12-26 | [plutos-operating-system/plutos-os #521](https://github.com/plutos-operating-system/plutos-os/pull/521) | Arunachalamkalimuthu | [6456ee10](https://github.com/plutos-operating-system/plutos-os/commit/6456ee101dc06df452a41453f5b7191e53e20b6e) |
 | 2026-12-26 | [plutos-operating-system/plutos-os #511](https://github.com/plutos-operating-system/plutos-os/pull/511) | Arunachalamkalimuthu | [d0dc5261](https://github.com/plutos-operating-system/plutos-os/commit/d0dc5261a6023ade6ac8c09d43f1d87d8e477000) |
 | 2026-12-26 | [VefkHQ/vefkit #232](https://github.com/VefkHQ/vefkit/pull/232) | bycorekci | [94475816](https://github.com/VefkHQ/vefkit/commit/94475816d5b091806c8066eafb05db1dd1ebadf9) |
