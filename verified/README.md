@@ -1,13 +1,29 @@
 # SLIME merge receipts
 
-**185 pull requests in 76 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**201 pull requests in 79 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 218 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 234 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-27 | [jaqx0r/mtail #771](https://github.com/jaqx0r/mtail/pull/771) | jaqx0r | [cd1d1da0](https://github.com/jaqx0r/mtail/commit/cd1d1da0bda7d730a2ecb48c51013bb34ba47d53) |
+| 2026-12-27 | [jaqx0r/mtail #773](https://github.com/jaqx0r/mtail/pull/773) | jaqx0r | [4fcdab00](https://github.com/jaqx0r/mtail/commit/4fcdab00de6dcd38132397de29be3e195f0f2fff) |
+| 2026-12-27 | [lrvx/lrvx #881](https://github.com/lrvx/lrvx/pull/881) | eeiaao | [6b192891](https://github.com/lrvx/lrvx/commit/6b1928918b29b0811907b761cab5454be02bf1d1) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #523](https://github.com/MissouriMRDT/Autonomy_Software/pull/523) | targed | [b1a83e68](https://github.com/MissouriMRDT/Autonomy_Software/commit/b1a83e683b1ca0e15d91bf8cde1d967c77e19dcb) |
+| 2026-12-27 | [acl-dev/acl #418](https://github.com/acl-dev/acl/pull/418) | zhengshuxin | [e318f09b](https://github.com/acl-dev/acl/commit/e318f09b1bf8bdab6b9ce142074c4075fb9bd9f7) |
+| 2026-12-27 | [acl-dev/acl #420](https://github.com/acl-dev/acl/pull/420) | zhengshuxin | [0fa79888](https://github.com/acl-dev/acl/commit/0fa79888986f46db947f2c236c2700c4813c6d80) |
+| 2026-12-27 | [acl-dev/acl #417](https://github.com/acl-dev/acl/pull/417) | zhengshuxin | [daa259fe](https://github.com/acl-dev/acl/commit/daa259fe859e05878f6e8598c503efb713299706) |
+| 2026-12-27 | [acl-dev/acl #415](https://github.com/acl-dev/acl/pull/415) | zhengshuxin | [9a8a4ec5](https://github.com/acl-dev/acl/commit/9a8a4ec51ad4e3cab1fe3dd12c1e41b84a264d1d) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #521](https://github.com/MissouriMRDT/Autonomy_Software/pull/521) | targed | [e638d417](https://github.com/MissouriMRDT/Autonomy_Software/commit/e638d4173043a7f1f02c1725bcc76a855418bbb2) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #517](https://github.com/MissouriMRDT/Autonomy_Software/pull/517) | targed | [52d89102](https://github.com/MissouriMRDT/Autonomy_Software/commit/52d89102bb266bdef3b847e4ddc0a5ca6d0804be) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #518](https://github.com/MissouriMRDT/Autonomy_Software/pull/518) | targed | [2ebba56a](https://github.com/MissouriMRDT/Autonomy_Software/commit/2ebba56a3dcc65f72b3676c46d1d3082aa40aa62) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #520](https://github.com/MissouriMRDT/Autonomy_Software/pull/520) | targed | [d7ecebf8](https://github.com/MissouriMRDT/Autonomy_Software/commit/d7ecebf8cdd97ae6690be390ce13c8a6e48816f5) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #519](https://github.com/MissouriMRDT/Autonomy_Software/pull/519) | targed | [4d8d31f6](https://github.com/MissouriMRDT/Autonomy_Software/commit/4d8d31f68a30118cfdb29e0b582cb89853401d88) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #516](https://github.com/MissouriMRDT/Autonomy_Software/pull/516) | targed | [e9338156](https://github.com/MissouriMRDT/Autonomy_Software/commit/e93381565b0248fdf69750ca878af5acc0a6e628) |
+| 2026-12-27 | [MissouriMRDT/Autonomy_Software #522](https://github.com/MissouriMRDT/Autonomy_Software/pull/522) | targed | [a26b5347](https://github.com/MissouriMRDT/Autonomy_Software/commit/a26b5347490fd66c2747cae55e521b7d5d08e7d8) |
+| 2026-12-27 | [lijunzh/hunch #482](https://github.com/lijunzh/hunch/pull/482) | lijunzh | [1dd6912c](https://github.com/lijunzh/hunch/commit/1dd6912c025f8287ef16f01e8cc1a51274b7d1ed) |
 | 2026-12-26 | [seaweedfs/seaweedfs #14601](https://github.com/seaweedfs/seaweedfs/pull/14601) | chrislusf | [fa41fc37](https://github.com/seaweedfs/seaweedfs/commit/fa41fc373f713543bf76ecb514bfd16c9a03aff4) |
 | 2026-12-26 | [logdyhq/logdy-core #174](https://github.com/logdyhq/logdy-core/pull/174) | PeterOsinski | [0f9559ad](https://github.com/logdyhq/logdy-core/commit/0f9559adf949809eb60da0518b86c1525dedce0c) |
 | 2026-12-26 | [VefkHQ/vefkit #272](https://github.com/VefkHQ/vefkit/pull/272) | bycorekci | [f77ca91e](https://github.com/VefkHQ/vefkit/commit/f77ca91e393649fec4556197d98aebccf29a7e31) |

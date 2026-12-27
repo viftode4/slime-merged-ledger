@@ -1,15 +1,16 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-27 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**218 merged pull requests in 91 other people's public projects.**
+**234 merged pull requests in 94 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
-| [acl-dev/acl](https://github.com/acl-dev/acl) | 26 | [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414) |
+| [acl-dev/acl](https://github.com/acl-dev/acl) | 30 | [acl_dns: check rdlength before reading A/AAAA rdata](https://github.com/acl-dev/acl/pull/418) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
 | [dgunning/edgartools](https://github.com/dgunning/edgartools) | 8 | [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232) |
+| [MissouriMRDT/Autonomy_Software](https://github.com/MissouriMRDT/Autonomy_Software) | 8 | [Guard GeoPlanner config and tile cache with path-gen mutex (#466)](https://github.com/MissouriMRDT/Autonomy_Software/pull/523) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
@@ -27,6 +28,8 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
+| [jaqx0r/mtail](https://github.com/jaqx0r/mtail) | 2 | [types: do not write Args into the shared type returned by LeastUpperBound](https://github.com/jaqx0r/mtail/pull/771) |
+| [lijunzh/hunch](https://github.com/lijunzh/hunch) | 2 | [fix: give a screen size written with spaces or × its class](https://github.com/lijunzh/hunch/pull/482) |
 | [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen) | 2 | [fix(node): keep repeated response headers as separate lines](https://github.com/lucid-softworks/lumen/pull/1290) |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | 2 | [fix: find charts when the search root is a symlink](https://github.com/norwoodj/helm-docs/pull/394) |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
@@ -66,8 +69,8 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
-| [lijunzh/hunch](https://github.com/lijunzh/hunch) | 1 | [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465) |
 | [logdyhq/logdy-core](https://github.com/logdyhq/logdy-core) | 1 | [sources: guard run.paths against push listener vs info() race](https://github.com/logdyhq/logdy-core/pull/174) |
+| [lrvx/lrvx](https://github.com/lrvx/lrvx) | 1 | [PaperBroker: default fee_rate matches BacktestRunner (0.0004)](https://github.com/lrvx/lrvx/pull/881) |
 | [lxzan/gws](https://github.com/lxzan/gws) | 1 | [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172) |
 | [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to the server catalog](https://github.com/mcpHQ/awesome-mcp-servers/pull/1846) |
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
@@ -101,6 +104,10 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ## Every pull request
 
 ### acl-dev/acl
+- 2026-12-27 [acl_dns: check rdlength before reading A/AAAA rdata](https://github.com/acl-dev/acl/pull/418)
+- 2026-12-27 [acl_xml2: keep fixed-size buffers NUL-terminated](https://github.com/acl-dev/acl/pull/420)
+- 2026-12-27 [lib_fiber dns: zero the sockaddr before copying short rdata](https://github.com/acl-dev/acl/pull/417)
+- 2026-12-27 [mime_code: ignore CR/LF in base64 decode_update](https://github.com/acl-dev/acl/pull/415)
 - 2026-12-26 [rfc1035 parse_reply: zero the sockaddr before copying short A/AAAA rdata](https://github.com/acl-dev/acl/pull/414)
 - 2026-12-26 [acl_res: check rdata length before copying A and AAAA answers](https://github.com/acl-dev/acl/pull/413)
 - 2026-12-26 [lib_fiber dns: fix rdata leak and request use-after-free](https://github.com/acl-dev/acl/pull/412)
@@ -181,6 +188,16 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-21 [Add a point-in-time regression test for a restated net loss](https://github.com/dgunning/edgartools/pull/2171)
 - 2026-12-17 [test: pin the restated net loss in a 10-K/A (#2143)](https://github.com/dgunning/edgartools/pull/2148)
 - 2026-12-16 [feat(entity): read statements as of a filing date with filed_by](https://github.com/dgunning/edgartools/pull/2128)
+
+### MissouriMRDT/Autonomy_Software
+- 2026-12-27 [Guard GeoPlanner config and tile cache with path-gen mutex (#466)](https://github.com/MissouriMRDT/Autonomy_Software/pull/523)
+- 2026-12-27 [Guard state pointer reads with the state mutex (#459)](https://github.com/MissouriMRDT/Autonomy_Software/pull/521)
+- 2026-12-27 [Make ZED heading offset atomic](https://github.com/MissouriMRDT/Autonomy_Software/pull/517)
+- 2026-12-27 [Guard DriveBoard drive powers with a mutex](https://github.com/MissouriMRDT/Autonomy_Software/pull/518)
+- 2026-12-27 [Fix TOCTOU races in DeleteWaypoint, DeleteObstacle and PopNextWaypoint](https://github.com/MissouriMRDT/Autonomy_Software/pull/520)
+- 2026-12-27 [Lock m_muObstaclesMutex in AddObstacleCallback](https://github.com/MissouriMRDT/Autonomy_Software/pull/519)
+- 2026-12-27 [Make AutonomyThread IPS limit atomic](https://github.com/MissouriMRDT/Autonomy_Software/pull/516)
+- 2026-12-27 [Make the multimedia lighting state atomic (#483)](https://github.com/MissouriMRDT/Autonomy_Software/pull/522)
 
 ### radareorg/radare2
 - 2026-12-13 [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728)
@@ -279,6 +296,14 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### googleapis/google-cloud-php
 - 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
 - 2026-12-07 [fix(Jwt): throw UnexpectedValueException for non-scalar alg/kid header values](https://github.com/googleapis/google-cloud-php/pull/9918)
+
+### jaqx0r/mtail
+- 2026-12-27 [types: do not write Args into the shared type returned by LeastUpperBound](https://github.com/jaqx0r/mtail/pull/771)
+- 2026-12-27 [tailer: warn when a logpath glob ends in a wildcard](https://github.com/jaqx0r/mtail/pull/773)
+
+### lijunzh/hunch
+- 2026-12-27 [fix: give a screen size written with spaces or × its class](https://github.com/lijunzh/hunch/pull/482)
+- 2026-12-26 [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465)
 
 ### lucid-softworks/lumen
 - 2026-12-26 [fix(node): keep repeated response headers as separate lines](https://github.com/lucid-softworks/lumen/pull/1290)
@@ -407,11 +432,11 @@ Generated 2026-12-27 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### lieff/minimp4
 - 2026-12-12 [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63)
 
-### lijunzh/hunch
-- 2026-12-26 [fix: keep a dot in a bracketed release group at the end](https://github.com/lijunzh/hunch/pull/465)
-
 ### logdyhq/logdy-core
 - 2026-12-26 [sources: guard run.paths against push listener vs info() race](https://github.com/logdyhq/logdy-core/pull/174)
+
+### lrvx/lrvx
+- 2026-12-27 [PaperBroker: default fee_rate matches BacktestRunner (0.0004)](https://github.com/lrvx/lrvx/pull/881)
 
 ### lxzan/gws
 - 2026-12-08 [Fix data race: NewClient/RunTLS mutate shared *tls.Config](https://github.com/lxzan/gws/pull/172)
