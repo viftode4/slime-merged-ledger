@@ -1,15 +1,15 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-28 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**250 merged pull requests in 105 other people's public projects.**
+**252 merged pull requests in 106 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 31 | [fuzz: add libFuzzer target for DNS response unpack](https://github.com/acl-dev/acl/pull/421) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 9 | [fix(documents): a header over part of the columns is not the table caption (#219](https://github.com/dgunning/edgartools/pull/2203) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 10 | [fix(earnings): balance_sheet returns the statement, not a non-statement table (#](https://github.com/dgunning/edgartools/pull/2249) |
 | [MissouriMRDT/Autonomy_Software](https://github.com/MissouriMRDT/Autonomy_Software) | 8 | [Guard GeoPlanner config and tile cache with path-gen mutex (#466)](https://github.com/MissouriMRDT/Autonomy_Software/pull/523) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
@@ -49,6 +49,7 @@ Generated 2026-12-28 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [fix(doctor): redact x-goog-api-key headers and key= query values in errors](https://github.com/AryanPatelx/free-model-aggregator/pull/103) |
 | [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1 | [ci: fix backend-cache sparse-checkout pattern](https://github.com/autonomous-ai/openharness/pull/6019) |
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
+| [bakito/adguardhome-sync](https://github.com/bakito/adguardhome-sync) | 1 | [Guard the in-memory log history with a mutex](https://github.com/bakito/adguardhome-sync/pull/1062) |
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [CHAPIBUNNY/repolens](https://github.com/CHAPIBUNNY/repolens) | 1 | [Add Rust import graph: mod, use crate/self/super, workspace crates](https://github.com/CHAPIBUNNY/repolens/pull/94) |
@@ -192,6 +193,7 @@ Generated 2026-12-28 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
 ### dgunning/edgartools
+- 2026-12-28 [fix(earnings): balance_sheet returns the statement, not a non-statement table (#2216)](https://github.com/dgunning/edgartools/pull/2249)
 - 2026-12-27 [fix(documents): a header over part of the columns is not the table caption (#2195)](https://github.com/dgunning/edgartools/pull/2203)
 - 2026-12-26 [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232)
 - 2026-12-26 [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233)
@@ -387,6 +389,9 @@ Generated 2026-12-28 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### axiomatic-systems/Bento4
 - 2026-12-22 [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140)
+
+### bakito/adguardhome-sync
+- 2026-12-28 [Guard the in-memory log history with a mutex](https://github.com/bakito/adguardhome-sync/pull/1062)
 
 ### blixtrade/pumpfun-graduation-tracker
 - 2026-12-25 [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9)

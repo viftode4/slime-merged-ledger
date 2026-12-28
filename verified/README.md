@@ -1,13 +1,15 @@
 # SLIME merge receipts
 
-**214 pull requests in 88 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**216 pull requests in 89 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 250 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 252 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-28 | [dgunning/edgartools #2249](https://github.com/dgunning/edgartools/pull/2249) | dgunning | [5925d0c7](https://github.com/dgunning/edgartools/commit/5925d0c7af71f025acb002fe7e5657821007d972) |
+| 2026-12-28 | [bakito/adguardhome-sync #1062](https://github.com/bakito/adguardhome-sync/pull/1062) | bakito | [60a1aafc](https://github.com/bakito/adguardhome-sync/commit/60a1aafc039efe6182846e44723c911337685f18) |
 | 2026-12-28 | [greencoda/tasq #10](https://github.com/greencoda/tasq/pull/10) | greencoda | [91ea493f](https://github.com/greencoda/tasq/commit/91ea493fe7aa59b58438abc982b37ac941a2be94) |
 | 2026-12-28 | [CHAPIBUNNY/repolens #94](https://github.com/CHAPIBUNNY/repolens/pull/94) | CHAPIBUNNY | [0fdc8a63](https://github.com/CHAPIBUNNY/repolens/commit/0fdc8a6316e2c36bee704ffcc62f2c23f0c07fb4) |
 | 2026-12-28 | [esploro-group/regulus #388](https://github.com/esploro-group/regulus/pull/388) | dipankar | [e01626fa](https://github.com/esploro-group/regulus/commit/e01626fa135dc6a2c27ca468df0b5a4dbb1bd85b) |
