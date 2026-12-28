@@ -1,15 +1,15 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-27 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-28 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**243 merged pull requests in 101 other people's public projects.**
+**244 merged pull requests in 101 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 31 | [fuzz: add libFuzzer target for DNS response unpack](https://github.com/acl-dev/acl/pull/421) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 8 | [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 9 | [fix(documents): a header over part of the columns is not the table caption (#219](https://github.com/dgunning/edgartools/pull/2203) |
 | [MissouriMRDT/Autonomy_Software](https://github.com/MissouriMRDT/Autonomy_Software) | 8 | [Guard GeoPlanner config and tile cache with path-gen mutex (#466)](https://github.com/MissouriMRDT/Autonomy_Software/pull/523) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
@@ -188,6 +188,7 @@ Generated 2026-12-27 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
 ### dgunning/edgartools
+- 2026-12-27 [fix(documents): a header over part of the columns is not the table caption (#2195)](https://github.com/dgunning/edgartools/pull/2203)
 - 2026-12-26 [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232)
 - 2026-12-26 [fix(earnings): don't take a share unit from an earlier table's caption (#2225)](https://github.com/dgunning/edgartools/pull/2233)
 - 2026-12-24 [Scale share counts only when the filing states a share unit](https://github.com/dgunning/edgartools/pull/2196)
