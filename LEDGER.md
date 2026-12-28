@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-28 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**245 merged pull requests in 102 other people's public projects.**
+**250 merged pull requests in 105 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -16,6 +16,7 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
+| [esploro-group/regulus](https://github.com/esploro-group/regulus) | 4 | [Use Locale.ROOT for cost model names and reject bad usage (#334)](https://github.com/esploro-group/regulus/pull/388) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
 | [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
@@ -25,7 +26,6 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [wader/fq](https://github.com/wader/fq) | 3 | [elf: don't divide by zero on section entsize 0](https://github.com/wader/fq/pull/1454) |
 | [ZaxbyHub/ragappv3](https://github.com/ZaxbyHub/ragappv3) | 3 | [fix(regex): replace planner fence regex with a linear scanner](https://github.com/ZaxbyHub/ragappv3/pull/1460) |
 | [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 2 | [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846) |
-| [esploro-group/regulus](https://github.com/esploro-group/regulus) | 2 | [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375) |
 | [EVaillant/lockfree-object-pool](https://github.com/EVaillant/lockfree-object-pool) | 2 | [Start pulls from the last page that had a free slot (fixes #5)](https://github.com/EVaillant/lockfree-object-pool/pull/12) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
@@ -51,6 +51,7 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [axiomatic-systems/Bento4](https://github.com/axiomatic-systems/Bento4) | 1 | [Fix NULL trex dereference in CreateFragmentHandler when mvex is absent](https://github.com/axiomatic-systems/Bento4/pull/1140) |
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
+| [CHAPIBUNNY/repolens](https://github.com/CHAPIBUNNY/repolens) | 1 | [Add Rust import graph: mod, use crate/self/super, workspace crates](https://github.com/CHAPIBUNNY/repolens/pull/94) |
 | [clean09/hoerbild](https://github.com/clean09/hoerbild) | 1 | [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37) |
 | [cloudwego/sonic-rs](https://github.com/cloudwego/sonic-rs) | 1 | [sonic-number: bounds-check safe swar::is_eight_digits / parse_eight_digits](https://github.com/cloudwego/sonic-rs/pull/282) |
 | [codelif/hyprnotify](https://github.com/codelif/hyprnotify) | 1 | [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35) |
@@ -67,6 +68,7 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [goshs-labs/goshs](https://github.com/goshs-labs/goshs) | 1 | [sftpserver: keep authorized keys local to Start instead of a package global](https://github.com/goshs-labs/goshs/pull/412) |
+| [greencoda/tasq](https://github.com/greencoda/tasq) | 1 | [consumer: read activeTasks under activeMutex](https://github.com/greencoda/tasq/pull/10) |
 | [ithewei/libhv](https://github.com/ithewei/libhv) | 1 | [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936) |
 | [jemalloc/jemalloc](https://github.com/jemalloc/jemalloc) | 1 | [Test concurrent base edata stats updates](https://github.com/jemalloc/jemalloc/pull/3105) |
 | [jkaberg/pyBYD](https://github.com/jkaberg/pyBYD) | 1 | [Send commandPwd with battery heat when a PIN is set (#130)](https://github.com/jkaberg/pyBYD/pull/131) |
@@ -94,6 +96,7 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [servo/rust-url](https://github.com/servo/rust-url) | 1 | [Fail on '@' followed by a missing host at EOF or with empty userinfo (sc://@, sc](https://github.com/servo/rust-url/pull/1194) |
 | [ShashankS1011/Annapurna](https://github.com/ShashankS1011/Annapurna) | 1 | [Read Unicode vulgar fractions in RecipeScalerUtil](https://github.com/ShashankS1011/Annapurna/pull/185) |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1 | [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628) |
+| [stablyai/orca](https://github.com/stablyai/orca) | 1 | [fix(mobile): copy the whole grapheme at a selection handle](https://github.com/stablyai/orca/pull/88675) |
 | [stan-dev/stan](https://github.com/stan-dev/stan) | 1 | [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465) |
 | [symfony/symfony](https://github.com/symfony/symfony) | 1 | [[Yaml] Throw ParseException when a merge key's anchored block is not a mapping](https://github.com/symfony/symfony/pull/68862) |
 | [teimurjan/blazediff](https://github.com/teimurjan/blazediff) | 1 | [fix(simd): check slice lengths in compare_pixels in release builds](https://github.com/teimurjan/blazediff/pull/133) |
@@ -249,6 +252,12 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [tests: locate libgoblin.rlib without assuming the build directory layout](https://github.com/m4b/goblin/pull/565)
 - 2026-12-06 [CI: build win32 as a target of the x86_64 host](https://github.com/m4b/goblin/pull/564)
 
+### esploro-group/regulus
+- 2026-12-28 [Use Locale.ROOT for cost model names and reject bad usage (#334)](https://github.com/esploro-group/regulus/pull/388)
+- 2026-12-28 [docs(compliance): correct SS1/23 principle titles and SYSC 9 retention citations](https://github.com/esploro-group/regulus/pull/389)
+- 2026-12-25 [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375)
+- 2026-12-25 [fix(privacy): upper-case TOKEN field type with Locale.ROOT](https://github.com/esploro-group/regulus/pull/373)
+
 ### FreeRDP/FreeRDP
 - 2026-12-07 [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493)
 - 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
@@ -294,10 +303,6 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### attenuo-dev/attenuo
 - 2026-12-26 [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846)
 - 2026-12-25 [docs: add a glossary page](https://github.com/attenuo-dev/attenuo/pull/833)
-
-### esploro-group/regulus
-- 2026-12-25 [fix(llm): match retryable errors with Locale.ROOT](https://github.com/esploro-group/regulus/pull/375)
-- 2026-12-25 [fix(privacy): upper-case TOKEN field type with Locale.ROOT](https://github.com/esploro-group/regulus/pull/373)
 
 ### EVaillant/lockfree-object-pool
 - 2026-12-27 [Start pulls from the last page that had a free slot (fixes #5)](https://github.com/EVaillant/lockfree-object-pool/pull/12)
@@ -389,6 +394,9 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### camelot-dev/excalibur
 - 2026-12-19 [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248)
 
+### CHAPIBUNNY/repolens
+- 2026-12-28 [Add Rust import graph: mod, use crate/self/super, workspace crates](https://github.com/CHAPIBUNNY/repolens/pull/94)
+
 ### clean09/hoerbild
 - 2026-12-25 [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37)
 
@@ -436,6 +444,9 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### goshs-labs/goshs
 - 2026-12-26 [sftpserver: keep authorized keys local to Start instead of a package global](https://github.com/goshs-labs/goshs/pull/412)
+
+### greencoda/tasq
+- 2026-12-28 [consumer: read activeTasks under activeMutex](https://github.com/greencoda/tasq/pull/10)
 
 ### ithewei/libhv
 - 2026-12-10 [http: fix heap over-read in parse_query_params after an empty key](https://github.com/ithewei/libhv/pull/936)
@@ -517,6 +528,9 @@ Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### ShisatoYano/AutonomousVehicleControlBeginnersGuide
 - 2026-12-20 [fix(mapping): place points on a decimal cell border in the cell they start](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/628)
+
+### stablyai/orca
+- 2026-12-28 [fix(mobile): copy the whole grapheme at a selection handle](https://github.com/stablyai/orca/pull/88675)
 
 ### stan-dev/stan
 - 2026-12-01 [Make concurrent_writer::continue_writing_ atomic (fixes #3464)](https://github.com/stan-dev/stan/pull/3465)

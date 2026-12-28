@@ -1,13 +1,18 @@
 # SLIME merge receipts
 
-**209 pull requests in 85 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**214 pull requests in 88 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 245 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 250 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-28 | [greencoda/tasq #10](https://github.com/greencoda/tasq/pull/10) | greencoda | [91ea493f](https://github.com/greencoda/tasq/commit/91ea493fe7aa59b58438abc982b37ac941a2be94) |
+| 2026-12-28 | [CHAPIBUNNY/repolens #94](https://github.com/CHAPIBUNNY/repolens/pull/94) | CHAPIBUNNY | [0fdc8a63](https://github.com/CHAPIBUNNY/repolens/commit/0fdc8a6316e2c36bee704ffcc62f2c23f0c07fb4) |
+| 2026-12-28 | [esploro-group/regulus #388](https://github.com/esploro-group/regulus/pull/388) | dipankar | [e01626fa](https://github.com/esploro-group/regulus/commit/e01626fa135dc6a2c27ca468df0b5a4dbb1bd85b) |
+| 2026-12-28 | [esploro-group/regulus #389](https://github.com/esploro-group/regulus/pull/389) | dipankar | [9e7761ef](https://github.com/esploro-group/regulus/commit/9e7761ef4dd32add9361bfaa51a2faeac956c546) |
+| 2026-12-28 | [stablyai/orca #88675](https://github.com/stablyai/orca/pull/88675) | nwparker | [5d012223](https://github.com/stablyai/orca/commit/5d0122239f34e74ee457d3ad0223fb4c4638ead2) |
 | 2026-12-28 | [ys-ll/uniterm #2019](https://github.com/ys-ll/uniterm/pull/2019) | ys-ll | [1eac6d7d](https://github.com/ys-ll/uniterm/commit/1eac6d7d88b55a4527d0f6951e7bf9057a4a40d3) |
 | 2026-12-27 | [dkron-io/dkron #2142](https://github.com/dkron-io/dkron/pull/2142) | vcastellm | [1c239732](https://github.com/dkron-io/dkron/commit/1c2397327d0246d893ac683290f914dc92ddf3b1) |
 | 2026-12-27 | [acl-dev/acl #421](https://github.com/acl-dev/acl/pull/421) | zhengshuxin | [b2460f0f](https://github.com/acl-dev/acl/commit/b2460f0f0f9ce7a85fd33acac9d4699e4395157d) |
