@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-28 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-28 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**244 merged pull requests in 101 other people's public projects.**
+**245 merged pull requests in 102 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -105,6 +105,7 @@ Generated 2026-12-28 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
 | [wmentor/go-magnetar](https://github.com/wmentor/go-magnetar) | 1 | [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896) |
+| [ys-ll/uniterm](https://github.com/ys-ll/uniterm) | 1 | [fix(store): guard lastSavedHash in SettingsStore.Load](https://github.com/ys-ll/uniterm/pull/2019) |
 | [zeromq/czmq](https://github.com/zeromq/czmq) | 1 | [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339) |
 | [zherczeg/sljit](https://github.com/zherczeg/sljit) | 1 | [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387) |
 
@@ -549,6 +550,9 @@ Generated 2026-12-28 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### wmentor/go-magnetar
 - 2026-12-25 [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896)
+
+### ys-ll/uniterm
+- 2026-12-28 [fix(store): guard lastSavedHash in SettingsStore.Load](https://github.com/ys-ll/uniterm/pull/2019)
 
 ### zeromq/czmq
 - 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)
