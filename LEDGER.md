@@ -1,15 +1,15 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-29 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**252 merged pull requests in 106 other people's public projects.**
+**257 merged pull requests in 108 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
 | [acl-dev/acl](https://github.com/acl-dev/acl) | 31 | [fuzz: add libFuzzer target for DNS response unpack](https://github.com/acl-dev/acl/pull/421) |
 | [facebookresearch/atlas-lean](https://github.com/facebookresearch/atlas-lean) | 24 | [Disprove the Alon-Friedland-Kalai conjecture for k = 6 (265 vertices, 1326 edges](https://github.com/facebookresearch/atlas-lean/pull/26185) |
 | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) | 16 | [lint: warn on a permissions.defaultMode that Claude Code ignores](https://github.com/VefkHQ/vefkit/pull/272) |
-| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 10 | [fix(earnings): balance_sheet returns the statement, not a non-statement table (#](https://github.com/dgunning/edgartools/pull/2249) |
+| [dgunning/edgartools](https://github.com/dgunning/edgartools) | 12 | [Raise when EFTS returns filings for other 8-K items (#2207)](https://github.com/dgunning/edgartools/pull/2254) |
 | [MissouriMRDT/Autonomy_Software](https://github.com/MissouriMRDT/Autonomy_Software) | 8 | [Guard GeoPlanner config and tile cache with path-gen mutex (#466)](https://github.com/MissouriMRDT/Autonomy_Software/pull/523) |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 7 | [Reject BFS b+trees deeper than 32 levels ##fs](https://github.com/radareorg/radare2/pull/27728) |
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
@@ -41,6 +41,7 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [surkuar/testledger](https://github.com/surkuar/testledger) | 2 | [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78) |
 | [sx4im/skillcheck](https://github.com/sx4im/skillcheck) | 2 | [Report max_tokens when Anthropic returns no text](https://github.com/sx4im/skillcheck/pull/164) |
 | [vlang/v](https://github.com/vlang/v) | 2 | [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218) |
+| [zeromq/czmq](https://github.com/zeromq/czmq) | 2 | [Problem: zosc_frommem reads past the buffer on malformed input](https://github.com/zeromq/czmq/pull/2343) |
 | [acassen/keepalived](https://github.com/acassen/keepalived) | 1 | [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784) |
 | [akfaiz/carryover](https://github.com/akfaiz/carryover) | 1 | [fix(library): return deep copies from Save, UpdateDevice, Catalog and MergeCatal](https://github.com/akfaiz/carryover/pull/59) |
 | [AOMediaCodec/avm](https://github.com/AOMediaCodec/avm) | 1 | [Initialize wedge masks once per process (fixes #5416)](https://github.com/AOMediaCodec/avm/pull/5825) |
@@ -60,6 +61,7 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [cpan-authors/perl-Convert-ASN1](https://github.com/cpan-authors/perl-Convert-ASN1) | 1 | [Reject zero-length INTEGER on decode (uninitialized warning, decodes as 0)](https://github.com/cpan-authors/perl-Convert-ASN1/pull/87) |
 | [CSE3000-research-project/cse3000-research-project.github.io](https://github.com/CSE3000-research-project/cse3000-research-project.github.io) | 1 | [Added Group 43 to the repo](https://github.com/CSE3000-research-project/cse3000-research-project.github.io/pull/518) |
 | [curl/trurl](https://github.com/curl/trurl) | 1 | [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464) |
+| [Dedsecproject/worklog](https://github.com/Dedsecproject/worklog) | 1 | [Fix panic on whitespace-only editor setting](https://github.com/Dedsecproject/worklog/pull/15) |
 | [DelegateMQ/DelegateMQ](https://github.com/DelegateMQ/DelegateMQ) | 1 | [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52) |
 | [dkron-io/dkron](https://github.com/dkron-io/dkron) | 1 | [fix(shell): guard timeout and memory-limit flags against data race](https://github.com/dkron-io/dkron/pull/2142) |
 | [eBay/NuRaft](https://github.com/eBay/NuRaft) | 1 | [Fix data race on peer::config_ (#684)](https://github.com/eBay/NuRaft/pull/685) |
@@ -84,6 +86,7 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [mertkayacs/jevalt](https://github.com/mertkayacs/jevalt) | 1 | [fix(cli): refuse serve ports outside 1 to 65535 before the model loads](https://github.com/mertkayacs/jevalt/pull/46) |
 | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) | 1 | [Print help without optional dependencies](https://github.com/modelpath-dev/Facematch/pull/5) |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [fix(a11y): remove redundant role="button" on SoundToggle native button](https://github.com/naborajs/birthday-bloom/pull/137) |
+| [neul-labs/ormai](https://github.com/neul-labs/ormai) | 1 | [fix(store): rewrite JSONL audit log atomically in delete_before](https://github.com/neul-labs/ormai/pull/177) |
 | [nirholas/UCAI](https://github.com/nirholas/UCAI) | 1 | [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8) |
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [Paca-AI/paca](https://github.com/Paca-AI/paca) | 1 | [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191) |
@@ -110,7 +113,6 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
 | [wmentor/go-magnetar](https://github.com/wmentor/go-magnetar) | 1 | [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896) |
 | [ys-ll/uniterm](https://github.com/ys-ll/uniterm) | 1 | [fix(store): guard lastSavedHash in SettingsStore.Load](https://github.com/ys-ll/uniterm/pull/2019) |
-| [zeromq/czmq](https://github.com/zeromq/czmq) | 1 | [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339) |
 | [zherczeg/sljit](https://github.com/zherczeg/sljit) | 1 | [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387) |
 
 ## Every pull request
@@ -193,6 +195,8 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-19 [secrets: bound generic-secret and url-credentials scans (quadratic backtracking)](https://github.com/VefkHQ/vefkit/pull/135)
 
 ### dgunning/edgartools
+- 2026-12-28 [Raise when EFTS returns filings for other 8-K items (#2207)](https://github.com/dgunning/edgartools/pull/2254)
+- 2026-12-28 [fix(earnings): leave "Inc/(Dec)" change columns out of facts (#2182)](https://github.com/dgunning/edgartools/pull/2267)
 - 2026-12-28 [fix(earnings): balance_sheet returns the statement, not a non-statement table (#2216)](https://github.com/dgunning/edgartools/pull/2249)
 - 2026-12-27 [fix(documents): a header over part of the columns is not the table caption (#2195)](https://github.com/dgunning/edgartools/pull/2203)
 - 2026-12-26 [fix(earnings): a share unit does not rescale dollar amounts (#2226)](https://github.com/dgunning/edgartools/pull/2232)
@@ -366,6 +370,10 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-13 [net.websocket: use crypto.rand for masking keys, nonces and ids (thread safe)](https://github.com/vlang/v/pull/33218)
 - 2026-12-13 [net: take TcpConn by reference in read, read_ptr and wait_for_read](https://github.com/vlang/v/pull/33217)
 
+### zeromq/czmq
+- 2026-12-28 [Problem: zosc_frommem reads past the buffer on malformed input](https://github.com/zeromq/czmq/pull/2343)
+- 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)
+
 ### acassen/keepalived
 - 2026-12-15 [parser: fix stack buffer overflow in read_decimal_unsigned_long_func](https://github.com/acassen/keepalived/pull/2784)
 
@@ -422,6 +430,9 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### curl/trurl
 - 2026-12-16 [trurl: do not free the options before verify() returns](https://github.com/curl/trurl/pull/464)
+
+### Dedsecproject/worklog
+- 2026-12-28 [Fix panic on whitespace-only editor setting](https://github.com/Dedsecproject/worklog/pull/15)
 
 ### DelegateMQ/DelegateMQ
 - 2026-12-24 [Timer::ProcessTimers(): fix data race on the fell-behind counter (#50)](https://github.com/DelegateMQ/DelegateMQ/pull/52)
@@ -494,6 +505,9 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### naborajs/birthday-bloom
 - 2026-12-25 [fix(a11y): remove redundant role="button" on SoundToggle native button](https://github.com/naborajs/birthday-bloom/pull/137)
+
+### neul-labs/ormai
+- 2026-12-28 [fix(store): rewrite JSONL audit log atomically in delete_before](https://github.com/neul-labs/ormai/pull/177)
 
 ### nirholas/UCAI
 - 2026-09-14 [fix: align x402 resource middleware payload](https://github.com/nirholas/UCAI/pull/8)
@@ -572,9 +586,6 @@ Generated 2026-12-28 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### ys-ll/uniterm
 - 2026-12-28 [fix(store): guard lastSavedHash in SettingsStore.Load](https://github.com/ys-ll/uniterm/pull/2019)
-
-### zeromq/czmq
-- 2026-12-19 [Problem: zsys logging and zclock_timestr/zclock_log use localtime ()](https://github.com/zeromq/czmq/pull/2339)
 
 ### zherczeg/sljit
 - 2026-12-19 [Publish compiler_initialized with release/acquire when C11 atomics exist](https://github.com/zherczeg/sljit/pull/387)
