@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-29 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-29 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**257 merged pull requests in 108 other people's public projects.**
+**258 merged pull requests in 109 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -110,6 +110,7 @@ Generated 2026-12-29 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [uber/h3](https://github.com/uber/h3) | 1 | [Round with integers in _upAp7 and _upAp7r (faster latLngToCell)](https://github.com/uber/h3/pull/1345) |
 | [UltiKits/UltiTools-Reborn](https://github.com/UltiKits/UltiTools-Reborn) | 1 | [Ignore build metadata when comparing versions](https://github.com/UltiKits/UltiTools-Reborn/pull/2120) |
 | [vload/claude-usage-widget](https://github.com/vload/claude-usage-widget) | 1 | [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1) |
+| [wind-c/comqtt](https://github.com/wind-c/comqtt) | 1 | [fix(raft/etcd): read the proposal channels before starting the proposal goroutin](https://github.com/wind-c/comqtt/pull/240) |
 | [winstonajr/mestrion](https://github.com/winstonajr/mestrion) | 1 | [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90) |
 | [wmentor/go-magnetar](https://github.com/wmentor/go-magnetar) | 1 | [fix(agent): do not panic in TrimMessages on empty history](https://github.com/wmentor/go-magnetar/pull/896) |
 | [ys-ll/uniterm](https://github.com/ys-ll/uniterm) | 1 | [fix(store): guard lastSavedHash in SettingsStore.Load](https://github.com/ys-ll/uniterm/pull/2019) |
@@ -577,6 +578,9 @@ Generated 2026-12-29 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### vload/claude-usage-widget
 - 2026-02-17 [Replace browser scraping with Claude Code OAuth API](https://github.com/vload/claude-usage-widget/pull/1)
+
+### wind-c/comqtt
+- 2026-12-29 [fix(raft/etcd): read the proposal channels before starting the proposal goroutine](https://github.com/wind-c/comqtt/pull/240)
 
 ### winstonajr/mestrion
 - 2026-12-20 [test(backup): cover skipped cache and log paths in archives](https://github.com/winstonajr/mestrion/pull/90)
