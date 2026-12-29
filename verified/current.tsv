@@ -150,6 +150,7 @@ https://github.com/facebookresearch/atlas-lean/pull/25458	viftode4	2026-12-07T16
 https://github.com/facebookresearch/atlas-lean/pull/26185	viftode4	2026-12-07T21:34:19Z	2026-12-22T11:52:58Z	VivienCabannes	13efba8260e3847af160c93dd245652c0a6c21d0	yes
 https://github.com/fraunhoferhhi/vvenc/pull/1035	viftode4	2026-12-01T12:34:26Z	2026-12-03T10:34:35Z	adamjw24	30f564290abff20a66b8c655026a1404b8541951	no
 https://github.com/fraunhoferhhi/vvenc/pull/1036	viftode4	2026-12-01T16:04:25Z	2026-12-02T15:04:29Z	adamjw24	5f597cc3e664b9907b1ae2222e80fdeae1fb424c	no
+https://github.com/google-deepmind/formal-conjectures/pull/10641	viftode4	2026-12-15T23:43:19Z	2026-12-29T14:31:50Z	mo271	b3f74032089e6fd903462c297f4f5ce28d00cfb9	yes
 https://github.com/google-deepmind/formal-conjectures/pull/9452	viftode4	2026-12-07T03:35:09Z	2026-12-23T15:54:02Z	mo271	774e9d59b9a059222776b9af942a064042b3865c	yes
 https://github.com/googleapis/google-cloud-php/pull/9917	viftode4	2026-12-06T21:27:15Z	2026-12-09T00:23:09Z	bshaffer	40ec1cfd8f4147f6b83aa1dd079f492e413bd0d7	yes
 https://github.com/googleapis/google-cloud-php/pull/9918	viftode4	2026-12-07T05:36:48Z	2026-12-07T22:48:31Z	bshaffer	3a2a26d34e71b37665ca0e92c82ad041320d5360	yes
@@ -158,6 +159,7 @@ https://github.com/goravel/framework/pull/1647	viftode4	2026-12-06T18:27:27Z	202
 https://github.com/goravel/framework/pull/1648	viftode4	2026-12-06T18:27:29Z	2026-12-07T07:19:33Z	hwbrzzl	c55d94254cc678143e85eae156e5bbc53ebf9ad8	yes
 https://github.com/goravel/framework/pull/1655	viftode4	2026-12-07T17:52:27Z	2026-12-08T07:41:32Z	hwbrzzl	c48d5aab413838be3db8ff4687d55e661784457b	yes
 https://github.com/goravel/framework/pull/1656	viftode4	2026-12-07T18:24:43Z	2026-12-08T07:42:08Z	hwbrzzl	1f6f78208e042212123820c5fe69f447fb9fd64d	yes
+https://github.com/goravel/framework/pull/1672	viftode4	2026-12-27T23:24:59Z	2026-12-29T12:42:22Z	hwbrzzl	d8a31ccd3a510e1ee08f70b5189af6687d05d18a	yes
 https://github.com/goshs-labs/goshs/pull/412	viftode4	2026-12-26T03:30:50Z	2026-12-26T08:05:12Z	patrickhener	29df834521f6847fee6e0c70c7c95f07787a49d4	yes
 https://github.com/greencoda/tasq/pull/10	viftode4	2026-12-26T10:22:14Z	2026-12-28T12:16:17Z	greencoda	91ea493fe7aa59b58438abc982b37ac941a2be94	yes
 https://github.com/ithewei/libhv/pull/936	viftode4	2026-12-02T21:38:41Z	2026-12-10T10:22:21Z	ithewei	d335d27aa3449fd21c67eb95eec98a76d43a27db	yes

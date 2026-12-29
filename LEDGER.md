@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-29 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**259 merged pull requests in 110 other people's public projects.**
+**261 merged pull requests in 110 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -15,10 +15,10 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [HygieneLabs/hygieneMojo](https://github.com/HygieneLabs/hygieneMojo) | 6 | [fix: warn when every project MCP server is enabled](https://github.com/HygieneLabs/hygieneMojo/pull/248) |
 | [obgm/libcoap](https://github.com/obgm/libcoap) | 6 | [OSCORE: cache Echo challenge in last_resp_pdu](https://github.com/obgm/libcoap/pull/2368) |
 | [phpseclib/phpseclib](https://github.com/phpseclib/phpseclib) | 6 | [[3.0] BigInteger: isPrime(2) is true, and negating 0 gives 0 on every engine](https://github.com/phpseclib/phpseclib/pull/2373) |
+| [goravel/framework](https://github.com/goravel/framework) | 5 | [fix(grpc): guard the server field and its options with a mutex](https://github.com/goravel/framework/pull/1672) |
 | [m4b/goblin](https://github.com/m4b/goblin) | 5 | [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561) |
 | [esploro-group/regulus](https://github.com/esploro-group/regulus) | 4 | [Use Locale.ROOT for cost model names and reject bad usage (#334)](https://github.com/esploro-group/regulus/pull/388) |
 | [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) | 4 | [[winpr,synch] fix timer queue list handling](https://github.com/FreeRDP/FreeRDP/pull/14493) |
-| [goravel/framework](https://github.com/goravel/framework) | 4 | [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656) |
 | [mobile-next/mobilecli](https://github.com/mobile-next/mobilecli) | 3 | [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625) |
 | [plutos-operating-system/plutos-os](https://github.com/plutos-operating-system/plutos-os) | 3 | [README: say the text-first loop is on by default](https://github.com/plutos-operating-system/plutos-os/pull/523) |
 | [ruby/rexml](https://github.com/ruby/rexml) | 3 | [Reject attributes with no whitespace between them](https://github.com/ruby/rexml/pull/408) |
@@ -28,6 +28,7 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | 2 | [docs(research): cite ChainCaps on permission laundering by composition](https://github.com/attenuo-dev/attenuo/pull/846) |
 | [EVaillant/lockfree-object-pool](https://github.com/EVaillant/lockfree-object-pool) | 2 | [Start pulls from the last page that had a free slot (fixes #5)](https://github.com/EVaillant/lockfree-object-pool/pull/12) |
 | [fraunhoferhhi/vvenc](https://github.com/fraunhoferhhi/vvenc) | 2 | [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035) |
+| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 2 | [Add open question on primes 2^L-1-2^j-2^k](https://github.com/google-deepmind/formal-conjectures/pull/10641) |
 | [googleapis/google-cloud-php](https://github.com/googleapis/google-cloud-php) | 2 | [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917) |
 | [jaqx0r/mtail](https://github.com/jaqx0r/mtail) | 2 | [types: do not write Args into the shared type returned by LeastUpperBound](https://github.com/jaqx0r/mtail/pull/771) |
 | [lijunzh/hunch](https://github.com/lijunzh/hunch) | 2 | [fix: give a screen size written with spaces or × its class](https://github.com/lijunzh/hunch/pull/482) |
@@ -68,7 +69,6 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [erdellll/preflight](https://github.com/erdellll/preflight) | 1 | [docs: fix two mistakes in the rules table](https://github.com/erdellll/preflight/pull/216) |
 | [Fallrod2/Jalonne](https://github.com/Fallrod2/Jalonne) | 1 | [Say when the saved path is a symbolic link](https://github.com/Fallrod2/Jalonne/pull/768) |
 | [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof) | 1 | [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10) |
-| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1 | [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex coun](https://github.com/google-deepmind/formal-conjectures/pull/9452) |
 | [goravel/fiber](https://github.com/goravel/fiber) | 1 | [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335) |
 | [goshs-labs/goshs](https://github.com/goshs-labs/goshs) | 1 | [sftpserver: keep authorized keys local to Start instead of a package global](https://github.com/goshs-labs/goshs/pull/412) |
 | [greencoda/tasq](https://github.com/greencoda/tasq) | 1 | [consumer: read activeTasks under activeMutex](https://github.com/greencoda/tasq/pull/10) |
@@ -253,6 +253,13 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-10 [[3.0] Reject malformed PuTTY/OpenSSH/JWK keys with an Exception, not an uncaught Error](https://github.com/phpseclib/phpseclib/pull/2367)
 - 2026-12-07 [[3.0] EC: reject IEEE P1363 signatures that aren't twice the curve order length](https://github.com/phpseclib/phpseclib/pull/2366)
 
+### goravel/framework
+- 2026-12-29 [fix(grpc): guard the server field and its options with a mutex](https://github.com/goravel/framework/pull/1672)
+- 2026-12-08 [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656)
+- 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
+- 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
+- 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
+
 ### m4b/goblin
 - 2026-12-14 [mach: stop SectionIterator after the first error](https://github.com/m4b/goblin/pull/561)
 - 2026-12-14 [mach: bound bind-opcode repeat count (memory exhaustion in MachO::imports)](https://github.com/m4b/goblin/pull/563)
@@ -271,12 +278,6 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-07 [[winpr,synch] wait for all threads in DeleteSynchronizationBarrier](https://github.com/FreeRDP/FreeRDP/pull/14494)
 - 2026-12-07 [[winpr,thread] reset APC item links on register and remove](https://github.com/FreeRDP/FreeRDP/pull/14504)
 - 2026-12-06 [[winpr,pool] initialize the default thread pool once](https://github.com/FreeRDP/FreeRDP/pull/14488)
-
-### goravel/framework
-- 2026-12-08 [fix(str): Squish collapses a single non-space whitespace character](https://github.com/goravel/framework/pull/1656)
-- 2026-12-08 [fix(validation): url rule requires a host name, not only a port](https://github.com/goravel/framework/pull/1655)
-- 2026-12-07 [fix(str): Excerpt radius counts characters, not bytes, for multi-byte text](https://github.com/goravel/framework/pull/1647)
-- 2026-12-07 [fix(str): case-insensitive Replace inserts the replacement literally](https://github.com/goravel/framework/pull/1648)
 
 ### mobile-next/mobilecli
 - 2026-12-03 [fix(release): keep executable bit on Unix release ZIPs](https://github.com/mobile-next/mobilecli/pull/625)
@@ -319,6 +320,10 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 ### fraunhoferhhi/vvenc
 - 2026-12-03 [padHorizontal: read an edge pixel only when its margin is filled](https://github.com/fraunhoferhhi/vvenc/pull/1035)
 - 2026-12-02 [EDO: fetch only 4 neighbour samples at CTU offset 4 (part 2 of #1034)](https://github.com/fraunhoferhhi/vvenc/pull/1036)
+
+### google-deepmind/formal-conjectures
+- 2026-12-29 [Add open question on primes 2^L-1-2^j-2^k](https://github.com/google-deepmind/formal-conjectures/pull/10641)
+- 2026-12-23 [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex counterexample)](https://github.com/google-deepmind/formal-conjectures/pull/9452)
 
 ### googleapis/google-cloud-php
 - 2026-12-09 [fix(Jwt): reject ES256/ES256K/ES384 signatures of the wrong length](https://github.com/googleapis/google-cloud-php/pull/9917)
@@ -453,9 +458,6 @@ Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### FeeeeelixWong/intent-proof
 - 2026-07-29 [fix: serialize concurrent receipt appends](https://github.com/FeeeeelixWong/intent-proof/pull/10)
-
-### google-deepmind/formal-conjectures
-- 2026-12-23 [feat(WrittenOnTheWallII): conjecture 66 (all four readings false, 37-vertex counterexample)](https://github.com/google-deepmind/formal-conjectures/pull/9452)
 
 ### goravel/fiber
 - 2026-12-03 [fix: data race on err in StreamResponse.Render](https://github.com/goravel/fiber/pull/335)
