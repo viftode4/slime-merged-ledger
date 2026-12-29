@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**222 pull requests in 92 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**223 pull requests in 93 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 258 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 259 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-29 | [PlakarKorp/plakar #2772](https://github.com/PlakarKorp/plakar/pull/2772) | notbenoit | [8eb0f673](https://github.com/PlakarKorp/plakar/commit/8eb0f67378a86b0e78b8be62457052feba60f718) |
 | 2026-12-29 | [wind-c/comqtt #240](https://github.com/wind-c/comqtt/pull/240) | wind-c | [d0d63aa0](https://github.com/wind-c/comqtt/commit/d0d63aa04c39d6f4fe77004a0e5afdbfa51e1eb3) |
 | 2026-12-28 | [Dedsecproject/worklog #15](https://github.com/Dedsecproject/worklog/pull/15) | Dedsecproject | [0c5f9a00](https://github.com/Dedsecproject/worklog/commit/0c5f9a0064df3fde13258e5a96e8836ca6c8ebe5) |
 | 2026-12-28 | [zeromq/czmq #2343](https://github.com/zeromq/czmq/pull/2343) | sphaero | [6d49ae1e](https://github.com/zeromq/czmq/commit/6d49ae1e7d350c8865957194a9e6c0ca5c872898) |

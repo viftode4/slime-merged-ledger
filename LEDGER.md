@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-29 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-29 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**258 merged pull requests in 109 other people's public projects.**
+**259 merged pull requests in 110 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -91,6 +91,7 @@ Generated 2026-12-29 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [nlordell/ethnum-rs](https://github.com/nlordell/ethnum-rs) | 1 | [fmt: derive buffer pointers from the whole array (fixes #34)](https://github.com/nlordell/ethnum-rs/pull/62) |
 | [Paca-AI/paca](https://github.com/Paca-AI/paca) | 1 | [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
+| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 1 | [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772) |
 | [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
@@ -521,6 +522,9 @@ Generated 2026-12-29 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### PCRE2Project/pcre2
 - 2026-12-23 [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201)
+
+### PlakarKorp/plakar
+- 2026-12-29 [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772)
 
 ### Podiom/Podiom
 - 2026-12-21 [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576)
