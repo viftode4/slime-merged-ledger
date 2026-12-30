@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-30 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-30 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**261 merged pull requests in 110 other people's public projects.**
+**262 merged pull requests in 110 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -37,6 +37,7 @@ Generated 2026-12-30 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [paragonie/paseto](https://github.com/paragonie/paseto) | 2 | [Fix calculateJsonDepth rejecting valid JSON with brackets inside strings](https://github.com/paragonie/paseto/pull/185) |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 2 | [fix(config): keep a literal $ in config values when expanding PGRWL_ env vars](https://github.com/pgrwl/pgrwl/pull/477) |
 | [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | 2 | [NumberFormat: percentage format with more than one digit group threw ArgumentCou](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188) |
+| [Podiom/Podiom](https://github.com/Podiom/Podiom) | 2 | [fix(core): lock profile lookups against SetProfiles](https://github.com/Podiom/Podiom/pull/687) |
 | [rtl-ai/silicon-arena](https://github.com/rtl-ai/silicon-arena) | 2 | [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34) |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 2 | [Detect console-script targets in package initializers](https://github.com/study8677/repobrain/pull/395) |
 | [surkuar/testledger](https://github.com/surkuar/testledger) | 2 | [ingest: give pytest xunit2 tests their file from the classname](https://github.com/surkuar/testledger/pull/78) |
@@ -92,7 +93,6 @@ Generated 2026-12-30 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [Paca-AI/paca](https://github.com/Paca-AI/paca) | 1 | [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
 | [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 1 | [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772) |
-| [Podiom/Podiom](https://github.com/Podiom/Podiom) | 1 | [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
 | [Sarfarosh-0/vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub) | 1 | [calculator: show a message when dividing by zero](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) |
@@ -357,6 +357,10 @@ Generated 2026-12-30 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 - 2026-12-11 [NumberFormat: percentage format with more than one digit group threw ArgumentCountError](https://github.com/PHPOffice/PhpSpreadsheet/pull/5188)
 - 2026-12-10 [Worksheet::extractSheetTitle: "0" is not empty (formula parser TypeError)](https://github.com/PHPOffice/PhpSpreadsheet/pull/5190)
 
+### Podiom/Podiom
+- 2026-12-30 [fix(core): lock profile lookups against SetProfiles](https://github.com/Podiom/Podiom/pull/687)
+- 2026-12-21 [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576)
+
 ### rtl-ai/silicon-arena
 - 2026-12-12 [Inference-002: exact INT8 dot product in 1,748 generic cells](https://github.com/rtl-ai/silicon-arena/pull/34)
 - 2026-12-12 [Submit reverse-order Booth compressor for Inference-002](https://github.com/rtl-ai/silicon-arena/pull/35)
@@ -527,9 +531,6 @@ Generated 2026-12-30 00:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### PlakarKorp/plakar
 - 2026-12-29 [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772)
-
-### Podiom/Podiom
-- 2026-12-21 [fix(core): offer fallback entries listed before the default target](https://github.com/Podiom/Podiom/pull/576)
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)

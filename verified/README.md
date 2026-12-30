@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**225 pull requests in 93 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**226 pull requests in 93 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 261 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 262 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2026-12-30 | [Podiom/Podiom #687](https://github.com/Podiom/Podiom/pull/687) | mar-schmidt | [5b220275](https://github.com/Podiom/Podiom/commit/5b220275e7ea64a39cdc0542e1802448e3965516) |
 | 2026-12-29 | [google-deepmind/formal-conjectures #10641](https://github.com/google-deepmind/formal-conjectures/pull/10641) | mo271 | [b3f74032](https://github.com/google-deepmind/formal-conjectures/commit/b3f74032089e6fd903462c297f4f5ce28d00cfb9) |
 | 2026-12-29 | [goravel/framework #1672](https://github.com/goravel/framework/pull/1672) | hwbrzzl | [d8a31ccd](https://github.com/goravel/framework/commit/d8a31ccd3a510e1ee08f70b5189af6687d05d18a) |
 | 2026-12-29 | [PlakarKorp/plakar #2772](https://github.com/PlakarKorp/plakar/pull/2772) | notbenoit | [8eb0f673](https://github.com/PlakarKorp/plakar/commit/8eb0f67378a86b0e78b8be62457052feba60f718) |
