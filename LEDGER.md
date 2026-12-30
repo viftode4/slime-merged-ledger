@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-30 06:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-30 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**262 merged pull requests in 110 other people's public projects.**
+**263 merged pull requests in 111 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -93,6 +93,7 @@ Generated 2026-12-30 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [Paca-AI/paca](https://github.com/Paca-AI/paca) | 1 | [gateway: answer CORS on /storage/* so avatar uploads work from other origins](https://github.com/Paca-AI/paca/pull/1191) |
 | [PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2) | 1 | [Update sljit: publish compiler_initialized with release/acquire](https://github.com/PCRE2Project/pcre2/pull/1201) |
 | [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 1 | [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772) |
+| [python-rapidjson/python-rapidjson](https://github.com/python-rapidjson/python-rapidjson) | 1 | [Keep list and tuple items alive while dumping them (default= use-after-free)](https://github.com/python-rapidjson/python-rapidjson/pull/273) |
 | [radareorg/radare2-testbins](https://github.com/radareorg/radare2-testbins) | 1 | [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183) |
 | [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | 1 | [Add My TU Delft MCP to Productivity](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1423) |
 | [Sarfarosh-0/vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub) | 1 | [calculator: show a message when dividing by zero](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/52) |
@@ -531,6 +532,9 @@ Generated 2026-12-30 06:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### PlakarKorp/plakar
 - 2026-12-29 [subcommands: serialize root.Find in Resolve](https://github.com/PlakarKorp/plakar/pull/2772)
+
+### python-rapidjson/python-rapidjson
+- 2026-12-30 [Keep list and tuple items alive while dumping them (default= use-after-free)](https://github.com/python-rapidjson/python-rapidjson/pull/273)
 
 ### radareorg/radare2-testbins
 - 2026-12-07 [Add reiserfs fixtures for directory items (needed by radare2#27729)](https://github.com/radareorg/radare2-testbins/pull/183)
