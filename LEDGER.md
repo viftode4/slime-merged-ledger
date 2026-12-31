@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2026-12-31 12:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2026-12-31 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**263 merged pull requests in 111 other people's public projects.**
+**264 merged pull requests in 112 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -78,6 +78,7 @@ Generated 2026-12-31 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [jkaberg/pyBYD](https://github.com/jkaberg/pyBYD) | 1 | [Send commandPwd with battery heat when a PIN is set (#130)](https://github.com/jkaberg/pyBYD/pull/131) |
 | [joshuar/go-hass-agent](https://github.com/joshuar/go-hass-agent) | 1 | [fix(linux/hwmon): 🐛 return pooled buffers to the pool they came from](https://github.com/joshuar/go-hass-agent/pull/1016) |
 | [karma012382/finite-field-tensor-decompositions-v1](https://github.com/karma012382/finite-field-tensor-decompositions-v1) | 1 | [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1) |
+| [KarypisLab/METIS](https://github.com/KarypisLab/METIS) | 1 | [ReadMesh: bound eind writes by the allocated token count](https://github.com/KarypisLab/METIS/pull/130) |
 | [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) | 1 | [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81) |
 | [lieff/minimp4](https://github.com/lieff/minimp4) | 1 | [MP4D_open: guard lone top-level stss box against NULL track](https://github.com/lieff/minimp4/pull/63) |
 | [logdyhq/logdy-core](https://github.com/logdyhq/logdy-core) | 1 | [sources: guard run.paths against push listener vs info() race](https://github.com/logdyhq/logdy-core/pull/174) |
@@ -487,6 +488,9 @@ Generated 2026-12-31 12:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### karma012382/finite-field-tensor-decompositions-v1
 - 2026-12-24 [Add f2_T14_R50 witness (restriction of f2_T15_R51)](https://github.com/karma012382/finite-field-tensor-decompositions-v1/pull/1)
+
+### KarypisLab/METIS
+- 2026-12-31 [ReadMesh: bound eind writes by the allocated token count](https://github.com/KarypisLab/METIS/pull/130)
 
 ### laluka/bypass-url-parser
 - 2026-12-11 [char_encode: double/triple encoding re-encodes unrelated occurrences](https://github.com/laluka/bypass-url-parser/pull/81)
