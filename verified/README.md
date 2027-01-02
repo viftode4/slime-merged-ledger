@@ -1,13 +1,14 @@
 # SLIME merge receipts
 
-**228 pull requests in 95 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
+**229 pull requests in 96 public projects** had a separate line reading `Made by SLIME` in the description when another account merged them.
 
-We checked 264 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
+We checked 265 [public merges](../LEDGER.md). GitHub records the merge account and commit. The credit is self-reported. Missing or ambiguous evidence doesn't qualify. The check runs when the list of pull requests changes.
 
 [All receipts](current.tsv) · [Description history checks](current.jsonl) · [How the replay works](../merge-attribution-replay/)
 
 | Merged UTC | Pull request | Merged by | Commit |
 |---|---|---|---|
+| 2027-01-01 | [chrismatix/grog #238](https://github.com/chrismatix/grog/pull/238) | chrismatix | [0bcce750](https://github.com/chrismatix/grog/commit/0bcce750243ff2ef95a65097ad81ac29d31841dd) |
 | 2026-12-31 | [KarypisLab/METIS #130](https://github.com/KarypisLab/METIS/pull/130) | karypis | [238f8fcd](https://github.com/KarypisLab/METIS/commit/238f8fcdf9a5a3c37e9599a9d10f320a6516a2f4) |
 | 2026-12-30 | [python-rapidjson/python-rapidjson #273](https://github.com/python-rapidjson/python-rapidjson/pull/273) | lelit | [6355b43b](https://github.com/python-rapidjson/python-rapidjson/commit/6355b43bd55f426554a52cb6ab9ea119340f4ef6) |
 | 2026-12-30 | [Podiom/Podiom #687](https://github.com/Podiom/Podiom/pull/687) | mar-schmidt | [5b220275](https://github.com/Podiom/Podiom/commit/5b220275e7ea64a39cdc0542e1802448e3965516) |

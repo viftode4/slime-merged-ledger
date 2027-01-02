@@ -1,8 +1,8 @@
 # Public merged pull requests by viftode4
 
-Generated 2027-01-01 18:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
+Generated 2027-01-02 00:20 UTC by build.py from GitHub's own search. Recheck: `gh search prs --author viftode4 --merged --visibility public --limit 1000`. Excludes viftode4's own repositories and the Chain-Love data list.
 
-**264 merged pull requests in 112 other people's public projects.**
+**265 merged pull requests in 113 other people's public projects.**
 
 | Project | Merged PRs | Latest |
 |---|---:|---|
@@ -56,6 +56,7 @@ Generated 2027-01-01 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 | [blixtrade/pumpfun-graduation-tracker](https://github.com/blixtrade/pumpfun-graduation-tracker) | 1 | [Show a dash when a coin's curve progress is missing](https://github.com/blixtrade/pumpfun-graduation-tracker/pull/9) |
 | [camelot-dev/excalibur](https://github.com/camelot-dev/excalibur) | 1 | [Restrict /download format to the export directories excalibur writes](https://github.com/camelot-dev/excalibur/pull/248) |
 | [CHAPIBUNNY/repolens](https://github.com/CHAPIBUNNY/repolens) | 1 | [Add Rust import graph: mod, use crate/self/super, workspace crates](https://github.com/CHAPIBUNNY/repolens/pull/94) |
+| [chrismatix/grog](https://github.com/chrismatix/grog) | 1 | [worker: fix data race between Shutdown closing jobCh and enqueue sending](https://github.com/chrismatix/grog/pull/238) |
 | [clean09/hoerbild](https://github.com/clean09/hoerbild) | 1 | [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37) |
 | [cloudwego/sonic-rs](https://github.com/cloudwego/sonic-rs) | 1 | [sonic-number: bounds-check safe swar::is_eight_digits / parse_eight_digits](https://github.com/cloudwego/sonic-rs/pull/282) |
 | [codelif/hyprnotify](https://github.com/codelif/hyprnotify) | 1 | [Guard notification state against concurrent D-Bus calls](https://github.com/codelif/hyprnotify/pull/35) |
@@ -422,6 +423,9 @@ Generated 2027-01-01 18:20 UTC by build.py from GitHub's own search. Recheck: `g
 
 ### CHAPIBUNNY/repolens
 - 2026-12-28 [Add Rust import graph: mod, use crate/self/super, workspace crates](https://github.com/CHAPIBUNNY/repolens/pull/94)
+
+### chrismatix/grog
+- 2027-01-01 [worker: fix data race between Shutdown closing jobCh and enqueue sending](https://github.com/chrismatix/grog/pull/238)
 
 ### clean09/hoerbild
 - 2026-12-25 [fix(lyrics): keep every LRC time stamp of a line in the timeline](https://github.com/clean09/hoerbild/pull/37)
